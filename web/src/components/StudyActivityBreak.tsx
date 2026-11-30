@@ -55,6 +55,8 @@ export function pickLearnActivity(
     avoidKind?: ActivityKind
     /** When false, omit listen & choose. */
     allowListen?: boolean
+    /** When false, omit plurals. */
+    allowPlurals?: boolean
   },
 ): { kind: ActivityKind; cards: VocabCard[] } | null {
   const filter = opts?.filter ?? { kind: 'all' as const }
@@ -63,6 +65,7 @@ export function pickLearnActivity(
   const plurals = seen.filter((c) => Boolean(c.plural))
   const prefer = opts?.preferIds
   const allowListen = opts?.allowListen !== false
+  const allowPlurals = opts?.allowPlurals !== false
 
   const options: { kind: ActivityKind; cards: VocabCard[] }[] = []
   if (gendered.length >= 1) {
@@ -83,7 +86,7 @@ export function pickLearnActivity(
       cards: sampleCards(seen, 6, prefer),
     })
   }
-  if (plurals.length >= 2) {
+  if (allowPlurals && plurals.length >= 2) {
     options.push({
       kind: 'plurals',
       cards: sampleCards(plurals, 4, prefer),

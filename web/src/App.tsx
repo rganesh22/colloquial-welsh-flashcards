@@ -15,6 +15,7 @@ import type {
 import { formatPosList, showsGender } from './lib/pos'
 import {
   RATING_META,
+  SPRINT_FOCUS,
   advanceLearnWave,
   answerFor,
   applyRating,
@@ -1593,6 +1594,7 @@ function LessonView({
   const stats = countStats(progress, filter, direction)
   const cards = cardsForLesson(bookId, lessonId)
   const empty = cards.length === 0
+  const isSprint = bookId === 'sprint'
   const seen = getSeenVocab(progress, filter, direction)
   const gendered = getSeenGenderedVocab(progress, filter, direction)
   const plurals = seen.filter((c) => Boolean(c.plural))
@@ -1695,16 +1697,17 @@ function LessonView({
       } else if (e.key === '2' && seenCount >= 4) {
         e.preventDefault()
         onActivity('match')
-      } else if (e.key === '3' && listenActivities && seenCount >= 4) {
+      } else if (!isSprint && e.key === '3' && listenActivities && seenCount >= 4) {
         e.preventDefault()
         onActivity('listen')
-      } else if (e.key === '4' && plurals.length >= 2) {
+      } else if (!isSprint && e.key === '4' && plurals.length >= 2) {
         e.preventDefault()
         onActivity('plurals')
       }
     },
     [
       empty,
+      isSprint,
       stats,
       gendered.length,
       seenCount,
@@ -1781,7 +1784,7 @@ function LessonView({
                 Extra drills for cards you’ve already seen
                 {seenCount > 0 ? ` · ${seenCount} ready` : ''}
                 {' · '}
-                <kbd>1</kbd>–<kbd>4</kbd>
+                <kbd>1</kbd>–<kbd>{isSprint ? '2' : '4'}</kbd>
               </p>
               <div className="practice-grid">
                 <button
@@ -1802,31 +1805,35 @@ function LessonView({
                   <span className="practice-title">Match <kbd>2</kbd></span>
                   <span className="practice-desc">Welsh ↔ English</span>
                 </button>
-                <button
-                  type="button"
-                  className="practice-card"
-                  disabled={!listenActivities || seenCount < 4}
-                  onClick={() => onActivity('listen')}
-                  title={
-                    listenActivities
-                      ? undefined
-                      : 'Enable Listening activities in Settings'
-                  }
-                >
-                  <span className="practice-title">Listen <kbd>3</kbd></span>
-                  <span className="practice-desc">
-                    {listenActivities ? 'Hear → 4 choices' : 'Audio off'}
-                  </span>
-                </button>
-                <button
-                  type="button"
-                  className="practice-card"
-                  disabled={plurals.length < 2}
-                  onClick={() => onActivity('plurals')}
-                >
-                  <span className="practice-title">Plurals <kbd>4</kbd></span>
-                  <span className="practice-desc">Singular → plural</span>
-                </button>
+                {!isSprint && (
+                  <>
+                    <button
+                      type="button"
+                      className="practice-card"
+                      disabled={!listenActivities || seenCount < 4}
+                      onClick={() => onActivity('listen')}
+                      title={
+                        listenActivities
+                          ? undefined
+                          : 'Enable Listening activities in Settings'
+                      }
+                    >
+                      <span className="practice-title">Listen <kbd>3</kbd></span>
+                      <span className="practice-desc">
+                        {listenActivities ? 'Hear → 4 choices' : 'Audio off'}
+                      </span>
+                    </button>
+                    <button
+                      type="button"
+                      className="practice-card"
+                      disabled={plurals.length < 2}
+                      onClick={() => onActivity('plurals')}
+                    >
+                      <span className="practice-title">Plurals <kbd>4</kbd></span>
+                      <span className="practice-desc">Singular → plural</span>
+                    </button>
+                  </>
+                )}
               </div>
             </section>
           </>
@@ -1982,6 +1989,9 @@ function StudyView({
   const isQuota = mode === 'learn' && quotaCardIds !== undefined
   const allowIds = isQuota ? quotaCardIds : undefined
   const reviewMax = sessionReviewMax ?? settings.maxDailyReviews
+  const isSprintStudy =
+    sprintDay != null ||
+    (filter.kind === 'all' ? SPRINT_FOCUS : filter.bookId === 'sprint')
 
   const seedWave = () =>
     mode === 'learn'
@@ -2371,7 +2381,8 @@ function StudyView({
           preferIds,
           filter,
           avoidKind: lastActivityKind.current ?? undefined,
-          allowListen: settings.listenActivities,
+          allowListen: settings.listenActivities && !isSprintStudy,
+          allowPlurals: !isSprintStudy,
         })
         if (pick) {
           cardsSinceActivity.current = 0
