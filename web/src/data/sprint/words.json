@@ -4621,7 +4621,7 @@
    "cy": "Dan ni'n aros mewn gwesty bach.",
    "en": "We're staying in a small hotel."
   },
-  "note": "For ceasing an activity: 'peidio'. For ceasing an activity: 'peidio'. For ceasing an activity: 'peidio'. For ceasing an activity: 'peidio'. Also heard: weitio (from English). Also heard: stopio (from English). For ceasing an activity: 'peidio'."
+  "note": "For ceasing an activity: 'peidio'. For ceasing an activity: 'peidio'. For ceasing an activity: 'peidio'. For ceasing an activity: 'peidio'. For ceasing an activity: 'peidio'. Also heard: weitio (from English). Also heard: stopio (from English). For ceasing an activity: 'peidio'."
  },
  {
   "id": "sp-ymweld",
@@ -6584,13 +6584,15 @@
   "cy": "wnes i",
   "en": "I did",
   "pos": "verb-form",
-  "note": "past of gwneud; + soft mutation.",
+  "note": "past of gwneud; + soft mutation. Also: gwnes i (fuller form).",
   "videos": [
    "A6lwu29UIRc",
    "FtAjyCUDCmQ"
   ],
   "forms": [
-   "wnes i"
+   "wnes i",
+   "gwnes i",
+   "nes i"
   ],
   "ex": {
    "cy": "Wnes i weld y ddinas ddoe.",
@@ -7161,7 +7163,7 @@
   "forms": [
    "gwydryn"
   ],
-  "note": "Gwydr is the material. Gwydr is the material. Gwydr is the material. Gwydr is the material. Also heard: glas (from English). Avoids confusion with glas 'blue'. Gwydr is the material.",
+  "note": "Gwydr is the material. Gwydr is the material. Gwydr is the material. Gwydr is the material. Gwydr is the material. Also heard: glas (from English). Avoids confusion with glas 'blue'. Gwydr is the material.",
   "n": 32,
   "ex": {
    "cy": "Ga i wydryn o lefrith, plis?",
@@ -10275,7 +10277,7 @@
   "forms": [
    "wrth reswm"
   ],
-  "note": "Wrth reswm is natural in speech. Wrth reswm is natural in speech. Wrth reswm is natural in speech. Wrth reswm is natural in speech. Also heard: wrth gwrs (from English). Cwrs is from English 'course'. Wrth reswm is natural in speech.",
+  "note": "Wrth reswm is natural in speech. Wrth reswm is natural in speech. Wrth reswm is natural in speech. Wrth reswm is natural in speech. Wrth reswm is natural in speech. Also heard: wrth gwrs (from English). Cwrs is from English 'course'. Wrth reswm is natural in speech.",
   "n": 30,
   "ex": {
    "cy": "Wrth reswm, dw i'n siarad Cymraeg efo fy nain.",
@@ -10783,25 +10785,6 @@
   }
  },
  {
-  "id": "sp-eniwe",
-  "day": 22,
-  "cy": "eniwê",
-  "en": "anyway",
-  "pos": "adverb",
-  "videos": [
-   "2wx65QIg65Q"
-  ],
-  "forms": [
-   "eniwê"
-  ],
-  "note": "From English. Welsh word: beth bynnag.",
-  "n": 27,
-  "ex": {
-   "cy": "Mae hi'n bwrw glaw, ond dw i'n mynd eniwê.",
-   "en": "It's raining, but I'm going anyway."
-  }
- },
- {
   "id": "sp-cwrdd-a",
   "cy": "cwrdd â",
   "en": "to meet",
@@ -10810,7 +10793,7 @@
    "cwrdd â"
   ],
   "day": 22,
-  "n": 28,
+  "n": 27,
   "ex": {
    "cy": "Wnes i gwrdd â fy ffrind yn y caffi.",
    "en": "I met my friend in the café."
@@ -10825,29 +10808,10 @@
    "ymweld â"
   ],
   "day": 22,
-  "n": 29,
+  "n": 28,
   "ex": {
    "cy": "Dw i'n mynd i ymweld â nain dydd Sul.",
    "en": "I'm going to visit grandma on Sunday."
-  }
- },
- {
-  "id": "sp-sbeshial",
-  "day": 22,
-  "cy": "sbeshial",
-  "en": "special",
-  "pos": "adjective",
-  "note": "from English. From English. Welsh word: arbennig.",
-  "videos": [
-   "ufKf4eORcKA"
-  ],
-  "forms": [
-   "sbeshial"
-  ],
-  "n": 30,
-  "ex": {
-   "cy": "Mae'r te Cymreig yn Gaiman yn sbeshial.",
-   "en": "The Welsh tea in Gaiman is special."
   }
  },
  {
@@ -10859,32 +10823,16 @@
    "mynd allan"
   ],
   "day": 22,
-  "n": 31,
+  "n": 29,
   "ex": {
    "cy": "Dan ni'n mynd allan heno efo'r plant.",
    "en": "We're going out tonight with the children."
   }
  },
  {
-  "id": "sp-cynorthwyo",
-  "day": 22,
-  "cy": "cynorthwyo",
-  "en": "to help, assist",
-  "pos": "verb",
-  "forms": [
-   "cynorthwyo"
-  ],
-  "note": "Also heard: helpu (from English). A bit formal but understood everywhere.",
-  "n": 32,
-  "ex": {
-   "cy": "Dw i'n cynorthwyo yn y capel bob dydd Sul.",
-   "en": "I help at the chapel every Sunday."
-  }
- },
- {
   "id": "sp-newid",
   "day": 22,
-  "n": 33,
+  "n": 30,
   "cy": "newid",
   "en": "to change",
   "pos": "verb",
@@ -10897,6 +10845,150 @@
   "ex": {
    "cy": "Mae'r tywydd yn newid.",
    "en": "The weather is changing."
+  }
+ },
+ {
+  "id": "sp-yw",
+  "day": 22,
+  "n": 31,
+  "cy": "yw",
+  "en": "is",
+  "pos": "verb-form",
+  "note": "beth yw...? = what is...? north: ydy.",
+  "videos": [
+   "JZC_q1ZuDik",
+   "9EHbcemdpd8"
+  ],
+  "forms": [
+   "yw"
+  ],
+  "ex": {
+   "cy": "Alex yw fy enw i.",
+   "en": "My name is Alex."
+  }
+ },
+ {
+  "id": "sp-hoff",
+  "day": 22,
+  "n": 32,
+  "cy": "hoff",
+  "en": "favourite; fond",
+  "pos": "adjective",
+  "note": "precedes noun; hoff iawn o = very fond of.",
+  "videos": [
+   "2wx65QIg65Q",
+   "FtAjyCUDCmQ"
+  ],
+  "forms": [
+   "hoff"
+  ],
+  "ex": {
+   "cy": "Be ydy dy hoff le?",
+   "en": "What's your favourite place?"
+  }
+ },
+ {
+  "id": "sp-fy-enw-i",
+  "day": 22,
+  "n": 33,
+  "cy": "fy enw i",
+  "en": "my name",
+  "pos": "phrase",
+  "forms": [
+   "fy enw i",
+   "f'enw i"
+  ],
+  "note": "Alex ydy fy enw i. = My name is Alex. (also: yw)",
+  "ex": {
+   "cy": "Alex ydy fy enw i.",
+   "en": "My name is Alex."
+  }
+ },
+ {
+  "id": "sp-be-wyt-tin-neud",
+  "day": 22,
+  "n": 34,
+  "cy": "be wyt ti'n neud?",
+  "en": "what are you doing?",
+  "pos": "phrase",
+  "forms": [
+   "be wyt ti'n neud",
+   "be wyt ti'n gneud",
+   "beth wyt ti'n neud",
+   "be ti'n neud"
+  ],
+  "note": "South: beth wyt ti’n neud?",
+  "ex": {
+   "cy": "Be wyt ti'n neud rŵan?",
+   "en": "What are you doing now?"
+  }
+ },
+ {
+  "id": "sp-beth-yw",
+  "day": 22,
+  "n": 35,
+  "cy": "beth yw",
+  "en": "what is",
+  "pos": "phrase",
+  "forms": [
+   "beth yw",
+   "be ydy",
+   "beth ydy",
+   "be 'di"
+  ],
+  "note": "North: be ydy. Beth yw’r gair? = What’s the word?",
+  "ex": {
+   "cy": "Beth yw dy enw di?",
+   "en": "What is your name?"
+  }
+ },
+ {
+  "id": "sp-eleni",
+  "day": 22,
+  "n": 36,
+  "cy": "eleni",
+  "en": "this year",
+  "pos": "adverb",
+  "forms": [
+   "eleni"
+  ],
+  "ex": {
+   "cy": "Dw i'n dysgu Cymraeg eleni.",
+   "en": "I'm learning Welsh this year."
+  }
+ },
+ {
+  "id": "sp-wela-i-chi",
+  "day": 22,
+  "n": 37,
+  "cy": "wela i chi",
+  "en": "see you",
+  "pos": "phrase",
+  "forms": [
+   "wela i chi",
+   "wela i di",
+   "wela i chi tro nesa"
+  ],
+  "note": "Wela i chi tro nesa! = See you next time! To a friend: wela i di.",
+  "ex": {
+   "cy": "Hwyl, wela i chi tro nesa!",
+   "en": "Bye, see you next time!"
+  }
+ },
+ {
+  "id": "sp-prydain",
+  "day": 22,
+  "n": 38,
+  "cy": "Prydain",
+  "en": "Britain",
+  "pos": "noun",
+  "forms": [
+   "prydain",
+   "brydain"
+  ],
+  "ex": {
+   "cy": "Dw i'n dod o Brydain.",
+   "en": "I come from Britain."
   }
  },
  {
@@ -11466,6 +11558,132 @@
   }
  },
  {
+  "id": "sp-acen",
+  "day": 23,
+  "n": 32,
+  "cy": "acen",
+  "en": "accent",
+  "pos": "noun",
+  "gender": "f",
+  "videos": [
+   "f3bUF4CWX50"
+  ],
+  "forms": [
+   "acen"
+  ],
+  "ex": {
+   "cy": "Mae gen ti acen braf.",
+   "en": "You have a lovely accent."
+  }
+ },
+ {
+  "id": "sp-gem",
+  "day": 23,
+  "n": 33,
+  "cy": "gêm",
+  "en": "game",
+  "pos": "noun",
+  "gender": "f",
+  "videos": [
+   "ufKf4eORcKA",
+   "FtAjyCUDCmQ"
+  ],
+  "forms": [
+   "gêm",
+   "gêms"
+  ],
+  "ex": {
+   "cy": "Dw i'n chwarae gêm rŵan.",
+   "en": "I'm playing a game now."
+  }
+ },
+ {
+  "id": "sp-prydeinig",
+  "day": 23,
+  "n": 34,
+  "cy": "Prydeinig",
+  "en": "British",
+  "pos": "adjective",
+  "forms": [
+   "prydeinig",
+   "brydeinig"
+  ],
+  "note": "acen Brydeinig = a British accent.",
+  "ex": {
+   "cy": "Mae gen ti acen Brydeinig.",
+   "en": "You have a British accent."
+  }
+ },
+ {
+  "id": "sp-unol-daleithiau",
+  "day": 23,
+  "n": 35,
+  "cy": "Unol Daleithiau",
+  "en": "United States",
+  "pos": "noun",
+  "forms": [
+   "unol daleithiau",
+   "yr unol daleithiau"
+  ],
+  "note": "yr Unol Daleithiau = the United States.",
+  "ex": {
+   "cy": "Mae o'n byw yn yr Unol Daleithiau.",
+   "en": "He lives in the United States."
+  }
+ },
+ {
+  "id": "sp-talaith",
+  "day": 23,
+  "n": 36,
+  "cy": "talaith",
+  "en": "state, province",
+  "pos": "noun",
+  "forms": [
+   "talaith",
+   "dalaith",
+   "taleithiau",
+   "daleithiau"
+  ],
+  "note": "talaith Chubut = Chubut province.",
+  "ex": {
+   "cy": "Mae Chubut yn dalaith fawr.",
+   "en": "Chubut is a big province."
+  }
+ },
+ {
+  "id": "sp-sut-i-ddweud",
+  "day": 23,
+  "n": 37,
+  "cy": "sut i ddweud",
+  "en": "how to say",
+  "pos": "phrase",
+  "forms": [
+   "sut i ddweud",
+   "sut i ddeud"
+  ],
+  "note": "Dw i ddim yn gwybod sut i ddweud hyn.",
+  "ex": {
+   "cy": "Dw i ddim yn gwybod sut i ddweud y gair.",
+   "en": "I don't know how to say the word."
+  }
+ },
+ {
+  "id": "sp-ynganiad",
+  "day": 23,
+  "n": 38,
+  "cy": "ynganiad",
+  "en": "pronunciation",
+  "pos": "noun",
+  "forms": [
+   "ynganiad",
+   "ynganiadau"
+  ],
+  "ex": {
+   "cy": "Mae dy ynganiad di yn dda iawn.",
+   "en": "Your pronunciation is very good."
+  }
+ },
+ {
   "id": "sp-rhaid-i-fi",
   "day": 24,
   "n": 1,
@@ -11473,12 +11691,15 @@
   "en": "I must",
   "pos": "phrase",
   "forms": [
-   "rhaid i fi"
+   "rhaid i fi",
+   "mae'n rhaid i fi",
+   "rhaid i mi"
   ],
   "ex": {
    "cy": "Rhaid i fi fynd i'r gwaith.",
    "en": "I must go to work."
-  }
+  },
+  "note": "Also: mae’n rhaid i mi."
  },
  {
   "id": "sp-dylwn-i",
@@ -11955,27 +12176,6 @@
   }
  },
  {
-  "id": "sp-syportio",
-  "day": 24,
-  "cy": "syportio",
-  "en": "to support",
-  "pos": "verb",
-  "videos": [
-   "KC1zIuBKkdY",
-   "FtAjyCUDCmQ"
-  ],
-  "forms": [
-   "syportio",
-   "syportio'r"
-  ],
-  "note": "From English. Welsh word: cefnogi.",
-  "n": 27,
-  "ex": {
-   "cy": "Dan ni'n syportio'r plant yn yr ysgol.",
-   "en": "We support the children at school."
-  }
- },
- {
   "id": "sp-gorffwys",
   "cy": "gorffwys",
   "en": "to rest",
@@ -11984,7 +12184,7 @@
    "gorffwys"
   ],
   "day": 24,
-  "n": 28,
+  "n": 27,
   "ex": {
    "cy": "Dach chi angen gorffwys ar ôl y gwaith.",
    "en": "You need to rest after work."
@@ -11999,7 +12199,7 @@
    "gwisgo"
   ],
   "day": 24,
-  "n": 29,
+  "n": 28,
   "ex": {
    "cy": "Dw i'n gwisgo coch heddiw.",
    "en": "I'm wearing red today."
@@ -12014,7 +12214,7 @@
    "ymlacio"
   ],
   "day": 24,
-  "n": 30,
+  "n": 29,
   "ex": {
    "cy": "Dan ni'n ymlacio yn y caffi ar ddydd Sul.",
    "en": "We relax in the café on Sunday."
@@ -12029,7 +12229,7 @@
    "golchi"
   ],
   "day": 24,
-  "n": 31,
+  "n": 30,
   "ex": {
    "cy": "Dw i'n golchi'r car bob dydd Sadwrn.",
    "en": "I wash the car every Saturday."
@@ -12044,10 +12244,100 @@
    "gorwedd"
   ],
   "day": 24,
-  "n": 32,
+  "n": 31,
   "ex": {
    "cy": "Dw i isio gorwedd achos dw i wedi blino.",
    "en": "I want to lie down because I'm tired."
+  }
+ },
+ {
+  "id": "sp-rhaid",
+  "day": 24,
+  "n": 32,
+  "cy": "rhaid",
+  "en": "necessity, must",
+  "pos": "noun",
+  "gender": "m",
+  "videos": [
+   "A6lwu29UIRc"
+  ],
+  "forms": [
+   "rhaid"
+  ],
+  "ex": {
+   "cy": "Does dim rhaid i ti fynd.",
+   "en": "You don't have to go."
+  }
+ },
+ {
+  "id": "sp-hoffet-ti",
+  "day": 24,
+  "n": 33,
+  "cy": "hoffet ti",
+  "en": "would you like",
+  "pos": "verb-form",
+  "forms": [
+   "hoffet ti",
+   "baset ti'n hoffi",
+   "baset ti'n licio"
+  ],
+  "note": "Also: baset ti’n hoffi / licio.",
+  "ex": {
+   "cy": "Hoffet ti baned o de?",
+   "en": "Would you like a cup of tea?"
+  }
+ },
+ {
+  "id": "sp-gallet-ti",
+  "day": 24,
+  "n": 34,
+  "cy": "gallet ti",
+  "en": "could you",
+  "pos": "verb-form",
+  "forms": [
+   "gallet ti",
+   "allet ti",
+   "gallech chi",
+   "allech chi"
+  ],
+  "note": "Gallet ti esbonio? = Could you explain?",
+  "ex": {
+   "cy": "Gallet ti helpu fi?",
+   "en": "Could you help me?"
+  }
+ },
+ {
+  "id": "sp-golygu",
+  "day": 24,
+  "n": 35,
+  "cy": "golygu",
+  "en": "to mean",
+  "pos": "verb",
+  "forms": [
+   "golygu",
+   "olygu"
+  ],
+  "note": "Mae “canu” yn golygu “sing”.",
+  "ex": {
+   "cy": "Be mae'r gair yn ei olygu?",
+   "en": "What does the word mean?"
+  }
+ },
+ {
+  "id": "sp-edrych-i-fyny",
+  "day": 24,
+  "n": 36,
+  "cy": "edrych i fyny",
+  "en": "to look up (a word)",
+  "pos": "phrase",
+  "forms": [
+   "edrych i fyny",
+   "chwilio i fyny"
+  ],
+  "note": "Copied from English, but common. chwilio am = to look for.",
+  "ex": {
+   "cy": "Dw i'n edrych i fyny'r gair.",
+   "en": "I'm looking up the word."
   }
  },
  {
@@ -12625,25 +12915,6 @@
   }
  },
  {
-  "id": "sp-gret",
-  "day": 25,
-  "cy": "grêt",
-  "en": "great",
-  "pos": "adjective",
-  "videos": [
-   "A6lwu29UIRc"
-  ],
-  "forms": [
-   "grêt"
-  ],
-  "note": "From English. Welsh word: gwych.",
-  "n": 30,
-  "ex": {
-   "cy": "Roedd y te Cymreig yn Gaiman yn grêt!",
-   "en": "The Welsh tea in Gaiman was great!"
-  }
- },
- {
   "id": "sp-ofni",
   "cy": "ofni",
   "en": "to fear, be afraid",
@@ -12652,7 +12923,7 @@
    "ofni"
   ],
   "day": 25,
-  "n": 31,
+  "n": 30,
   "ex": {
    "cy": "Dw i ddim yn ofni siarad Cymraeg.",
    "en": "I'm not afraid to speak Welsh."
@@ -12667,10 +12938,77 @@
    "breuddwydio"
   ],
   "day": 25,
-  "n": 32,
+  "n": 31,
   "ex": {
    "cy": "Dw i'n breuddwydio am fynd i Gymru.",
    "en": "I dream of going to Wales."
+  }
+ },
+ {
+  "id": "sp-dw-in-meddwl-bod",
+  "day": 25,
+  "n": 32,
+  "cy": "dw i'n meddwl bod",
+  "en": "I think that",
+  "pos": "phrase",
+  "forms": [
+   "dw i'n meddwl bod",
+   "wyt ti'n meddwl bod",
+   "dw i'n meddwl mod i",
+   "dw i'n meddwl fod"
+  ],
+  "note": "Wyt ti’n meddwl bod …? = Do you think that …? Keep the ’n.",
+  "ex": {
+   "cy": "Dw i'n meddwl bod dy Gymraeg di yn dda iawn.",
+   "en": "I think your Welsh is very good."
+  }
+ },
+ {
+  "id": "sp-llawer-o-bethau",
+  "day": 25,
+  "n": 33,
+  "cy": "llawer o bethau",
+  "en": "lots of things",
+  "pos": "phrase",
+  "forms": [
+   "llawer o bethau"
+  ],
+  "note": "o causes soft mutation: pethau → bethau.",
+  "ex": {
+   "cy": "Mae llawer o bethau yn y siop.",
+   "en": "There are lots of things in the shop."
+  }
+ },
+ {
+  "id": "sp-helpgar",
+  "day": 25,
+  "n": 34,
+  "cy": "helpgar",
+  "en": "helpful",
+  "pos": "adjective",
+  "forms": [
+   "helpgar",
+   "helpgar iawn"
+  ],
+  "ex": {
+   "cy": "Mae pawb yn helpgar iawn yma.",
+   "en": "Everyone is very helpful here."
+  }
+ },
+ {
+  "id": "sp-hyder",
+  "day": 25,
+  "n": 35,
+  "cy": "hyder",
+  "en": "confidence",
+  "pos": "noun",
+  "forms": [
+   "hyder"
+  ],
+  "note": "Mae mwy o hyder gen ti. = You have more confidence.",
+  "ex": {
+   "cy": "Mae mwy o hyder gen i rŵan.",
+   "en": "I have more confidence now."
   }
  },
  {
@@ -13264,6 +13602,41 @@
   }
  },
  {
+  "id": "sp-er-mwyn",
+  "day": 26,
+  "n": 33,
+  "cy": "er mwyn",
+  "en": "in order to",
+  "pos": "phrase",
+  "videos": [
+   "9EHbcemdpd8"
+  ],
+  "forms": [
+   "er mwyn"
+  ],
+  "ex": {
+   "cy": "Dw i'n dysgu Cymraeg er mwyn siarad efo pobl.",
+   "en": "I'm learning Welsh in order to talk with people."
+  }
+ },
+ {
+  "id": "sp-pan-on-in-blentyn",
+  "day": 26,
+  "n": 34,
+  "cy": "pan o'n i'n blentyn",
+  "en": "when I was a child",
+  "pos": "phrase",
+  "forms": [
+   "pan o'n i'n blentyn",
+   "pan o'n i'n fach"
+  ],
+  "note": "yn + plentyn → yn blentyn.",
+  "ex": {
+   "cy": "Pan o'n i'n blentyn, o'n i'n byw yn y dref.",
+   "en": "When I was a child, I lived in town."
+  }
+ },
+ {
   "id": "sp-gynnon-ni",
   "day": 27,
   "n": 1,
@@ -13540,28 +13913,9 @@
   }
  },
  {
-  "id": "sp-acen",
-  "day": 27,
-  "n": 16,
-  "cy": "acen",
-  "en": "accent",
-  "pos": "noun",
-  "gender": "f",
-  "videos": [
-   "f3bUF4CWX50"
-  ],
-  "forms": [
-   "acen"
-  ],
-  "ex": {
-   "cy": "Mae gen ti acen braf.",
-   "en": "You have a nice accent."
-  }
- },
- {
   "id": "sp-isdeitl",
   "day": 27,
-  "n": 17,
+  "n": 16,
   "cy": "isdeitl",
   "en": "subtitle",
   "pos": "noun",
@@ -13581,7 +13935,7 @@
  {
   "id": "sp-ers-pryd",
   "day": 27,
-  "n": 18,
+  "n": 17,
   "cy": "ers pryd",
   "en": "how long, since when",
   "pos": "phrase",
@@ -13599,7 +13953,7 @@
  {
   "id": "sp-hun",
   "day": 27,
-  "n": 19,
+  "n": 18,
   "cy": "hun",
   "en": "self",
   "pos": "pronoun",
@@ -13619,7 +13973,7 @@
  {
   "id": "sp-bo",
   "day": 27,
-  "n": 20,
+  "n": 19,
   "cy": "bo",
   "en": "that (is)",
   "pos": "conjunction",
@@ -13639,7 +13993,7 @@
  {
   "id": "sp-rhai",
   "day": 27,
-  "n": 21,
+  "n": 20,
   "cy": "rhai",
   "en": "some",
   "pos": "pronoun",
@@ -13666,7 +14020,7 @@
  {
   "id": "sp-mwyaf",
   "day": 27,
-  "n": 22,
+  "n": 21,
   "cy": "mwyaf",
   "en": "most",
   "pos": "adjective",
@@ -13688,7 +14042,7 @@
  {
   "id": "sp-rhyw",
   "day": 27,
-  "n": 23,
+  "n": 22,
   "cy": "rhyw",
   "en": "some, about",
   "pos": "adjective",
@@ -13714,7 +14068,7 @@
  {
   "id": "sp-hogyn",
   "day": 27,
-  "n": 24,
+  "n": 23,
   "cy": "hogyn",
   "en": "boy, lad",
   "pos": "noun",
@@ -13741,7 +14095,7 @@
    "dadlau"
   ],
   "day": 27,
-  "n": 25,
+  "n": 24,
   "ex": {
    "cy": "Mae fy mrawd a fi'n dadlau lot.",
    "en": "My brother and I argue a lot."
@@ -13756,7 +14110,7 @@
    "cyfarch"
   ],
   "day": 27,
-  "n": 26,
+  "n": 25,
   "ex": {
    "cy": "Dw i'n cyfarch pawb yn y caffi.",
    "en": "I greet everyone in the café."
@@ -13775,7 +14129,7 @@
    "ffeindio"
   ],
   "note": "From English. Welsh word: dod o hyd i.",
-  "n": 27,
+  "n": 26,
   "ex": {
    "cy": "Dw i ddim yn medru ffeindio fy nghar.",
    "en": "I can't find my car."
@@ -13790,7 +14144,7 @@
    "sôn am"
   ],
   "day": 27,
-  "n": 28,
+  "n": 27,
   "ex": {
    "cy": "Mae hi'n sôn am ei theulu yn Gaiman.",
    "en": "She talks about her family in Gaiman."
@@ -13812,7 +14166,7 @@
    "bois"
   ],
   "note": "From English. Welsh word: hogyn.",
-  "n": 29,
+  "n": 28,
   "ex": {
    "cy": "Mae fy mrawd yn boi clên iawn.",
    "en": "My brother is a really nice guy."
@@ -13827,7 +14181,7 @@
    "trafod"
   ],
   "day": 27,
-  "n": 30,
+  "n": 29,
   "ex": {
    "cy": "Dan ni'n trafod y gwaith bob dydd.",
    "en": "We discuss the work every day."
@@ -13843,7 +14197,7 @@
   ],
   "day": 27,
   "note": "North Wales: gynno fo. Y Wladfa: mostly “gyda fe”.",
-  "n": 31,
+  "n": 30,
   "ex": {
    "cy": "Mae gyda fe gath fach ddu.",
    "en": "He has a little black cat."
@@ -13858,10 +14212,57 @@
    "anghytuno"
   ],
   "day": 27,
-  "n": 32,
+  "n": 31,
   "ex": {
    "cy": "Dw i'n anghytuno efo chdi, mêt.",
    "en": "I disagree with you, mate."
+  }
+ },
+ {
+  "id": "sp-gwella",
+  "cy": "gwella",
+  "en": "to improve, get better",
+  "pos": "verb",
+  "forms": [
+   "gwella"
+  ],
+  "day": 27,
+  "n": 32,
+  "ex": {
+   "cy": "Mae fy Nghymraeg i'n gwella.",
+   "en": "My Welsh is improving."
+  }
+ },
+ {
+  "id": "sp-pa-mor-bell",
+  "day": 27,
+  "n": 33,
+  "cy": "pa mor bell",
+  "en": "how far",
+  "pos": "phrase",
+  "forms": [
+   "pa mor bell"
+  ],
+  "note": "pa mor + soft mutation: pell → bell.",
+  "ex": {
+   "cy": "Pa mor bell ydy'r capel?",
+   "en": "How far is the chapel?"
+  }
+ },
+ {
+  "id": "sp-pa-mor-fawr",
+  "day": 27,
+  "n": 34,
+  "cy": "pa mor fawr",
+  "en": "how big",
+  "pos": "phrase",
+  "forms": [
+   "pa mor fawr"
+  ],
+  "note": "pa mor + soft mutation: mawr → fawr.",
+  "ex": {
+   "cy": "Pa mor fawr ydy'r dref?",
+   "en": "How big is the town?"
   }
  },
  {
@@ -14356,22 +14757,6 @@
   }
  },
  {
-  "id": "sp-shwmae",
-  "cy": "shwmae",
-  "en": "hello, how's it going",
-  "pos": "phrase",
-  "forms": [
-   "shwmae"
-  ],
-  "day": 29,
-  "note": "North Wales: sut mae.",
-  "n": 25,
-  "ex": {
-   "cy": "Shwmae, Gwyn! Wyt ti'n iawn?",
-   "en": "Hello, Gwyn! Are you okay?"
-  }
- },
- {
   "id": "sp-chwerthin",
   "cy": "chwerthin",
   "en": "to laugh",
@@ -14380,7 +14765,7 @@
    "chwerthin"
   ],
   "day": 29,
-  "n": 26,
+  "n": 25,
   "ex": {
    "cy": "Mae'r plant yn chwerthin lot heddiw.",
    "en": "The children are laughing a lot today."
@@ -14395,7 +14780,7 @@
    "gwaeddi"
   ],
   "day": 29,
-  "n": 27,
+  "n": 26,
   "ex": {
    "cy": "Peidiwch â gwaeddi, dw i'n gallu clywed chi.",
    "en": "Don't shout, I can hear you."
@@ -14411,7 +14796,7 @@
   ],
   "day": 29,
   "note": "North Wales: mae'n well gen i. Y Wladfa: mostly “mae'n well 'da fi”.",
-  "n": 28,
+  "n": 27,
   "ex": {
    "cy": "Mae'n well 'da fi de na choffi.",
    "en": "I prefer tea to coffee."
@@ -14426,7 +14811,7 @@
    "derbyn"
   ],
   "day": 29,
-  "n": 29,
+  "n": 28,
   "ex": {
    "cy": "Dw i'n derbyn y swydd newydd.",
    "en": "I'm accepting the new job."
@@ -14441,7 +14826,7 @@
    "gwenu"
   ],
   "day": 29,
-  "n": 30,
+  "n": 29,
   "ex": {
    "cy": "Mae hi'n gwenu achos mae hi'n hapus.",
    "en": "She's smiling because she's happy."
@@ -14456,7 +14841,7 @@
    "argymell"
   ],
   "day": 29,
-  "n": 31,
+  "n": 30,
   "ex": {
    "cy": "Dw i'n argymell y tŷ te yn Gaiman.",
    "en": "I recommend the tea house in Gaiman."
@@ -14471,10 +14856,79 @@
    "gwahodd"
   ],
   "day": 29,
-  "n": 32,
+  "n": 31,
   "ex": {
    "cy": "Dw i isio gwahodd fy ffrindiau i'r Eisteddfod.",
    "en": "I want to invite my friends to the Eisteddfod."
+  }
+ },
+ {
+  "id": "sp-tu-allan-i",
+  "cy": "tu allan i",
+  "en": "outside (of)",
+  "pos": "phrase",
+  "forms": [
+   "tu allan i"
+  ],
+  "day": 29,
+  "note": "South Wales: tu fas i. Y Wladfa: mostly “tu allan i”.",
+  "n": 32,
+  "ex": {
+   "cy": "Dw i'n aros tu allan i'r capel.",
+   "en": "I'm waiting outside the chapel."
+  }
+ },
+ {
+  "id": "sp-oes-gen-ti",
+  "day": 29,
+  "n": 33,
+  "cy": "oes gen ti",
+  "en": "do you have?",
+  "pos": "phrase",
+  "forms": [
+   "oes gen ti",
+   "oes gen ti gwestiwn",
+   "oes 'na"
+  ],
+  "note": "Followed by a soft mutation: Oes gen ti gwestiwn?",
+  "ex": {
+   "cy": "Oes gen ti gwestiwn?",
+   "en": "Do you have a question?"
+  }
+ },
+ {
+  "id": "sp-maen-rhaid-iddi-hi",
+  "day": 29,
+  "n": 34,
+  "cy": "mae'n rhaid iddi hi",
+  "en": "she has to",
+  "pos": "phrase",
+  "forms": [
+   "mae'n rhaid iddi hi",
+   "mae'n rhaid iddo fo",
+   "rhaid iddi hi"
+  ],
+  "note": "i fi, i ti, iddo fo, iddi hi, i ni, i chi, iddyn nhw.",
+  "ex": {
+   "cy": "Mae'n rhaid iddi hi fynd adra.",
+   "en": "She has to go home."
+  }
+ },
+ {
+  "id": "sp-dw-i-erioed-wedi-bod",
+  "day": 29,
+  "n": 35,
+  "cy": "dw i erioed wedi bod",
+  "en": "I've never been",
+  "pos": "phrase",
+  "forms": [
+   "dw i erioed wedi bod",
+   "erioed wedi bod"
+  ],
+  "note": "Dw i erioed wedi bod tu allan i’r Ariannin.",
+  "ex": {
+   "cy": "Dw i erioed wedi bod yn yr Ariannin.",
+   "en": "I've never been to Argentina."
   }
  },
  {
@@ -14983,7 +15437,7 @@
    "cy": "Mae nain yn gwneud teisen bob dydd Sul.",
    "en": "Grandma makes a cake every Sunday."
   },
-  "note": "Keep 'cacen ddu' as the set name. Keep 'cacen ddu' as the set name. Keep 'cacen ddu' as the set name. Keep 'cacen ddu' as the set name. Also heard: cacen (from English). Already in the course. Keep 'cacen ddu' as the set name. North Wales: cacen."
+  "note": "Keep 'cacen ddu' as the set name. Keep 'cacen ddu' as the set name. Keep 'cacen ddu' as the set name. Keep 'cacen ddu' as the set name. Keep 'cacen ddu' as the set name. Also heard: cacen (from English). Already in the course. Keep 'cacen ddu' as the set name. North Wales: cacen."
  },
  {
   "id": "sp-gyda-ni",
@@ -15025,21 +15479,6 @@
   }
  },
  {
-  "id": "sp-treulio",
-  "cy": "treulio",
-  "en": "to spend (time)",
-  "pos": "verb",
-  "forms": [
-   "treulio"
-  ],
-  "day": 30,
-  "n": 28,
-  "ex": {
-   "cy": "Dw i'n treulio'r haf efo fy nain yn Nhrevelin.",
-   "en": "I spend the summer with my grandmother in Trevelin."
-  }
- },
- {
   "id": "sp-gyda-nhw",
   "cy": "gyda nhw",
   "en": "they have",
@@ -15049,7 +15488,7 @@
   ],
   "day": 30,
   "note": "North Wales: gynnyn nhw. Y Wladfa: mostly “gyda nhw”.",
-  "n": 29,
+  "n": 28,
   "ex": {
    "cy": "Mae gyda nhw dŷ mawr yn Nhrelew.",
    "en": "They have a big house in Trelew."
@@ -15058,7 +15497,7 @@
  {
   "id": "sp-dros",
   "day": 30,
-  "n": 30,
+  "n": 29,
   "cy": "dros",
   "en": "over",
   "pos": "preposition",
@@ -15077,33 +15516,125 @@
   }
  },
  {
-  "id": "sp-benthyg",
-  "cy": "benthyg",
-  "en": "to borrow, to lend",
-  "pos": "verb",
-  "forms": [
-   "benthyg"
+  "id": "sp-wythnos",
+  "day": 30,
+  "n": 30,
+  "cy": "wythnos",
+  "en": "week",
+  "pos": "noun",
+  "gender": "f",
+  "videos": [
+   "ZROR48_kCsE",
+   "A6lwu29UIRc",
+   "2wx65QIg65Q",
+   "KC1zIuBKkdY"
   ],
+  "forms": [
+   "wythnos",
+   "dwy wythnos",
+   "pythefnos"
+  ],
+  "ex": {
+   "cy": "Dw i yma am wythnos.",
+   "en": "I'm here for a week."
+  },
+  "note": "dwy wythnos or pythefnos = a fortnight."
+ },
+ {
+  "id": "sp-diwethaf",
   "day": 30,
   "n": 31,
+  "cy": "diwethaf",
+  "en": "last",
+  "pos": "adjective",
+  "videos": [
+   "A6lwu29UIRc"
+  ],
+  "forms": [
+   "diwethaf",
+   "ddiwetha",
+   "dwetha",
+   "diwetha"
+  ],
   "ex": {
-   "cy": "Ga i fenthyg dy gar fory, plis?",
-   "en": "Can I borrow your car tomorrow, please?"
+   "cy": "Es i i'r capel wythnos diwethaf.",
+   "en": "I went to the chapel last week."
+  },
+  "note": "Spoken: dwetha."
+ },
+ {
+  "id": "sp-gwelais-i",
+  "day": 30,
+  "n": 32,
+  "cy": "gwelais i",
+  "en": "I saw",
+  "pos": "verb-form",
+  "forms": [
+   "gwelais i",
+   "weles i",
+   "welais i",
+   "mi welais i"
+  ],
+  "note": "-ais i is the “I did” ending. Spoken: weles i; also wnes i weld.",
+  "ex": {
+   "cy": "Gwelais i fo yn y dref.",
+   "en": "I saw him in town."
   }
  },
  {
-  "id": "sp-costio",
-  "cy": "costio",
-  "en": "to cost",
-  "pos": "verb",
-  "forms": [
-   "costio"
-  ],
+  "id": "sp-dechreuais-i",
   "day": 30,
-  "n": 32,
+  "n": 33,
+  "cy": "dechreuais i",
+  "en": "I started",
+  "pos": "verb-form",
+  "forms": [
+   "dechreuais i",
+   "mi ddechreuais i",
+   "ddechreuais i",
+   "ddechreues i"
+  ],
+  "note": "Mi ddechreuais i ddysgu Cymraeg … yn ôl.",
   "ex": {
-   "cy": "Faint mae'r tocyn bws yn costio?",
-   "en": "How much does the bus ticket cost?"
+   "cy": "Mi ddechreuais i ddysgu Cymraeg yn yr ysgol.",
+   "en": "I started learning Welsh at school."
+  }
+ },
+ {
+  "id": "sp-deunaw",
+  "day": 30,
+  "n": 34,
+  "cy": "deunaw",
+  "en": "eighteen",
+  "pos": "number",
+  "forms": [
+   "deunaw",
+   "un deg wyth",
+   "ddeunaw"
+  ],
+  "note": "Also: un deg wyth. After numbers the noun stays singular: deunaw diwrnod.",
+  "ex": {
+   "cy": "Mae deunaw o bobl yma.",
+   "en": "There are eighteen people here."
+  }
+ },
+ {
+  "id": "sp-dwy-fil",
+  "day": 30,
+  "n": 35,
+  "cy": "dwy fil",
+  "en": "two thousand",
+  "pos": "number",
+  "forms": [
+   "dwy fil",
+   "ddwy fil",
+   "dwy fil dau ddeg un",
+   "dwy fil ac un ar hugain"
+  ],
+  "note": "Years: dwy fil dau ddeg un = 2021.",
+  "ex": {
+   "cy": "Mae dwy fil o bobl yn byw yma.",
+   "en": "Two thousand people live here."
   }
  },
  {
@@ -15424,29 +15955,9 @@
   }
  },
  {
-  "id": "sp-yw",
-  "day": 31,
-  "n": 17,
-  "cy": "yw",
-  "en": "is",
-  "pos": "verb-form",
-  "note": "beth yw...? = what is...? north: ydy.",
-  "videos": [
-   "JZC_q1ZuDik",
-   "9EHbcemdpd8"
-  ],
-  "forms": [
-   "yw"
-  ],
-  "ex": {
-   "cy": "Beth yw hwnna?",
-   "en": "What is that?"
-  }
- },
- {
   "id": "sp-cwmni",
   "day": 31,
-  "n": 18,
+  "n": 17,
   "cy": "cwmni",
   "en": "company",
   "pos": "noun",
@@ -15473,7 +15984,7 @@
   ],
   "day": 31,
   "note": "North Wales: o lle.",
-  "n": 19,
+  "n": 18,
   "ex": {
    "cy": "O ble dach chi'n dod?",
    "en": "Where do you come from?"
@@ -15488,7 +15999,7 @@
    "croesi"
   ],
   "day": 31,
-  "n": 20,
+  "n": 19,
   "ex": {
    "cy": "Dan ni'n croesi'r Andes ar y bws.",
    "en": "We're crossing the Andes on the bus."
@@ -15504,7 +16015,7 @@
   ],
   "day": 31,
   "note": "North Wales: ia.",
-  "n": 21,
+  "n": 20,
   "ex": {
    "cy": "Ie, dw i'n byw yn Esquel.",
    "en": "Yes, that's right, I live in Esquel."
@@ -15520,7 +16031,7 @@
   ],
   "day": 31,
   "note": "North Wales: ydach chi.",
-  "n": 22,
+  "n": 21,
   "ex": {
    "cy": "Ydych chi'n siarad Cymraeg?",
    "en": "Do you speak Welsh?"
@@ -15536,7 +16047,7 @@
   ],
   "day": 31,
   "note": "North Wales: prysur. Y Wladfa: mostly “prysur”.",
-  "n": 23,
+  "n": 22,
   "ex": {
    "cy": "Dw i'n bishi iawn yn y gwaith heddiw.",
    "en": "I'm very busy at work today."
@@ -15552,7 +16063,7 @@
   ],
   "day": 31,
   "note": "North Wales: mae o. Y Wladfa: mostly “mae o”.",
-  "n": 24,
+  "n": 23,
   "ex": {
    "cy": "Mae e'n gweithio yn y caffi heddiw.",
    "en": "He's working in the café today."
@@ -15568,7 +16079,7 @@
   ],
   "day": 31,
   "note": "North Wales: sâl.",
-  "n": 25,
+  "n": 24,
   "ex": {
    "cy": "Mae fy mab yn dost heddiw.",
    "en": "My son is ill today."
@@ -15583,7 +16094,7 @@
    "hedfan"
   ],
   "day": 31,
-  "n": 26,
+  "n": 25,
   "ex": {
    "cy": "Dan ni'n hedfan i Gaerdydd fory.",
    "en": "We're flying to Cardiff tomorrow."
@@ -15598,7 +16109,7 @@
    "nofio"
   ],
   "day": 31,
-  "n": 27,
+  "n": 26,
   "ex": {
    "cy": "Dw i'n hoffi nofio yn Afon Camwy.",
    "en": "I like swimming in the Chubut River."
@@ -15614,7 +16125,7 @@
   ],
   "day": 31,
   "note": "North Wales: isio bwyd.",
-  "n": 28,
+  "n": 27,
   "ex": {
    "cy": "Mae chwant bwyd arna i rŵan.",
    "en": "I'm hungry now."
@@ -15629,7 +16140,7 @@
    "cynilo"
   ],
   "day": 31,
-  "n": 29,
+  "n": 28,
   "ex": {
    "cy": "Dw i'n cynilo pres i fynd i Gymru.",
    "en": "I'm saving money to go to Wales."
@@ -15645,7 +16156,7 @@
   ],
   "day": 31,
   "note": "North Wales: sut.",
-  "n": 30,
+  "n": 29,
   "ex": {
    "cy": "Shwt dach chi'n dweud hynna yn Gymraeg?",
    "en": "How do you say that in Welsh?"
@@ -15660,7 +16171,7 @@
    "beicio"
   ],
   "day": 31,
-  "n": 31,
+  "n": 30,
   "ex": {
    "cy": "Mae hi'n beicio i'r ysgol bob dydd.",
    "en": "She cycles to school every day."
@@ -15676,10 +16187,46 @@
   ],
   "day": 31,
   "note": "North Wales: poeth.",
-  "n": 32,
+  "n": 31,
   "ex": {
    "cy": "Mae'r te yn rhy dwym i fi.",
    "en": "The tea is too hot for me."
+  }
+ },
+ {
+  "id": "sp-ymarfer",
+  "day": 31,
+  "n": 32,
+  "cy": "ymarfer",
+  "en": "to practise",
+  "pos": "verb",
+  "videos": [
+   "VHe9XPFHb8E"
+  ],
+  "forms": [
+   "ymarfer"
+  ],
+  "ex": {
+   "cy": "Mae rhaid i fi ymarfer bob dydd.",
+   "en": "I have to practise every day."
+  }
+ },
+ {
+  "id": "sp-ron-in-arfer",
+  "day": 31,
+  "n": 33,
+  "cy": "ro'n i'n arfer",
+  "en": "I used to",
+  "pos": "phrase",
+  "forms": [
+   "ro'n i'n arfer",
+   "o'n i'n arfer",
+   "roeddwn i'n arfer"
+  ],
+  "note": "Ro’n i’n arfer byw … = I used to live ….",
+  "ex": {
+   "cy": "Ro'n i'n arfer byw yn y dref.",
+   "en": "I used to live in town."
   }
  },
  {
@@ -16312,7 +16859,7 @@
    "cy": "Sut dach chi'n deud hwnna yn Gymraeg?",
    "en": "How do you say that in Welsh?"
   },
-  "note": "..?. ..?. ..?. ..?. South Wales: Shwt ych chi'n gweud ...?."
+  "note": "..?. ..?. ..?. ..?. ..?. South Wales: Shwt ych chi'n gweud ...?."
  },
  {
   "id": "sp-arafach",
@@ -16436,31 +16983,9 @@
   }
  },
  {
-  "id": "sp-wythnos",
-  "day": 33,
-  "n": 12,
-  "cy": "wythnos",
-  "en": "week",
-  "pos": "noun",
-  "gender": "f",
-  "videos": [
-   "ZROR48_kCsE",
-   "A6lwu29UIRc",
-   "2wx65QIg65Q",
-   "KC1zIuBKkdY"
-  ],
-  "forms": [
-   "wythnos"
-  ],
-  "ex": {
-   "cy": "Dw i yma am wythnos.",
-   "en": "I'm here for a week."
-  }
- },
- {
   "id": "sp-o-gwmpas",
   "day": 33,
-  "n": 13,
+  "n": 12,
   "cy": "o gwmpas",
   "en": "around",
   "pos": "phrase",
@@ -16482,7 +17007,7 @@
  {
   "id": "sp-diolch-yn-fawr-iawn",
   "day": 33,
-  "n": 14,
+  "n": 13,
   "cy": "diolch yn fawr iawn",
   "en": "thank you very much",
   "pos": "phrase",
@@ -16501,7 +17026,7 @@
  {
   "id": "sp-roeddwn-i",
   "day": 33,
-  "n": 15,
+  "n": 14,
   "cy": "roeddwn i",
   "en": "I was",
   "pos": "verb-form",
@@ -16524,7 +17049,7 @@
  {
   "id": "sp-cyngor",
   "day": 33,
-  "n": 16,
+  "n": 15,
   "cy": "cyngor",
   "en": "council",
   "pos": "noun",
@@ -16544,7 +17069,7 @@
  {
   "id": "sp-sgwrs",
   "day": 33,
-  "n": 17,
+  "n": 16,
   "cy": "sgwrs",
   "en": "chat, conversation",
   "pos": "noun",
@@ -16565,7 +17090,7 @@
  {
   "id": "sp-cryf",
   "day": 33,
-  "n": 18,
+  "n": 17,
   "cy": "cryf",
   "en": "strong",
   "pos": "adjective",
@@ -16586,7 +17111,7 @@
  {
   "id": "sp-sgwrsio",
   "day": 33,
-  "n": 19,
+  "n": 18,
   "cy": "sgwrsio",
   "en": "to chat",
   "pos": "verb",
@@ -16606,7 +17131,7 @@
  {
   "id": "sp-banc",
   "day": 33,
-  "n": 20,
+  "n": 19,
   "cy": "banc",
   "en": "bank",
   "pos": "noun",
@@ -16625,7 +17150,7 @@
  {
   "id": "sp-am-ddim",
   "day": 33,
-  "n": 21,
+  "n": 20,
   "cy": "am ddim",
   "en": "for free",
   "pos": "phrase",
@@ -16650,7 +17175,7 @@
    "plannu"
   ],
   "day": 33,
-  "n": 22,
+  "n": 21,
   "ex": {
    "cy": "Dan ni'n plannu yn y gwanwyn.",
    "en": "We plant in the spring."
@@ -16659,7 +17184,7 @@
  {
   "id": "sp-tocio",
   "day": 33,
-  "n": 23,
+  "n": 22,
   "cy": "tocio",
   "en": "to trim, prune",
   "pos": "verb",
@@ -16683,7 +17208,7 @@
    "ffermio"
   ],
   "day": 33,
-  "n": 24,
+  "n": 23,
   "ex": {
    "cy": "Mae fy nhad yn ffermio yn Nyffryn Camwy.",
    "en": "My father farms in the Chubut Valley."
@@ -16698,7 +17223,7 @@
    "bwydo"
   ],
   "day": 33,
-  "n": 25,
+  "n": 24,
   "ex": {
    "cy": "Dw i'n bwydo'r gath bob bore.",
    "en": "I feed the cat every morning."
@@ -16707,7 +17232,7 @@
  {
   "id": "sp-edrych",
   "day": 33,
-  "n": 26,
+  "n": 25,
   "cy": "edrych",
   "en": "to look",
   "pos": "verb",
@@ -16734,7 +17259,7 @@
   ],
   "day": 33,
   "note": "North Wales: isio.",
-  "n": 27,
+  "n": 26,
   "ex": {
    "cy": "Dw i'n moyn paned o de, plis.",
    "en": "I want a cup of tea, please."
@@ -16749,8 +17274,8 @@
   "forms": [
    "ymgom"
   ],
-  "note": "Ymgom is a bit literary. Ymgom is a bit literary. Ymgom is a bit literary. Ymgom is a bit literary. Also heard: sgwrs (from English). Sgwrs comes from English 'discourse'. Ymgom is a bit literary.",
-  "n": 28,
+  "note": "Ymgom is a bit literary. Ymgom is a bit literary. Ymgom is a bit literary. Ymgom is a bit literary. Ymgom is a bit literary. Also heard: sgwrs (from English). Sgwrs comes from English 'discourse'. Ymgom is a bit literary.",
+  "n": 27,
   "ex": {
    "cy": "Ges i ymgom ddiddorol efo Nain ddoe.",
    "en": "I had an interesting conversation with Gran yesterday."
@@ -16765,7 +17290,7 @@
    "magu"
   ],
   "day": 33,
-  "n": 29,
+  "n": 28,
   "ex": {
    "cy": "Maen nhw wedi magu pump o blant.",
    "en": "They have raised five children."
@@ -16780,26 +17305,10 @@
    "adeiladu"
   ],
   "day": 33,
-  "n": 30,
+  "n": 29,
   "ex": {
    "cy": "Wnaeth y Gwladfawyr adeiladu capel yn Gaiman.",
    "en": "The Welsh settlers built a chapel in Gaiman."
-  }
- },
- {
-  "id": "sp-tu-allan-i",
-  "cy": "tu allan i",
-  "en": "outside (of)",
-  "pos": "phrase",
-  "forms": [
-   "tu allan i"
-  ],
-  "day": 33,
-  "note": "South Wales: tu fas i. Y Wladfa: mostly “tu allan i”.",
-  "n": 31,
-  "ex": {
-   "cy": "Mae'r car tu allan i'r caffi.",
-   "en": "The car is outside the café."
   }
  },
  {
@@ -16811,7 +17320,7 @@
    "tyfu"
   ],
   "day": 33,
-  "n": 32,
+  "n": 30,
   "ex": {
    "cy": "Mae'r plant wedi tyfu llawer.",
    "en": "The children have grown a lot."
@@ -17368,21 +17877,6 @@
   "ex": {
    "cy": "Wnes i dyfu i fyny yn Nhrelew.",
    "en": "I grew up in Trelew."
-  }
- },
- {
-  "id": "sp-gwella",
-  "cy": "gwella",
-  "en": "to improve, get better",
-  "pos": "verb",
-  "forms": [
-   "gwella"
-  ],
-  "day": 34,
-  "n": 32,
-  "ex": {
-   "cy": "Mae fy Nghymraeg i'n gwella bob dydd.",
-   "en": "My Welsh is improving every day."
   }
  },
  {
@@ -18780,29 +19274,9 @@
   }
  },
  {
-  "id": "sp-hoff",
-  "day": 38,
-  "n": 12,
-  "cy": "hoff",
-  "en": "favourite; fond",
-  "pos": "adjective",
-  "note": "precedes noun; hoff iawn o = very fond of.",
-  "videos": [
-   "2wx65QIg65Q",
-   "FtAjyCUDCmQ"
-  ],
-  "forms": [
-   "hoff"
-  ],
-  "ex": {
-   "cy": "Caws ydy fy hoff fwyd i.",
-   "en": "Cheese is my favourite food."
-  }
- },
- {
   "id": "sp-tua",
   "day": 38,
-  "n": 13,
+  "n": 12,
   "cy": "tua",
   "en": "about, around",
   "pos": "preposition",
@@ -18821,7 +19295,7 @@
  {
   "id": "sp-ta-38",
   "day": 38,
-  "n": 14,
+  "n": 13,
   "cy": "'ta",
   "en": "or",
   "pos": "conjunction",
@@ -18842,7 +19316,7 @@
  {
   "id": "sp-cymaint",
   "day": 38,
-  "n": 15,
+  "n": 14,
   "cy": "cymaint",
   "en": "so much, so many",
   "pos": "phrase",
@@ -18864,7 +19338,7 @@
  {
   "id": "sp-i-lawr",
   "day": 38,
-  "n": 16,
+  "n": 15,
   "cy": "i lawr",
   "en": "down",
   "pos": "phrase",
@@ -18882,7 +19356,7 @@
  {
   "id": "sp-rygbi",
   "day": 38,
-  "n": 17,
+  "n": 16,
   "cy": "rygbi",
   "en": "rugby",
   "pos": "noun",
@@ -18901,7 +19375,7 @@
  {
   "id": "sp-mor-38",
   "day": 38,
-  "n": 18,
+  "n": 17,
   "cy": "môr",
   "en": "sea",
   "pos": "noun",
@@ -18920,7 +19394,7 @@
  {
   "id": "sp-oedden-nhw",
   "day": 38,
-  "n": 19,
+  "n": 18,
   "cy": "oedden nhw",
   "en": "they were",
   "pos": "verb-form",
@@ -18938,7 +19412,7 @@
  {
   "id": "sp-fferm",
   "day": 38,
-  "n": 20,
+  "n": 19,
   "cy": "fferm",
   "en": "farm",
   "pos": "noun",
@@ -18958,7 +19432,7 @@
  {
   "id": "sp-clust",
   "day": 38,
-  "n": 21,
+  "n": 20,
   "cy": "clust",
   "en": "ear",
   "pos": "noun",
@@ -18984,7 +19458,7 @@
    "neidio"
   ],
   "day": 38,
-  "n": 22,
+  "n": 21,
   "ex": {
    "cy": "Wnaeth y ci neidio i'r môr.",
    "en": "The dog jumped into the sea."
@@ -18999,7 +19473,7 @@
    "pacio"
   ],
   "day": 38,
-  "n": 23,
+  "n": 22,
   "ex": {
    "cy": "Dan ni'n pacio i fynd i Esquel.",
    "en": "We're packing to go to Esquel."
@@ -19014,7 +19488,7 @@
    "taflu"
   ],
   "day": 38,
-  "n": 24,
+  "n": 23,
   "ex": {
    "cy": "Mae'r hogyn yn taflu bisged i'r ci.",
    "en": "The boy is throwing a biscuit to the dog."
@@ -19029,7 +19503,7 @@
    "diffodd"
   ],
   "day": 38,
-  "n": 25,
+  "n": 24,
   "ex": {
    "cy": "Cofiwch ddiffodd hwn cyn gadael.",
    "en": "Remember to switch this off before leaving."
@@ -19044,7 +19518,7 @@
    "gwthio"
   ],
   "day": 38,
-  "n": 26,
+  "n": 25,
   "ex": {
    "cy": "Dw i'n gwthio fy meic i fyny.",
    "en": "I'm pushing my bike up."
@@ -19059,7 +19533,7 @@
    "gofalu am"
   ],
   "day": 38,
-  "n": 27,
+  "n": 26,
   "ex": {
    "cy": "Dw i'n gofalu am y plant heddiw.",
    "en": "I'm looking after the children today."
@@ -19074,7 +19548,7 @@
    "tacluso"
   ],
   "day": 38,
-  "n": 28,
+  "n": 27,
   "ex": {
    "cy": "Dw i isio tacluso fy stafell heno.",
    "en": "I want to tidy my room tonight."
@@ -19089,7 +19563,7 @@
    "maddau"
   ],
   "day": 38,
-  "n": 29,
+  "n": 28,
   "ex": {
    "cy": "Wnei di faddau i fi, plis?",
    "en": "Will you forgive me, please?"
@@ -19104,7 +19578,7 @@
    "tynnu"
   ],
   "day": 38,
-  "n": 30,
+  "n": 29,
   "ex": {
    "cy": "Mae'r plentyn yn tynnu car bach.",
    "en": "The child is pulling a little car."
@@ -19119,7 +19593,7 @@
    "cynnau"
   ],
   "day": 38,
-  "n": 31,
+  "n": 30,
   "ex": {
    "cy": "Wnei di gynnau hwnna, plis?",
    "en": "Will you switch that on, please?"
@@ -19135,7 +19609,7 @@
   ],
   "day": 38,
   "note": "North Wales: mae'n ddrwg gen i.",
-  "n": 32,
+  "n": 31,
   "ex": {
    "cy": "Mae'n flin 'da fi, wnes i anghofio.",
    "en": "I'm sorry, I forgot."
@@ -19746,27 +20220,9 @@
   }
  },
  {
-  "id": "sp-ymarfer",
-  "day": 40,
-  "n": 2,
-  "cy": "ymarfer",
-  "en": "to practise",
-  "pos": "verb",
-  "videos": [
-   "VHe9XPFHb8E"
-  ],
-  "forms": [
-   "ymarfer"
-  ],
-  "ex": {
-   "cy": "Dw i isio ymarfer fy Nghymraeg.",
-   "en": "I want to practise my Welsh."
-  }
- },
- {
   "id": "sp-awgrymu",
   "day": 40,
-  "n": 3,
+  "n": 2,
   "cy": "awgrymu",
   "en": "to suggest",
   "pos": "verb",
@@ -19784,7 +20240,7 @@
  {
   "id": "sp-dylen-ni",
   "day": 40,
-  "n": 4,
+  "n": 3,
   "cy": "dylen ni",
   "en": "we should",
   "pos": "verb-form",
@@ -19802,7 +20258,7 @@
  {
   "id": "sp-edrych-ymlaen",
   "day": 40,
-  "n": 5,
+  "n": 4,
   "cy": "edrych ymlaen",
   "en": "to look forward",
   "pos": "phrase",
@@ -19821,7 +20277,7 @@
  {
   "id": "sp-cystadlu",
   "day": 40,
-  "n": 6,
+  "n": 5,
   "cy": "cystadlu",
   "en": "to compete",
   "pos": "verb",
@@ -19841,7 +20297,7 @@
  {
   "id": "sp-dwsin",
   "day": 40,
-  "n": 7,
+  "n": 6,
   "cy": "dwsin",
   "en": "dozen",
   "pos": "noun",
@@ -19860,7 +20316,7 @@
  {
   "id": "sp-hyn",
   "day": 40,
-  "n": 8,
+  "n": 7,
   "cy": "hŷn",
   "en": "older",
   "pos": "adjective",
@@ -19880,7 +20336,7 @@
  {
   "id": "sp-dim-byd",
   "day": 40,
-  "n": 9,
+  "n": 8,
   "cy": "dim byd",
   "en": "nothing",
   "pos": "phrase",
@@ -19899,7 +20355,7 @@
  {
   "id": "sp-unig",
   "day": 40,
-  "n": 10,
+  "n": 9,
   "cy": "unig",
   "en": "only",
   "pos": "adjective",
@@ -19918,7 +20374,7 @@
  {
   "id": "sp-doedden-ni",
   "day": 40,
-  "n": 11,
+  "n": 10,
   "cy": "doedden ni",
   "en": "we weren't",
   "pos": "verb-form",
@@ -19938,7 +20394,7 @@
  {
   "id": "sp-fues-i",
   "day": 40,
-  "n": 12,
+  "n": 11,
   "cy": "fues i",
   "en": "I was, I went",
   "pos": "verb-form",
@@ -19957,7 +20413,7 @@
  {
   "id": "sp-ail",
   "day": 40,
-  "n": 13,
+  "n": 12,
   "cy": "ail",
   "en": "second",
   "pos": "adjective",
@@ -19976,7 +20432,7 @@
  {
   "id": "sp-sel",
   "day": 40,
-  "n": 14,
+  "n": 13,
   "cy": "sêl",
   "en": "sale",
   "pos": "noun",
@@ -19996,7 +20452,7 @@
  {
   "id": "sp-henoed",
   "day": 40,
-  "n": 15,
+  "n": 14,
   "cy": "henoed",
   "en": "old people, elderly",
   "pos": "noun",
@@ -20015,7 +20471,7 @@
  {
   "id": "sp-syndod",
   "day": 40,
-  "n": 16,
+  "n": 15,
   "cy": "syndod",
   "en": "surprise",
   "pos": "noun",
@@ -20035,7 +20491,7 @@
  {
   "id": "sp-canolfan-hamdden",
   "day": 40,
-  "n": 17,
+  "n": 16,
   "cy": "canolfan hamdden",
   "en": "leisure centre",
   "pos": "noun",
@@ -20054,7 +20510,7 @@
  {
   "id": "sp-dosbarth",
   "day": 40,
-  "n": 18,
+  "n": 17,
   "cy": "dosbarth",
   "en": "class",
   "pos": "noun",
@@ -20073,7 +20529,7 @@
  {
   "id": "sp-ambell-waith",
   "day": 40,
-  "n": 19,
+  "n": 18,
   "cy": "ambell waith",
   "en": "sometimes",
   "pos": "phrase",
@@ -20089,28 +20545,9 @@
   }
  },
  {
-  "id": "sp-rhaid",
-  "day": 40,
-  "n": 20,
-  "cy": "rhaid",
-  "en": "necessity, must",
-  "pos": "noun",
-  "gender": "m",
-  "videos": [
-   "A6lwu29UIRc"
-  ],
-  "forms": [
-   "rhaid"
-  ],
-  "ex": {
-   "cy": "Rhaid i fi fynd rŵan.",
-   "en": "I must go now."
-  }
- },
- {
   "id": "sp-ffasiwn",
   "day": 40,
-  "n": 21,
+  "n": 19,
   "cy": "ffasiwn",
   "en": "fashion",
   "pos": "noun",
@@ -20129,7 +20566,7 @@
  {
   "id": "sp-pobman",
   "day": 40,
-  "n": 22,
+  "n": 20,
   "cy": "pobman",
   "en": "everywhere",
   "pos": "adverb",
@@ -20154,7 +20591,7 @@
    "methu"
   ],
   "day": 40,
-  "n": 23,
+  "n": 21,
   "ex": {
    "cy": "Dw i'n methu cysgu heno.",
    "en": "I can't sleep tonight."
@@ -20163,7 +20600,7 @@
  {
   "id": "sp-fan-na",
   "day": 40,
-  "n": 24,
+  "n": 22,
   "cy": "fan 'na",
   "en": "there",
   "pos": "phrase",
@@ -20192,7 +20629,7 @@
    "syrpréis"
   ],
   "note": "From English. Welsh word: syndod.",
-  "n": 25,
+  "n": 23,
   "ex": {
    "cy": "Roedd y gacen yn syrpréis mawr i Mam.",
    "en": "The cake was a big surprise for Mum."
@@ -20208,7 +20645,7 @@
   ],
   "day": 40,
   "note": "North Wales: well gen i. Y Wladfa: mostly “well 'da fi”.",
-  "n": 26,
+  "n": 24,
   "ex": {
    "cy": "Mae'n well 'da fi de na choffi.",
    "en": "I prefer tea to coffee."
@@ -20224,7 +20661,7 @@
    "arwerthiant"
   ],
   "note": "Also heard: sêl (from English). A bit formal; also used for an auction.",
-  "n": 27,
+  "n": 25,
   "ex": {
    "cy": "Mae 'na arwerthiant mawr yn y siop heddiw.",
    "en": "There's a big sale in the shop today."
@@ -20239,7 +20676,7 @@
    "llwyddo"
   ],
   "day": 40,
-  "n": 28,
+  "n": 26,
   "ex": {
    "cy": "Mae hi wedi llwyddo yn yr ysgol.",
    "en": "She has succeeded at school."
@@ -20254,7 +20691,7 @@
    "ysmygu"
   ],
   "day": 40,
-  "n": 29,
+  "n": 27,
   "ex": {
    "cy": "Dydy fy nhad ddim yn ysmygu rŵan.",
    "en": "My father doesn't smoke now."
@@ -20269,35 +20706,67 @@
    "gweini"
   ],
   "day": 40,
-  "n": 30,
+  "n": 28,
   "ex": {
    "cy": "Dw i'n gweini coffi yn y caffi heddiw.",
    "en": "I'm serving coffee in the café today."
   }
  },
  {
-  "id": "sp-diwethaf",
-  "day": 41,
-  "n": 1,
-  "cy": "diwethaf",
-  "en": "last",
+  "id": "sp-sbeshial",
+  "day": 40,
+  "cy": "sbeshial",
+  "en": "special",
   "pos": "adjective",
+  "note": "from English. From English. Welsh word: arbennig.",
   "videos": [
-   "A6lwu29UIRc"
+   "ufKf4eORcKA"
   ],
   "forms": [
-   "diwethaf",
-   "ddiwetha"
+   "sbeshial"
   ],
+  "n": 29,
   "ex": {
-   "cy": "Es i i Esquel wythnos ddiwethaf.",
-   "en": "I went to Esquel last week."
+   "cy": "Mae'r te Cymreig yn Gaiman yn sbeshial.",
+   "en": "The Welsh tea in Gaiman is special."
+  }
+ },
+ {
+  "id": "sp-cynorthwyo",
+  "day": 40,
+  "cy": "cynorthwyo",
+  "en": "to help, assist",
+  "pos": "verb",
+  "forms": [
+   "cynorthwyo"
+  ],
+  "note": "Also heard: helpu (from English). A bit formal but understood everywhere.",
+  "n": 30,
+  "ex": {
+   "cy": "Dw i'n cynorthwyo yn y capel bob dydd Sul.",
+   "en": "I help at the chapel every Sunday."
+  }
+ },
+ {
+  "id": "sp-shwmae",
+  "cy": "shwmae",
+  "en": "hello, how's it going",
+  "pos": "phrase",
+  "forms": [
+   "shwmae"
+  ],
+  "day": 40,
+  "note": "North Wales: sut mae.",
+  "n": 31,
+  "ex": {
+   "cy": "Shwmae, Gwyn! Wyt ti'n iawn?",
+   "en": "Hello, Gwyn! Are you okay?"
   }
  },
  {
   "id": "sp-maes",
   "day": 41,
-  "n": 2,
+  "n": 1,
   "cy": "maes",
   "en": "field, festival ground",
   "pos": "noun",
@@ -20316,7 +20785,7 @@
  {
   "id": "sp-aru",
   "day": 41,
-  "n": 3,
+  "n": 2,
   "cy": "'aru",
   "en": "did (past marker)",
   "pos": "particle",
@@ -20335,7 +20804,7 @@
  {
   "id": "sp-gwobr",
   "day": 41,
-  "n": 4,
+  "n": 3,
   "cy": "gwobr",
   "en": "prize",
   "pos": "noun",
@@ -20355,7 +20824,7 @@
  {
   "id": "sp-gawson-ni",
   "day": 41,
-  "n": 5,
+  "n": 4,
   "cy": "gawson ni",
   "en": "we got",
   "pos": "verb-form",
@@ -20374,7 +20843,7 @@
  {
   "id": "sp-lleill",
   "day": 41,
-  "n": 6,
+  "n": 5,
   "cy": "lleill",
   "en": "the others",
   "pos": "pronoun",
@@ -20392,7 +20861,7 @@
  {
   "id": "sp-proffesiynol",
   "day": 41,
-  "n": 7,
+  "n": 6,
   "cy": "proffesiynol",
   "en": "professional",
   "pos": "adjective",
@@ -20411,7 +20880,7 @@
  {
   "id": "sp-gwyntog",
   "day": 41,
-  "n": 8,
+  "n": 7,
   "cy": "gwyntog",
   "en": "windy",
   "pos": "adjective",
@@ -20430,7 +20899,7 @@
  {
   "id": "sp-codi",
   "day": 41,
-  "n": 9,
+  "n": 8,
   "cy": "codi",
   "en": "to raise",
   "pos": "verb",
@@ -20451,7 +20920,7 @@
  {
   "id": "sp-mi",
   "day": 41,
-  "n": 10,
+  "n": 9,
   "cy": "mi",
   "en": "(affirmative particle)",
   "pos": "particle",
@@ -20471,7 +20940,7 @@
  {
   "id": "sp-bendigedig",
   "day": 41,
-  "n": 11,
+  "n": 10,
   "cy": "bendigedig",
   "en": "wonderful",
   "pos": "adjective",
@@ -20490,7 +20959,7 @@
  {
   "id": "sp-trefnu",
   "day": 41,
-  "n": 12,
+  "n": 11,
   "cy": "trefnu",
   "en": "to organise",
   "pos": "verb",
@@ -20510,7 +20979,7 @@
  {
   "id": "sp-cyngerdd",
   "day": 41,
-  "n": 13,
+  "n": 12,
   "cy": "cyngerdd",
   "en": "concert",
   "pos": "noun",
@@ -20531,7 +21000,7 @@
  {
   "id": "sp-canolfan",
   "day": 41,
-  "n": 14,
+  "n": 13,
   "cy": "canolfan",
   "en": "centre",
   "pos": "noun",
@@ -20551,7 +21020,7 @@
  {
   "id": "sp-edrych-ar-ol",
   "day": 41,
-  "n": 15,
+  "n": 14,
   "cy": "edrych ar ôl",
   "en": "to look after",
   "pos": "phrase",
@@ -20569,7 +21038,7 @@
  {
   "id": "sp-golff",
   "day": 41,
-  "n": 16,
+  "n": 15,
   "cy": "golff",
   "en": "golf",
   "pos": "noun",
@@ -20588,7 +21057,7 @@
  {
   "id": "sp-ble",
   "day": 41,
-  "n": 17,
+  "n": 16,
   "cy": "ble",
   "en": "where",
   "pos": "adverb",
@@ -20607,7 +21076,7 @@
  {
   "id": "sp-symudais-i",
   "day": 41,
-  "n": 18,
+  "n": 17,
   "cy": "symudais i",
   "en": "I moved",
   "pos": "verb-form",
@@ -20625,7 +21094,7 @@
  {
   "id": "sp-clos",
   "day": 41,
-  "n": 19,
+  "n": 18,
   "cy": "clos",
   "en": "close, tight-knit",
   "pos": "adjective",
@@ -20645,7 +21114,7 @@
  {
   "id": "sp-byddwn-i",
   "day": 41,
-  "n": 20,
+  "n": 19,
   "cy": "byddwn i",
   "en": "I would",
   "pos": "verb-form",
@@ -20664,7 +21133,7 @@
  {
   "id": "sp-oddi-yma",
   "day": 41,
-  "n": 21,
+  "n": 20,
   "cy": "oddi yma",
   "en": "away from here",
   "pos": "phrase",
@@ -20692,7 +21161,7 @@
    "sortio"
   ],
   "note": "From English. Welsh word: trefnu.",
-  "n": 22,
+  "n": 21,
   "ex": {
    "cy": "Dw i'n mynd i sortio'r stafell heddiw.",
    "en": "I'm going to sort out the room today."
@@ -20708,7 +21177,7 @@
   ],
   "day": 41,
   "note": "North Wales: sgen i. Y Wladfa: mostly “s'da fi”.",
-  "n": 23,
+  "n": 22,
   "ex": {
    "cy": "S'da fi ddim pres heddiw.",
    "en": "I don't have any money today."
@@ -20724,7 +21193,7 @@
   ],
   "day": 41,
   "note": "North Wales: sgynnoch chi. Y Wladfa: mostly “s'da chi”.",
-  "n": 24,
+  "n": 23,
   "ex": {
    "cy": "S'da chi amser heddiw?",
    "en": "Do you have time today?"
@@ -20739,7 +21208,7 @@
    "parcio"
   ],
   "day": 41,
-  "n": 25,
+  "n": 24,
   "ex": {
    "cy": "Ga i barcio'r car fan hyn, plis?",
    "en": "May I park the car here, please?"
@@ -20754,7 +21223,7 @@
    "dod i nabod"
   ],
   "day": 41,
-  "n": 26,
+  "n": 25,
   "ex": {
    "cy": "Dw i isio dod i nabod pobl leol.",
    "en": "I want to get to know local people."
@@ -20770,7 +21239,7 @@
   ],
   "day": 41,
   "note": "North Wales: oeddan nhw.",
-  "n": 27,
+  "n": 26,
   "ex": {
    "cy": "O'n nhw'n brysur iawn neithiwr.",
    "en": "They were very busy last night."
@@ -20785,7 +21254,7 @@
    "mynd am dro"
   ],
   "day": 41,
-  "n": 28,
+  "n": 27,
   "ex": {
    "cy": "Dan ni'n mynd am dro ar ôl cinio.",
    "en": "We're going for a walk after lunch."
@@ -20800,7 +21269,7 @@
    "dod yn"
   ],
   "day": 41,
-  "n": 29,
+  "n": 28,
   "ex": {
    "cy": "Mae hi wedi dod yn ffrind da i fi.",
    "en": "She has become a good friend to me."
@@ -20815,10 +21284,44 @@
    "ymuno â"
   ],
   "day": 41,
-  "n": 30,
+  "n": 29,
   "ex": {
    "cy": "Dw i isio ymuno â'r côr lleol.",
    "en": "I want to join the local choir."
+  }
+ },
+ {
+  "id": "sp-eniwe",
+  "day": 41,
+  "cy": "eniwê",
+  "en": "anyway",
+  "pos": "adverb",
+  "videos": [
+   "2wx65QIg65Q"
+  ],
+  "forms": [
+   "eniwê"
+  ],
+  "note": "From English. Welsh word: beth bynnag.",
+  "n": 30,
+  "ex": {
+   "cy": "Mae hi'n bwrw glaw, ond dw i'n mynd eniwê.",
+   "en": "It's raining, but I'm going anyway."
+  }
+ },
+ {
+  "id": "sp-treulio",
+  "cy": "treulio",
+  "en": "to spend (time)",
+  "pos": "verb",
+  "forms": [
+   "treulio"
+  ],
+  "day": 41,
+  "n": 31,
+  "ex": {
+   "cy": "Dw i'n treulio'r haf efo fy nain yn Nhrevelin.",
+   "en": "I spend the summer with my grandmother in Trevelin."
   }
  },
  {
@@ -20916,27 +21419,9 @@
   }
  },
  {
-  "id": "sp-er-mwyn",
-  "day": 43,
-  "n": 6,
-  "cy": "er mwyn",
-  "en": "in order to",
-  "pos": "phrase",
-  "videos": [
-   "9EHbcemdpd8"
-  ],
-  "forms": [
-   "er mwyn"
-  ],
-  "ex": {
-   "cy": "Dw i'n dysgu Cymraeg er mwyn siarad efo pobl y Wladfa.",
-   "en": "I'm learning Welsh so I can talk to people in the Wladfa."
-  }
- },
- {
   "id": "sp-artistig",
   "day": 43,
-  "n": 7,
+  "n": 6,
   "cy": "artistig",
   "en": "artistic",
   "pos": "adjective",
@@ -20954,7 +21439,7 @@
  {
   "id": "sp-awditoriwm",
   "day": 43,
-  "n": 8,
+  "n": 7,
   "cy": "awditoriwm",
   "en": "auditorium",
   "pos": "noun",
@@ -20973,7 +21458,7 @@
  {
   "id": "sp-gweithgaredd",
   "day": 43,
-  "n": 9,
+  "n": 8,
   "cy": "gweithgaredd",
   "en": "activity",
   "pos": "noun",
@@ -20993,7 +21478,7 @@
  {
   "id": "sp-falle",
   "day": 43,
-  "n": 10,
+  "n": 9,
   "cy": "falle",
   "en": "maybe",
   "pos": "adverb",
@@ -21013,7 +21498,7 @@
  {
   "id": "sp-bellach",
   "day": 43,
-  "n": 11,
+  "n": 10,
   "cy": "bellach",
   "en": "now, by now",
   "pos": "adverb",
@@ -21031,7 +21516,7 @@
  {
   "id": "sp-rhan-amla",
   "day": 43,
-  "n": 12,
+  "n": 11,
   "cy": "rhan amla",
   "en": "mostly, usually",
   "pos": "phrase",
@@ -21049,7 +21534,7 @@
  {
   "id": "sp-gwely",
   "day": 43,
-  "n": 13,
+  "n": 12,
   "cy": "gwely",
   "en": "bed",
   "pos": "noun",
@@ -21068,7 +21553,7 @@
  {
   "id": "sp-e",
   "day": 43,
-  "n": 14,
+  "n": 13,
   "cy": "e",
   "en": "it, he",
   "pos": "pronoun",
@@ -21087,7 +21572,7 @@
  {
   "id": "sp-hwnnw",
   "day": 43,
-  "n": 15,
+  "n": 14,
   "cy": "hwnnw",
   "en": "that (one)",
   "pos": "pronoun",
@@ -21105,7 +21590,7 @@
  {
   "id": "sp-blynyddol",
   "day": 43,
-  "n": 16,
+  "n": 15,
   "cy": "blynyddol",
   "en": "annual",
   "pos": "adjective",
@@ -21125,7 +21610,7 @@
  {
   "id": "sp-digwyddiad",
   "day": 43,
-  "n": 17,
+  "n": 16,
   "cy": "digwyddiad",
   "en": "event",
   "pos": "noun",
@@ -21144,7 +21629,7 @@
  {
   "id": "sp-canol",
   "day": 43,
-  "n": 18,
+  "n": 17,
   "cy": "canol",
   "en": "middle",
   "pos": "noun",
@@ -21164,7 +21649,7 @@
  {
   "id": "sp-coed",
   "day": 43,
-  "n": 19,
+  "n": 18,
   "cy": "coed",
   "en": "trees, woods",
   "pos": "noun",
@@ -21184,7 +21669,7 @@
  {
   "id": "sp-coedwig",
   "day": 43,
-  "n": 20,
+  "n": 19,
   "cy": "coedwig",
   "en": "forest",
   "pos": "noun",
@@ -21203,7 +21688,7 @@
  {
   "id": "sp-i-fod",
   "day": 43,
-  "n": 21,
+  "n": 20,
   "cy": "i fod",
   "en": "supposedly",
   "pos": "phrase",
@@ -21221,7 +21706,7 @@
  {
   "id": "sp-heulog",
   "day": 43,
-  "n": 22,
+  "n": 21,
   "cy": "heulog",
   "en": "sunny",
   "pos": "adjective",
@@ -21239,7 +21724,7 @@
  {
   "id": "sp-reidio",
   "day": 43,
-  "n": 23,
+  "n": 22,
   "cy": "reidio",
   "en": "to ride",
   "pos": "verb",
@@ -21265,7 +21750,7 @@
    "marchogaeth"
   ],
   "note": "Also heard: reidio (from English). For bikes: 'mynd ar gefn beic'.",
-  "n": 24,
+  "n": 23,
   "ex": {
    "cy": "Mae'r gaucho yn marchogaeth ar y paith bob dydd.",
    "en": "The gaucho rides on the steppe every day."
@@ -21281,7 +21766,7 @@
   ],
   "day": 43,
   "note": "North Wales: allan. Y Wladfa: mostly “allan”.",
-  "n": 25,
+  "n": 24,
   "ex": {
    "cy": "Dw i'n mynd mas efo ffrind heno.",
    "en": "I'm going out with a friend tonight."
@@ -21297,7 +21782,7 @@
   ],
   "day": 43,
   "note": "North Wales: baswn i.",
-  "n": 26,
+  "n": 25,
   "ex": {
    "cy": "Byswn i'n hoffi mynd i Gaiman fory.",
    "en": "I would like to go to Gaiman tomorrow."
@@ -21313,7 +21798,7 @@
   ],
   "day": 43,
   "note": "North Wales: baset ti, basa chdi.",
-  "n": 27,
+  "n": 26,
   "ex": {
    "cy": "Byset ti'n hoffi paned o de?",
    "en": "Would you like a cup of tea?"
@@ -21329,7 +21814,7 @@
   ],
   "day": 43,
   "note": "North Wales: yndw.",
-  "n": 28,
+  "n": 27,
   "ex": {
    "cy": "Wyt ti'n hapus heddiw? Odw, diolch.",
    "en": "Are you happy today? Yes, thanks."
@@ -21345,7 +21830,7 @@
   ],
   "day": 43,
   "note": "North Wales: oeddat ti.",
-  "n": 29,
+  "n": 28,
   "ex": {
    "cy": "O't ti yn y caffi neithiwr?",
    "en": "Were you in the café last night?"
@@ -21361,10 +21846,46 @@
   ],
   "day": 43,
   "note": "North Wales: yndy.",
-  "n": 30,
+  "n": 29,
   "ex": {
    "cy": "Ydy'r coffi'n dda? Ody, mae e'n ffein.",
    "en": "Is the coffee good? Yes, it's lovely."
+  }
+ },
+ {
+  "id": "sp-syportio",
+  "day": 43,
+  "cy": "syportio",
+  "en": "to support",
+  "pos": "verb",
+  "videos": [
+   "KC1zIuBKkdY",
+   "FtAjyCUDCmQ"
+  ],
+  "forms": [
+   "syportio",
+   "syportio'r"
+  ],
+  "note": "From English. Welsh word: cefnogi.",
+  "n": 30,
+  "ex": {
+   "cy": "Dan ni'n syportio'r plant yn yr ysgol.",
+   "en": "We support the children at school."
+  }
+ },
+ {
+  "id": "sp-costio",
+  "cy": "costio",
+  "en": "to cost",
+  "pos": "verb",
+  "forms": [
+   "costio"
+  ],
+  "day": 43,
+  "n": 31,
+  "ex": {
+   "cy": "Faint mae'r tocyn bws yn costio?",
+   "en": "How much does the bus ticket cost?"
   }
  },
  {
@@ -21936,6 +22457,21 @@
   "ex": {
    "cy": "Ga i gwpan o de, plis?",
    "en": "May I have a cup of tea, please?"
+  }
+ },
+ {
+  "id": "sp-benthyg",
+  "cy": "benthyg",
+  "en": "to borrow, to lend",
+  "pos": "verb",
+  "forms": [
+   "benthyg"
+  ],
+  "day": 44,
+  "n": 31,
+  "ex": {
+   "cy": "Ga i fenthyg dy gar fory, plis?",
+   "en": "Can I borrow your car tomorrow, please?"
   }
  },
  {
@@ -23251,30 +23787,9 @@
   }
  },
  {
-  "id": "sp-gem",
-  "day": 47,
-  "n": 11,
-  "cy": "gêm",
-  "en": "game",
-  "pos": "noun",
-  "gender": "f",
-  "videos": [
-   "ufKf4eORcKA",
-   "FtAjyCUDCmQ"
-  ],
-  "forms": [
-   "gêm",
-   "gêms"
-  ],
-  "ex": {
-   "cy": "Wnest ti wylio'r gêm neithiwr?",
-   "en": "Did you watch the game last night?"
-  }
- },
- {
   "id": "sp-golygfa",
   "day": 47,
-  "n": 12,
+  "n": 11,
   "cy": "golygfa",
   "en": "view",
   "pos": "noun",
@@ -23293,7 +23808,7 @@
  {
   "id": "sp-oddi-ar",
   "day": 47,
-  "n": 13,
+  "n": 12,
   "cy": "oddi ar",
   "en": "off, from",
   "pos": "preposition",
@@ -23311,7 +23826,7 @@
  {
   "id": "sp-stepan-drws",
   "day": 47,
-  "n": 14,
+  "n": 13,
   "cy": "stepan drws",
   "en": "doorstep",
   "pos": "noun",
@@ -23331,7 +23846,7 @@
  {
   "id": "sp-gwerthfawrogi",
   "day": 47,
-  "n": 15,
+  "n": 14,
   "cy": "gwerthfawrogi",
   "en": "to appreciate",
   "pos": "verb",
@@ -23350,7 +23865,7 @@
  {
   "id": "sp-mopio",
   "day": 47,
-  "n": 16,
+  "n": 15,
   "cy": "mopio",
   "en": "to mop",
   "pos": "verb",
@@ -23368,7 +23883,7 @@
  {
   "id": "sp-llawr",
   "day": 47,
-  "n": 17,
+  "n": 16,
   "cy": "llawr",
   "en": "floor",
   "pos": "noun",
@@ -23387,7 +23902,7 @@
  {
   "id": "sp-wrth-ymyl",
   "day": 47,
-  "n": 18,
+  "n": 17,
   "cy": "wrth ymyl",
   "en": "next to, by",
   "pos": "phrase",
@@ -23407,7 +23922,7 @@
  {
   "id": "sp-does-dim-dwywaith",
   "day": 47,
-  "n": 19,
+  "n": 18,
   "cy": "does dim dwywaith",
   "en": "there's no doubt",
   "pos": "phrase",
@@ -23425,7 +23940,7 @@
  {
   "id": "sp-cymdeithasu",
   "day": 47,
-  "n": 20,
+  "n": 19,
   "cy": "cymdeithasu",
   "en": "to socialise",
   "pos": "verb",
@@ -23443,7 +23958,7 @@
  {
   "id": "sp-dwyn-i-fyny",
   "day": 47,
-  "n": 21,
+  "n": 20,
   "cy": "dwyn i fyny",
   "en": "to bring up, raise",
   "pos": "phrase",
@@ -23461,7 +23976,7 @@
  {
   "id": "sp-baner",
   "day": 47,
-  "n": 22,
+  "n": 21,
   "cy": "baner",
   "en": "flag",
   "pos": "noun",
@@ -23481,7 +23996,7 @@
  {
   "id": "sp-tebyg",
   "day": 47,
-  "n": 23,
+  "n": 22,
   "cy": "tebyg",
   "en": "similar, like",
   "pos": "adjective",
@@ -23512,7 +24027,7 @@
    "fflag"
   ],
   "note": "From English. Welsh word: baner.",
-  "n": 24,
+  "n": 23,
   "ex": {
    "cy": "Mae 'na fflag Cymru ar y capel.",
    "en": "There's a Welsh flag on the chapel."
@@ -23528,7 +24043,7 @@
   ],
   "day": 47,
   "note": "North Wales: adra.",
-  "n": 25,
+  "n": 24,
   "ex": {
    "cy": "Dw i'n mynd adre rŵan.",
    "en": "I'm going home now."
@@ -23544,7 +24059,7 @@
   ],
   "day": 47,
   "note": "North Wales: hen daid. Y Wladfa: mostly “hen daid”.",
-  "n": 26,
+  "n": 25,
   "ex": {
    "cy": "Roedd fy hen dad-cu yn byw yn Gaiman.",
    "en": "My great-grandfather lived in Gaiman."
@@ -23560,7 +24075,7 @@
    "carreg y drws"
   ],
   "note": "Also heard: stepan drws (from English). Stepan comes from English 'step'. North Wales: stepan drws.",
-  "n": 27,
+  "n": 26,
   "ex": {
    "cy": "Mae'r gath yn cysgu ar garreg y drws.",
    "en": "The cat is sleeping on the doorstep."
@@ -23576,7 +24091,7 @@
   ],
   "day": 47,
   "note": "North Wales: i ffwrdd.",
-  "n": 28,
+  "n": 27,
   "ex": {
    "cy": "Mae fy mrawd bant yng Nghaerdydd heddiw.",
    "en": "My brother is away in Cardiff today."
@@ -23592,7 +24107,7 @@
   ],
   "day": 47,
   "note": "North Wales: hen nain. Y Wladfa: mostly “hen nain”.",
-  "n": 29,
+  "n": 28,
   "ex": {
    "cy": "Mae fy hen fam-gu yn byw yn y Gaiman.",
    "en": "My great-grandmother lives in Gaiman."
@@ -23608,10 +24123,29 @@
   ],
   "day": 47,
   "note": "North Wales: hogyn.",
-  "n": 30,
+  "n": 29,
   "ex": {
    "cy": "Mae'r bachgen bach yn chwarae efo'r ci.",
    "en": "The little boy is playing with the dog."
+  }
+ },
+ {
+  "id": "sp-gret",
+  "day": 47,
+  "cy": "grêt",
+  "en": "great",
+  "pos": "adjective",
+  "videos": [
+   "A6lwu29UIRc"
+  ],
+  "forms": [
+   "grêt"
+  ],
+  "note": "From English. Welsh word: gwych.",
+  "n": 30,
+  "ex": {
+   "cy": "Roedd y te Cymreig yn Gaiman yn grêt!",
+   "en": "The Welsh tea in Gaiman was great!"
   }
  },
  {
@@ -24075,7 +24609,7 @@
    "shwt ych chi'n gweud"
   ],
   "day": 48,
-  "note": "..?. ..?. ..?. ..?. North Wales: Sut dach chi'n deud ...?.",
+  "note": "..?. ..?. ..?. ..?. ..?. North Wales: Sut dach chi'n deud ...?.",
   "n": 25,
   "ex": {
    "cy": "Shwt ych chi'n gweud 'mate' yn Gymraeg?",
