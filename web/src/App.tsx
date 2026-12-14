@@ -127,9 +127,6 @@ import './App.css'
 import './trip.css'
 import './sprint.css'
 import { SprintView } from './components/SprintView'
-import { GoalsView } from './components/GoalsView'
-import { loadGoals, type GoalsState } from './lib/goals'
-import './goals.css'
 import {
   markBlock,
   SPRINT_NEW_PER_DAY,
@@ -140,25 +137,7 @@ import {
 
 export default function App() {
   // Opens on the 50-day sprint; Flashcards and the Patagonia course are one tap away.
-  const [view, setView] = useState<AppView>(() =>
-    location.hash === '#goals' ? { name: 'goals' } : { name: 'sprint' },
-  )
-  const [goals, setGoals] = useState<GoalsState>(() => loadGoals())
-  // Goals has its own address (#goals) so it can be bookmarked.
-  useEffect(() => {
-    const want = view.name === 'goals' ? '#goals' : ''
-    if (location.hash !== want) {
-      history.replaceState(null, '', `${location.pathname}${location.search}${want}`)
-    }
-    document.title = view.name === 'goals' ? '2027 Goals' : 'Welsh Flashcards'
-  }, [view.name])
-  useEffect(() => {
-    const onHash = () => {
-      if (location.hash === '#goals') setView({ name: 'goals' })
-    }
-    window.addEventListener('hashchange', onHash)
-    return () => window.removeEventListener('hashchange', onHash)
-  }, [])
+  const [view, setView] = useState<AppView>({ name: 'sprint' })
   /** Set while a conversation was opened from the sprint, so closing it goes back there. */
   const fromSprint = useRef(false)
   const moreRef = useRef<HTMLDetailsElement>(null)
@@ -254,7 +233,6 @@ export default function App() {
         setProgress(nextProgress)
         setSettings(nextSettings)
         setTrip(loadTrip())
-        setGoals(loadGoals())
         applyTheme(nextSettings.theme)
       },
     })
@@ -409,8 +387,8 @@ export default function App() {
     (e) => {
       if (locked) return
       if (e.key === 'Escape') {
-        // Study view owns Escape (activity skip / exit); Goals closes its own sheets.
-        if (view.name === 'study' || view.name === 'goals') return
+        // Study view owns Escape (activity skip / exit).
+        if (view.name === 'study') return
         e.preventDefault()
         goBackFromView()
         return
@@ -505,13 +483,6 @@ export default function App() {
           >
             Sprint
           </button>
-          <button
-            type="button"
-            className={`ghost-btn ${view.name === 'goals' ? 'is-on' : ''}`}
-            onClick={() => setView({ name: 'goals' })}
-          >
-            Goals
-          </button>
           <details
             className="nav-more"
             ref={moreRef}
@@ -544,7 +515,7 @@ export default function App() {
               </button>
             </div>
           </details>
-          {view.name !== 'home' && view.name !== 'trip' && view.name !== 'trip-block' && view.name !== 'sprint' && view.name !== 'goals' && (
+          {view.name !== 'home' && view.name !== 'trip' && view.name !== 'trip-block' && view.name !== 'sprint' && (
             <button
               type="button"
               className="ghost-btn"
@@ -706,7 +677,6 @@ export default function App() {
             }}
           />
         )}
-        {view.name === 'goals' && <GoalsView state={goals} onState={setGoals} trip={trip} />}
         {view.name === 'sprint' && (
           <SprintView
             state={sprint}

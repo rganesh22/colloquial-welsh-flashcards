@@ -17,7 +17,6 @@ import {
   type AppSettings,
 } from './srs'
 import { readTripRaw, writeTripRaw } from './trip'
-import { readGoalsRaw, writeGoalsRaw } from './goals'
 import type { ProgressMap } from './types'
 
 export type AccountPhase =
@@ -112,7 +111,6 @@ function payloadFromCloud(
     daily: asDaily(data.daily),
     introHistory: asRecord(data.introHistory),
     trip: data.trip ? asRecord(data.trip) : null,
-    goals: data.goals ? asRecord(data.goals) : null,
   }
 }
 
@@ -144,7 +142,7 @@ async function syncOnce(quiet: boolean): Promise<void> {
       bodies.push(typeof body === 'string' ? body : '{}')
     }
     const cloud = data ? payloadFromCloud(data, bodies) : null
-    const local = { ...readAccountPayload(), trip: readTripRaw(), goals: readGoalsRaw() }
+    const local = { ...readAccountPayload(), trip: readTripRaw() }
     let merged = mergePayloads(
       local,
       cloud,
@@ -161,7 +159,6 @@ async function syncOnce(quiet: boolean): Promise<void> {
       daily: null,
       introHistory: {},
       trip: null,
-      goals: null,
     }
     const localChanged = stableJson(local) !== stableJson(merged)
     const cloudChanged = stableJson(cloudComparable) !== stableJson(merged)
@@ -177,7 +174,6 @@ async function syncOnce(quiet: boolean): Promise<void> {
         daily: merged.daily,
         introHistory: merged.introHistory,
         trip: merged.trip ?? null,
-        goals: merged.goals ?? null,
         chunkCount: chunks.length,
         updatedAt: fs.serverTimestamp(),
       })
@@ -192,7 +188,6 @@ async function syncOnce(quiet: boolean): Promise<void> {
   })
   if (result.localChanged) {
     if (result.merged.trip) writeTripRaw(result.merged.trip)
-    if (result.merged.goals) writeGoalsRaw(result.merged.goals)
     const applied = applyAccountPayload(result.merged)
     appliedListener?.(applied.progress, applied.settings)
   }
