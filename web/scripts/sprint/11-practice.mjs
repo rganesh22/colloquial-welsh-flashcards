@@ -2,7 +2,7 @@
  * Step 11: fewer new words, more practice.
  *  - days 29–31: keep what the lessons need plus the top verbs / Y Wladfa / video words,
  *    drop the rest, and add the missing essentials (numbers, time, greetings)
- *  - days 32–50: no new vocabulary except the person-forms and a few essentials;
+ *  - days 32–45: no new vocabulary except the person-forms and a few essentials;
  *    every day becomes targeted practice on tenses and agreement
  * Then run steps 8 and 3, `npm run local-tts`.
  *
@@ -26,6 +26,14 @@ const NAMES = new Set(['alex','sam','elen','mirta','gwen','mererid','tomás','ma
 
 /** Grammar the old days 32–40 taught that you still need by day 31. */
 const GRAMMAR_PULL = {
+  29: {
+    explain: " Lost? Say Dw i ddim yn deall (I don't understand) and Allwch chi ddeud o eto? (Can you say it again?).",
+    examples: [],
+    build: [
+      { cy: 'Dw i ddim yn deall.', en: "I don't understand." },
+      { cy: 'Allwch chi ddeud o eto?', en: 'Can you say it again?' },
+    ],
+  },
   30: {
     explain:
       " Also: must and should. Mae'n rhaid i fi / i ti / iddo fo / iddi hi / i ni / i chi / iddyn nhw + verb (I have to). Dylwn i = I should: dylwn i, dylet ti, dylai fo / hi, dylen ni, dylech chi, dylen nhw.",
@@ -36,6 +44,8 @@ const GRAMMAR_PULL = {
     build: [
       { cy: "Mae'n rhaid i ni fynd.", en: 'We have to go.' },
       { cy: 'Dylech chi ddysgu bob dydd.', en: 'You (pl.) should learn every day.' },
+      { cy: 'Yn arafach, os gwelwch yn dda.', en: 'More slowly, please.' },
+      { cy: 'Sut dach chi\'n deud "friend" yn Gymraeg?', en: 'How do you say "friend" in Welsh?' },
     ],
   },
   31: {
@@ -48,6 +58,8 @@ const GRAMMAR_PULL = {
     build: [
       { cy: "Dw i ddim yn gwybod be mae o'n neud.", en: "I don't know what he's doing." },
       { cy: "Pwy sy'n siarad Cymraeg yma?", en: 'Who speaks Welsh here?' },
+      { cy: 'Be mae "ffrind" yn ei olygu?', en: 'What does "ffrind" mean?' },
+      { cy: "Dw i'n meddwl 'mod i'n deall.", en: 'I think I understand.' },
     ],
   },
 }
@@ -186,8 +198,7 @@ async function main() {
   const examplesFor = (d) => dayWords(d).filter((w) => w.ex).map((w) => ({ word: w.cy, cy: w.ex.cy, en: w.ex.en }))
   for (const [ds, p] of Object.entries(PRACTICE)) {
     const d = Number(ds)
-    let build = p.build === 'MIX' ? [] : toBuild(p.build)
-    if (p.build === 'MIX') for (const from of [45, 46, 47, 48]) build.push(...toBuild(PRACTICE[from].build).slice(0, 4))
+    const build = toBuild(p.build)
     const grammar = { explain: p.explain, examples: rowsOf(p.rows) }
     const day = {
       day: d,

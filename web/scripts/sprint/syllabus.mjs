@@ -1,9 +1,9 @@
 /**
- * The 50-day sprint's grammar track: one speaking pattern a day, northern
+ * The 45-day sprint's grammar track: one speaking pattern a day, northern
  * colloquial forms (what Easy Welsh and most of Y Wladfa use). Every 7th day
  * is a catch-up day: no new words, so a missed day costs nothing.
  */
-export const DAYS = 50
+export const DAYS = 45
 export const NEW_PER_DAY = 30
 export const isCatchUp = (day) => day % 7 === 0
 
@@ -54,11 +54,6 @@ export const SYLLABUS = [
   [43, 'Yesterday, today, tomorrow in one story', 'Switch tenses smoothly in one story.'],
   [44, 'Interviewing people (like Easy Welsh)', 'Ask a stranger questions and follow up on the answers.'],
   [45, 'Your story: why Welsh, why Patagonia', 'Tell your own story for a minute.'],
-  [46, 'Asking about their story and their family', 'Ask locals about their families and the Mimosa.'],
-  [47, 'Opinions and plans together', 'Mix opinions, plans and reasons.'],
-  [48, 'On camera: street-interview questions', 'The questions you’ll ask on camera, and how to react.'],
-  [49, 'Catch-up', 'Review, reread, rewatch.'],
-  [50, 'The final: introduce yourself and interview someone', 'Five minutes of Welsh, start to finish.'],
 ]
 
 /**

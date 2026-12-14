@@ -136,7 +136,7 @@ import {
 } from './lib/sprint'
 
 export default function App() {
-  // Opens on the 50-day sprint; Flashcards and the Patagonia course are one tap away.
+  // Opens on the 45-day sprint; Flashcards and the Patagonia course are one tap away.
   const [view, setView] = useState<AppView>({ name: 'sprint' })
   /** Set while a conversation was opened from the sprint, so closing it goes back there. */
   const fromSprint = useRef(false)

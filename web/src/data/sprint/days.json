@@ -4385,7 +4385,7 @@
   "why": "Me, you, him, her after prepositions.",
   "catchUp": false,
   "grammar": {
-   "explain": "Some little words change their ending for each person: gen i, gen ti, gynno fo, gynni hi, gynnon ni (have). i fi, i ti, iddo fo, iddi hi (for/to). amdana i, amdano fo, amdani hi (about). Efo doesn't change: efo fi, efo hi, efo nhw. The thing you 'have' takes a soft mutation: Mae gen i gath.",
+   "explain": "Some little words change their ending for each person: gen i, gen ti, gynno fo, gynni hi, gynnon ni (have). i fi, i ti, iddo fo, iddi hi (for/to). amdana i, amdano fo, amdani hi (about). Efo doesn't change: efo fi, efo hi, efo nhw. The thing you 'have' takes a soft mutation: Mae gen i gath. Lost? Say Dw i ddim yn deall (I don't understand) and Allwch chi ddeud o eto? (Can you say it again?).",
    "examples": [
     {
      "cy": "Mae gynni hi rywbeth i fi.",
@@ -4429,6 +4429,14 @@
    {
     "cy": "Rhowch yr empanada iddi hi.",
     "en": "Give the pasty to her."
+   },
+   {
+    "cy": "Dw i ddim yn deall.",
+    "en": "I don't understand."
+   },
+   {
+    "cy": "Allwch chi ddeud o eto?",
+    "en": "Can you say it again?"
    }
   ],
   "story": {
@@ -4605,6 +4613,14 @@
    {
     "cy": "Dylech chi ddysgu bob dydd.",
     "en": "You (pl.) should learn every day."
+   },
+   {
+    "cy": "Yn arafach, os gwelwch yn dda.",
+    "en": "More slowly, please."
+   },
+   {
+    "cy": "Sut dach chi'n deud \"friend\" yn Gymraeg?",
+    "en": "How do you say \"friend\" in Welsh?"
    }
   ],
   "story": {
@@ -4781,6 +4797,14 @@
    {
     "cy": "Pwy sy'n siarad Cymraeg yma?",
     "en": "Who speaks Welsh here?"
+   },
+   {
+    "cy": "Be mae \"ffrind\" yn ei olygu?",
+    "en": "What does \"ffrind\" mean?"
+   },
+   {
+    "cy": "Dw i'n meddwl 'mod i'n deall.",
+    "en": "I think I understand."
    }
   ],
   "story": {
@@ -4989,6 +5013,30 @@
    {
     "cy": "Dach chi'n hapus? Ydan, dan ni'n hapus.",
     "en": "Are you happy? Yes, we are."
+   },
+   {
+    "cy": "Dach chi'n siarad Cymraeg adra?",
+    "en": "Do you speak Welsh at home?"
+   },
+   {
+    "cy": "Be dach chi'n neud?",
+    "en": "What do you do?"
+   },
+   {
+    "cy": "Dw i'n dysgu Cymraeg achos dw i'n caru Cymru.",
+    "en": "I'm learning Welsh because I love Wales."
+   },
+   {
+    "cy": "Dw i isio siarad efo pawb.",
+    "en": "I want to talk with everyone."
+   },
+   {
+    "cy": "Dw i ddim yn gwybod y gair.",
+    "en": "I don't know the word."
+   },
+   {
+    "cy": "Dach chi'n siarad Saesneg?",
+    "en": "Do you speak English?"
    }
   ],
   "story": {
@@ -5080,18 +5128,18 @@
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Mae o'n byw yn Gaiman.",
-    "en": "He lives in Gaiman."
+    "cy": "Dan ni'n yfed te.",
+    "en": "We're drinking tea."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Dach chi'n dod o Gymru?",
-    "en": "Do you come from Wales? (formal)"
+    "cy": "Dydy hi ddim yn gweithio heddiw.",
+    "en": "She isn't working today."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Dydyn nhw ddim yn siarad Saesneg.",
-    "en": "They don't speak English."
+    "cy": "Dach chi'n siarad Cymraeg adra?",
+    "en": "Do you speak Welsh at home?"
    }
   ]
  },
@@ -5197,6 +5245,22 @@
    {
     "cy": "Ddaeth hi ddim i'r capel.",
     "en": "She didn't come to the chapel."
+   },
+   {
+    "cy": "Des i yma i gwrdd â phobl sy'n siarad Cymraeg.",
+    "en": "I came here to meet people who speak Welsh."
+   },
+   {
+    "cy": "Es i i Gaiman wythnos diwethaf.",
+    "en": "Last week I went to Gaiman."
+   },
+   {
+    "cy": "Dach chi wedi bod yng Nghymru?",
+    "en": "Have you been to Wales?"
+   },
+   {
+    "cy": "Dw i wedi deall tipyn bach.",
+    "en": "I understood a little."
    }
   ],
   "story": {
@@ -5288,18 +5352,18 @@
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Aeth hi adra.",
-    "en": "She went home."
+    "cy": "Aethon ni i'r tŷ te.",
+    "en": "We went to the tea house."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Aethon nhw i'r capel ddydd Sul.",
-    "en": "They went to the chapel on Sunday."
+    "cy": "Dest ti efo Mirta?",
+    "en": "Did you come with Mirta?"
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Daeth o yn hwyr.",
-    "en": "He came late."
+    "cy": "Daethon nhw i'r tŷ te.",
+    "en": "They came to the tea house."
    }
   ]
  },
@@ -5405,6 +5469,26 @@
    {
     "cy": "Ches i ddim amser.",
     "en": "I didn't have time."
+   },
+   {
+    "cy": "Weles i'r capel.",
+    "en": "I saw the chapel."
+   },
+   {
+    "cy": "Ges i de a chacen yn y tŷ te.",
+    "en": "I had tea and cake in the tea house."
+   },
+   {
+    "cy": "Mi ddechreuais i ddysgu Cymraeg yn yr hydref.",
+    "en": "I started learning Welsh in the autumn."
+   },
+   {
+    "cy": "Diddorol iawn!",
+    "en": "Very interesting!"
+   },
+   {
+    "cy": "Da iawn!",
+    "en": "Well done!"
    }
   ],
   "story": {
@@ -5496,18 +5580,18 @@
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Cawson ni gacen yn y tŷ te.",
-    "en": "We had cake in the tea house."
+    "cy": "Cawson nhw fara a chaws.",
+    "en": "They had bread and cheese."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Wnes i weithio yn y siop.",
-    "en": "I worked in the shop."
+    "cy": "Welaist ti'r capel?",
+    "en": "Did you see the chapel?"
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Weles i Mirta ddoe.",
-    "en": "I saw Mirta yesterday."
+    "cy": "Weles i'r capel.",
+    "en": "I saw the chapel."
    }
   ]
  },
@@ -5571,6 +5655,14 @@
     "en": "She isn't working today."
    },
    {
+    "cy": "Dach chi'n siarad Cymraeg adra?",
+    "en": "Do you speak Welsh at home?"
+   },
+   {
+    "cy": "Dach chi'n siarad Saesneg?",
+    "en": "Do you speak English?"
+   },
+   {
     "cy": "Es i i'r siop ddoe.",
     "en": "I went to the shop yesterday."
    },
@@ -5583,6 +5675,10 @@
     "en": "We came on the bus."
    },
    {
+    "cy": "Des i yma i gwrdd â phobl sy'n siarad Cymraeg.",
+    "en": "I came here to meet people who speak Welsh."
+   },
+   {
     "cy": "Ges i baned o de.",
     "en": "I had a cup of tea."
    },
@@ -5593,6 +5689,10 @@
    {
     "cy": "Welaist ti'r capel?",
     "en": "Did you see the chapel?"
+   },
+   {
+    "cy": "Weles i'r capel.",
+    "en": "I saw the chapel."
    }
   ],
   "story": {
@@ -5688,8 +5788,8 @@
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Dydy hi ddim yn gweithio heddiw.",
-    "en": "She isn't working today."
+    "cy": "Dach chi'n siarad Cymraeg adra?",
+    "en": "Do you speak Welsh at home?"
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
@@ -5809,6 +5909,18 @@
    {
     "cy": "Oedd hi'n oer ddoe.",
     "en": "It was cold yesterday."
+   },
+   {
+    "cy": "Oedd eich rhieni chi'n siarad Cymraeg?",
+    "en": "Did your parents speak Welsh?"
+   },
+   {
+    "cy": "Be wnewch chi yfory?",
+    "en": "What will you do tomorrow?"
+   },
+   {
+    "cy": "Pob lwc!",
+    "en": "Good luck!"
    }
   ],
   "story": {
@@ -6021,6 +6133,18 @@
    {
     "cy": "Alla i ddim gweld y capel.",
     "en": "I can't see the chapel."
+   },
+   {
+    "cy": "Fasech chi'n hoffi mynd?",
+    "en": "Would you like to go?"
+   },
+   {
+    "cy": "Ga i ffilmio?",
+    "en": "Can I film you?"
+   },
+   {
+    "cy": "Baswn i'n hoffi dod eto.",
+    "en": "I'd like to come again."
    }
   ],
   "story": {
@@ -6112,18 +6236,18 @@
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Basen ni'n hoffi gweld y capel.",
-    "en": "We'd like to see the chapel."
+    "cy": "Basech chi'n hoffi cacen?",
+    "en": "Would you (pl.) like cake?"
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Alla i eistedd yma?",
-    "en": "Can I sit here?"
+    "cy": "All o siarad Cymraeg.",
+    "en": "He can speak Welsh."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Allwn ni ddod yfory.",
-    "en": "We can come tomorrow."
+    "cy": "Allwch chi ddeud o eto?",
+    "en": "Can you say it again?"
    }
   ]
  },
@@ -6233,6 +6357,14 @@
    {
     "cy": "Wyt ti efo ni?",
     "en": "Are you with us?"
+   },
+   {
+    "cy": "Oes gynnoch chi deulu?",
+    "en": "Do you have a family?"
+   },
+   {
+    "cy": "Mae pawb yn glên iawn.",
+    "en": "Everyone is very kind."
    }
   ],
   "story": {
@@ -6445,6 +6577,10 @@
    {
     "cy": "Dw i ddim yn dy glywed di.",
     "en": "I can't hear you. (friend)"
+   },
+   {
+    "cy": "Mae o'n anodd ond dw i'n ei garu o.",
+    "en": "It's hard but I love it."
    }
   ],
   "story": {
@@ -6540,18 +6676,18 @@
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Dw i'n ei gweld hi.",
-    "en": "I see her."
+    "cy": "Mae o'n ein gweld ni.",
+    "en": "He sees us."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Mae hi'n eu gweld nhw.",
-    "en": "She sees them."
+    "cy": "Wyt ti'n ei nabod hi?",
+    "en": "Do you know her?"
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Dach chi'n fy nabod i?",
-    "en": "Do you (pl.) know me?"
+    "cy": "Dw i'n eich helpu chi.",
+    "en": "I'm helping you. (pl.)"
    }
   ]
  },
@@ -6649,6 +6785,10 @@
    {
     "cy": "Ro'n i'n arfer byw yn y dref; dw i'n byw yma rŵan.",
     "en": "I used to live in town; now I live here."
+   },
+   {
+    "cy": "Be dach chi'n hoffi am y Wladfa?",
+    "en": "What do you like about Y Wladfa?"
    }
   ],
   "story": {
@@ -6744,18 +6884,18 @@
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Gaeth hi goffi ddoe.",
-    "en": "Yesterday she had coffee."
+    "cy": "Mae hi'n yfed te heddiw.",
+    "en": "Today she's drinking tea."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Oedden ni yn yr ysgol ddoe.",
-    "en": "Yesterday we were at school."
+    "cy": "Byddwn ni yn y tŷ te yfory.",
+    "en": "Tomorrow we'll be in the tea house."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Daethon nhw i Gaiman wythnos diwethaf.",
-    "en": "Last week they came to Gaiman."
+    "cy": "Wyt ti'n gweithio heddiw?",
+    "en": "Are you working today?"
    }
   ]
  },
@@ -6849,6 +6989,10 @@
    {
     "cy": "Mae gen i bum cath.",
     "en": "I have five cats."
+   },
+   {
+    "cy": "Mae fy Nghymraeg i'n gwella.",
+    "en": "My Welsh is getting better."
    }
   ],
   "story": {
@@ -7067,6 +7211,10 @@
     "en": "Can you (pl.) wait?"
    },
    {
+    "cy": "Fasech chi'n hoffi mynd?",
+    "en": "Would you like to go?"
+   },
+   {
     "cy": "Mae gen i gath.",
     "en": "I have a cat."
    },
@@ -7095,6 +7243,10 @@
     "en": "We love them."
    },
    {
+    "cy": "Mae o'n anodd ond dw i'n ei garu o.",
+    "en": "It's hard but I love it."
+   },
+   {
     "cy": "Es i i Drelew ddoe.",
     "en": "Yesterday I went to Trelew."
    },
@@ -7105,6 +7257,10 @@
    {
     "cy": "Byddan nhw'n dod eto wythnos nesa.",
     "en": "Next week they'll come again."
+   },
+   {
+    "cy": "Be dach chi'n hoffi am y Wladfa?",
+    "en": "What do you like about Y Wladfa?"
    },
    {
     "cy": "Dw i'n mynd i Drelew.",
@@ -7209,13 +7365,13 @@
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Wyt ti efo ni?",
-    "en": "Are you with us?"
+    "cy": "Mae'r te iddi hi.",
+    "en": "The tea is for her."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Bydd hi'n cael cacen yfory.",
-    "en": "Tomorrow she'll have cake."
+    "cy": "Mae o'n anodd ond dw i'n ei garu o.",
+    "en": "It's hard but I love it."
    }
   ]
  },
@@ -7513,6 +7669,10 @@
    {
     "cy": "Ers pryd dach chi'n dysgu Cymraeg?",
     "en": "How long have you been learning Welsh?"
+   },
+   {
+    "cy": "Ers pryd dach chi'n byw yma?",
+    "en": "How long have you lived here?"
    }
   ],
   "story": {
@@ -7608,28 +7768,28 @@
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Pwy ydy hi?",
-    "en": "Who is she?"
+    "cy": "Pryd ddaethoch chi?",
+    "en": "When did you come?"
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Sut dach chi'n deud o?",
-    "en": "How do you say it?"
+    "cy": "Be wnaethoch chi ddoe?",
+    "en": "What did you do yesterday?"
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Lle aethon nhw?",
-    "en": "Where did they go?"
+    "cy": "Oes gynnoch chi blant?",
+    "en": "Do you have children?"
    }
   ]
  },
  {
   "day": 45,
-  "title": "Introduce yourself",
+  "title": "Introduce yourself: the full run-through",
   "why": "A whole introduction in the right tenses: who you are, why you are here, what you will do.",
   "catchUp": false,
   "grammar": {
-   "explain": "Say it in this order: who you are (present), when you started and came (past), what you've done (wedi), what you will do (future), what you'd like (baswn i). Practise it out loud until it runs without thinking. Use 'ydy fy enw i' for your name and 'Mi ddechreuais i' for 'I started'.",
+   "explain": "Say it in this order: who you are (present), when you started and came (past), what you've done (wedi), what you will do (future), what you'd like (baswn i). Practise it out loud until it runs without thinking. Use 'ydy fy enw i' for your name and 'Mi ddechreuais i' for 'I started'. Then run a whole conversation out loud: introduce yourself, ask your questions, ask them to repeat, thank them.",
    "examples": [
     {
      "cy": "Alex ydy fy enw i, a dw i'n dysgu Cymraeg.",
@@ -7654,6 +7814,18 @@
     {
      "cy": "Baswn i'n hoffi siarad efo chi.",
      "en": "I'd like to talk with you."
+    },
+    {
+     "cy": "Ga i ofyn cwestiwn i chi?",
+     "en": "May I ask you a question?"
+    },
+    {
+     "cy": "Allwch chi ddeud o eto?",
+     "en": "Can you say it again?"
+    },
+    {
+     "cy": "Diolch yn fawr iawn am siarad efo fi.",
+     "en": "Thank you very much for talking with me."
     }
    ]
   },
@@ -7713,6 +7885,10 @@
    {
     "cy": "Diolch yn fawr iawn.",
     "en": "Thank you very much."
+   },
+   {
+    "cy": "Diolch yn fawr iawn am siarad efo fi.",
+    "en": "Thank you very much for talking with me."
    }
   ],
   "story": {
@@ -7808,1030 +7984,6 @@
     "prompt": "Say it out loud in Welsh, then change the person.",
     "cy": "Baswn i'n hoffi dysgu mwy.",
     "en": "I'd like to learn more."
-   }
-  ]
- },
- {
-  "day": 46,
-  "title": "Interview someone",
-  "why": "Ten good questions for a stranger, and how to ask them politely.",
-  "catchUp": false,
-  "grammar": {
-   "explain": "Interview in the polite form: dach chi, wnaethoch chi, fasech chi, oedd eich rhieni chi. Start with 'Ga i ofyn cwestiwn?', ask about the present first (Dach chi'n siarad Cymraeg adra?), then the past (Oedd eich rhieni chi'n siarad Cymraeg?), then the future (Be wnewch chi yfory?). Finish with 'Diolch yn fawr iawn am siarad efo fi.'",
-   "examples": [
-    {
-     "cy": "Ga i ofyn cwestiwn i chi?",
-     "en": "May I ask you a question?"
-    },
-    {
-     "cy": "Dach chi'n siarad Cymraeg adra?",
-     "en": "Do you speak Welsh at home?"
-    },
-    {
-     "cy": "Oedd eich rhieni chi'n siarad Cymraeg?",
-     "en": "Did your parents speak Welsh?"
-    },
-    {
-     "cy": "Dach chi wedi bod yng Nghymru?",
-     "en": "Have you been to Wales?"
-    },
-    {
-     "cy": "Be wnewch chi yfory?",
-     "en": "What will you do tomorrow?"
-    },
-    {
-     "cy": "Diolch yn fawr iawn am siarad efo fi.",
-     "en": "Thank you very much for talking with me."
-    }
-   ]
-  },
-  "build": [
-   {
-    "cy": "Ga i ofyn cwestiwn i chi?",
-    "en": "Can I ask you a question?"
-   },
-   {
-    "cy": "Dach chi'n siarad Cymraeg adra?",
-    "en": "Do you speak Welsh at home?"
-   },
-   {
-    "cy": "Oedd eich rhieni chi'n siarad Cymraeg?",
-    "en": "Did your parents speak Welsh?"
-   },
-   {
-    "cy": "Be dach chi'n hoffi am y Wladfa?",
-    "en": "What do you like about Y Wladfa?"
-   },
-   {
-    "cy": "Dach chi wedi bod yng Nghymru?",
-    "en": "Have you been to Wales?"
-   },
-   {
-    "cy": "Fasech chi'n hoffi mynd?",
-    "en": "Would you like to go?"
-   },
-   {
-    "cy": "Be dach chi'n neud?",
-    "en": "What do you do?"
-   },
-   {
-    "cy": "Ers pryd dach chi'n byw yma?",
-    "en": "How long have you lived here?"
-   },
-   {
-    "cy": "Oes gynnoch chi deulu?",
-    "en": "Do you have a family?"
-   },
-   {
-    "cy": "Be wnaethoch chi ddoe?",
-    "en": "What did you do yesterday?"
-   },
-   {
-    "cy": "Be wnewch chi yfory?",
-    "en": "What will you do tomorrow?"
-   },
-   {
-    "cy": "Diolch yn fawr iawn am siarad efo fi.",
-    "en": "Thank you very much for talking with me."
-   },
-   {
-    "cy": "Ga i ffilmio?",
-    "en": "Can I film you?"
-   }
-  ],
-  "story": {
-   "title": "Ga i ffilmio?",
-   "lines": [
-    {
-     "cy": "Mae Elen yn Gymraes o Gaerdydd.",
-     "en": "Elen is a Welshwoman from Cardiff."
-    },
-    {
-     "cy": "Heddiw, mae hi yn y Wladfa.",
-     "en": "Today, she's in Y Wladfa."
-    },
-    {
-     "cy": "\"Esgusodwch fi! Ga i ffilmio?\"",
-     "en": "\"Excuse me! May I film?\""
-    },
-    {
-     "cy": "\"Ia, iawn. Dach chi'n dysgu Cymraeg?\"",
-     "en": "\"Yes, fine. Are you learning Welsh?\""
-    },
-    {
-     "cy": "\"Ydw. Dw i'n gallu siarad tipyn bach.\"",
-     "en": "\"Yes. I can speak a little.\""
-    },
-    {
-     "cy": "\"Ga i siarad efo chi? Lle mae'r ysgol?\"",
-     "en": "\"May I talk with you? Where's the school?\""
-    },
-    {
-     "cy": "\"Syth ymlaen, i'r chwith, tu ôl i'r gwesty!\"",
-     "en": "\"Straight on, to the left, behind the hotel!\""
-    },
-    {
-     "cy": "Mae Elen yn siarad llawer.",
-     "en": "Elen talks a lot."
-    },
-    {
-     "cy": "Dw i ddim yn gwybod be mae hi'n ddweud.",
-     "en": "I don't know what she's saying."
-    },
-    {
-     "cy": "\"Mae'n ddrwg gen i! Dw i'n dysgwr.\"",
-     "en": "\"Sorry! I'm a learner.\""
-    },
-    {
-     "cy": "\"Da iawn! Dach chi'n gallu siarad efo pobl y Wladfa.\"",
-     "en": "\"Very good! You can talk with the people of Y Wladfa.\""
-    }
-   ],
-   "questions": [
-    {
-     "q": "O lle mae Elen yn dod?",
-     "en": "Where is Elen from?",
-     "options": [
-      "O Gaerdydd",
-      "O Drelew",
-      "O Loegr"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Be mae'r dysgwr isio gwneud?",
-     "en": "What does the learner want to do?",
-     "options": [
-      "Ffilmio",
-      "Bwyta",
-      "Teithio"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Lle mae'r ysgol?",
-     "en": "Where is the school?",
-     "options": [
-      "Tu ôl i'r gwesty",
-      "Yng Nghaerdydd",
-      "Ym Mhorth Madryn"
-     ],
-     "answer": 0
-    }
-   ]
-  },
-  "speak": [
-   {
-    "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Ga i ofyn cwestiwn i chi?",
-    "en": "Can I ask you a question?"
-   },
-   {
-    "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Be dach chi'n hoffi am y Wladfa?",
-    "en": "What do you like about Y Wladfa?"
-   },
-   {
-    "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Be dach chi'n neud?",
-    "en": "What do you do?"
-   },
-   {
-    "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Be wnaethoch chi ddoe?",
-    "en": "What did you do yesterday?"
-   }
-  ]
- },
- {
-  "day": 47,
-  "title": "When you don't understand",
-  "why": "Ask people to slow down, repeat and explain, and react: the sentences that keep a conversation alive.",
-  "catchUp": false,
-  "grammar": {
-   "explain": "You will not understand everything: the skill is to keep going. Slow them down (Arafach, os gwelwch yn dda), ask them to repeat (Allwch chi ddeud o eto?), ask what a word means (Be mae … yn ei olygu?), say what you got (Dw i'n meddwl 'mod i'n deall). React: Diddorol iawn! Da iawn! Pob lwc!",
-   "examples": [
-    {
-     "cy": "Dw i ddim yn deall.",
-     "en": "I don't understand."
-    },
-    {
-     "cy": "Allwch chi ddeud o eto?",
-     "en": "Can you say it again?"
-    },
-    {
-     "cy": "Yn arafach, os gwelwch yn dda.",
-     "en": "More slowly, please."
-    },
-    {
-     "cy": "Be mae \"ffrind\" yn ei olygu?",
-     "en": "What does \"ffrind\" mean?"
-    },
-    {
-     "cy": "Sut dach chi'n deud \"friend\" yn Gymraeg?",
-     "en": "How do you say \"friend\" in Welsh?"
-    },
-    {
-     "cy": "Dw i'n meddwl 'mod i'n deall.",
-     "en": "I think I understand."
-    }
-   ]
-  },
-  "build": [
-   {
-    "cy": "Dw i ddim yn deall.",
-    "en": "I don't understand."
-   },
-   {
-    "cy": "Allwch chi ddeud o eto?",
-    "en": "Can you say it again?"
-   },
-   {
-    "cy": "Yn arafach, os gwelwch yn dda.",
-    "en": "More slowly, please."
-   },
-   {
-    "cy": "Be mae \"ffrind\" yn ei olygu?",
-    "en": "What does \"ffrind\" mean?"
-   },
-   {
-    "cy": "Sut dach chi'n deud \"friend\" yn Gymraeg?",
-    "en": "How do you say \"friend\" in Welsh?"
-   },
-   {
-    "cy": "Dw i ddim yn gwybod y gair.",
-    "en": "I don't know the word."
-   },
-   {
-    "cy": "Dach chi'n siarad Saesneg?",
-    "en": "Do you speak English?"
-   },
-   {
-    "cy": "Dw i'n meddwl 'mod i'n deall.",
-    "en": "I think I understand."
-   },
-   {
-    "cy": "Dw i wedi deall tipyn bach.",
-    "en": "I understood a little."
-   },
-   {
-    "cy": "Diddorol iawn!",
-    "en": "Very interesting!"
-   },
-   {
-    "cy": "Pob lwc!",
-    "en": "Good luck!"
-   },
-   {
-    "cy": "Da iawn!",
-    "en": "Well done!"
-   }
-  ],
-  "story": {
-   "title": "Dewch i mewn!",
-   "lines": [
-    {
-     "cy": "Nain Gwen: \"Dewch i mewn! Steddwch!\"",
-     "en": "Nain Gwen: \"Come in! Sit down!\""
-    },
-    {
-     "cy": "\"Diolch yn fawr,\" dw i'n dweud.",
-     "en": "\"Thank you very much,\" I say."
-    },
-    {
-     "cy": "Nain Gwen: \"Cymerwch baned a bara a chaws.\"",
-     "en": "Nain Gwen: \"Have a cuppa and bread and cheese.\""
-    },
-    {
-     "cy": "Dw i'n bwyta llawer. Mae'r caws yn flasus iawn.",
-     "en": "I eat a lot. The cheese is very tasty."
-    },
-    {
-     "cy": "Nain Gwen: \"Fasech chi'n hoffi coffi yn lle te?\"",
-     "en": "Nain Gwen: \"Would you like coffee instead of tea?\""
-    },
-    {
-     "cy": "\"Dim diolch. Mae te'n iawn i fi.\"",
-     "en": "\"No thanks. Tea is fine for me.\""
-    },
-    {
-     "cy": "Wedyn mae hi'n dweud: \"Cofiwch: bws i Drelew am naw fory.\"",
-     "en": "Then she says: \"Remember: bus to Trelew at nine tomorrow.\""
-    },
-    {
-     "cy": "\"Arhoswch yma heno. Mae hi'n oer.\"",
-     "en": "\"Stay here tonight. It's cold.\""
-    },
-    {
-     "cy": "Dw i'n dweud pob gair eto: dewch, steddwch, cofiwch, arhoswch.",
-     "en": "I say every word again: come, sit, remember, stay."
-    },
-    {
-     "cy": "Nain Gwen: \"Da iawn! Mae eich Cymraeg chi'n dda.\"",
-     "en": "Nain Gwen: \"Very good! Your Welsh is good.\""
-    },
-    {
-     "cy": "Mae gen i hiraeth am Gymru, ond dw i'n hapus yma.",
-     "en": "I miss Wales, but I'm happy here."
-    }
-   ],
-   "questions": [
-    {
-     "q": "Be mae Nain Gwen yn dweud gynta?",
-     "en": "What does Nain Gwen say first?",
-     "options": [
-      "Dewch i mewn! Steddwch!",
-      "Arhoswch yma!",
-      "Gadewch y car!"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Be mae'r dysgwr yn yfed?",
-     "en": "What does the learner drink?",
-     "options": [
-      "Coffi",
-      "Te",
-      "Cwrw"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Pryd mae'r bws i Drelew?",
-     "en": "When is the bus to Trelew?",
-     "options": [
-      "Am naw fory",
-      "Heno",
-      "Am saith heddiw"
-     ],
-     "answer": 0
-    }
-   ]
-  },
-  "speak": [
-   {
-    "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Dw i ddim yn deall.",
-    "en": "I don't understand."
-   },
-   {
-    "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Be mae \"ffrind\" yn ei olygu?",
-    "en": "What does \"ffrind\" mean?"
-   },
-   {
-    "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Dach chi'n siarad Saesneg?",
-    "en": "Do you speak English?"
-   },
-   {
-    "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Diddorol iawn!",
-    "en": "Very interesting!"
-   }
-  ]
- },
- {
-  "day": 48,
-  "title": "Your story: why Welsh, why Patagonia",
-  "why": "Tell it in the past, the present and the future, in about a minute.",
-  "catchUp": false,
-  "grammar": {
-   "explain": "A good minute: why (present: dw i'n dysgu … achos …), how it began (past: mi ddechreuais i …), what you did (past: es i, weles i, ges i), where you're going next (future: wna i, bydda i), what you'd love (baswn i'n hoffi …). One tense per sentence, the person carried by the verb.",
-   "examples": [
-    {
-     "cy": "Dw i'n dysgu Cymraeg achos dw i'n caru Cymru.",
-     "en": "I'm learning Welsh because I love Wales."
-    },
-    {
-     "cy": "Mi ddechreuais i ddysgu Cymraeg yn yr hydref.",
-     "en": "I started learning Welsh in the autumn."
-    },
-    {
-     "cy": "Es i i Gaiman wythnos diwethaf. Weles i'r capel.",
-     "en": "I went to Gaiman last week. I saw the chapel."
-    },
-    {
-     "cy": "Wna i fynd i Drevelin wythnos nesa.",
-     "en": "I'll go to Trevelin next week."
-    },
-    {
-     "cy": "Baswn i'n hoffi dod eto.",
-     "en": "I'd like to come again."
-    }
-   ]
-  },
-  "build": [
-   {
-    "cy": "Mi ddechreuais i ddysgu Cymraeg yn yr hydref.",
-    "en": "I started learning Welsh in the autumn."
-   },
-   {
-    "cy": "Dw i'n dysgu Cymraeg achos dw i'n caru Cymru.",
-    "en": "I'm learning Welsh because I love Wales."
-   },
-   {
-    "cy": "Des i yma i gwrdd â phobl sy'n siarad Cymraeg.",
-    "en": "I came here to meet people who speak Welsh."
-   },
-   {
-    "cy": "Dw i isio siarad efo pawb.",
-    "en": "I want to talk with everyone."
-   },
-   {
-    "cy": "Es i i Gaiman wythnos diwethaf.",
-    "en": "Last week I went to Gaiman."
-   },
-   {
-    "cy": "Weles i'r capel.",
-    "en": "I saw the chapel."
-   },
-   {
-    "cy": "Ges i de a chacen yn y tŷ te.",
-    "en": "I had tea and cake in the tea house."
-   },
-   {
-    "cy": "Wna i fynd i Drevelin wythnos nesa.",
-    "en": "Next week I'll go to Trevelin."
-   },
-   {
-    "cy": "Baswn i'n hoffi dod eto.",
-    "en": "I'd like to come again."
-   },
-   {
-    "cy": "Mae fy Nghymraeg i'n gwella.",
-    "en": "My Welsh is getting better."
-   },
-   {
-    "cy": "Mae o'n anodd ond dw i'n ei garu o.",
-    "en": "It's hard but I love it."
-   },
-   {
-    "cy": "Mae pawb yn glên iawn.",
-    "en": "Everyone is very kind."
-   }
-  ],
-  "story": {
-   "title": "Dw i'n cofio",
-   "lines": [
-    {
-     "cy": "Dw i'n cofio pob diwrnod.",
-     "en": "I remember every day."
-    },
-    {
-     "cy": "Wnes i gyrraedd y maes awyr yn Nhrelew.",
-     "en": "I arrived at the airport in Trelew."
-    },
-    {
-     "cy": "Roedd hi'n boeth. Roedd 'na lawer o wynt.",
-     "en": "It was hot. There was a lot of wind."
-    },
-    {
-     "cy": "Wedyn, ges i fws i'r dref.",
-     "en": "Then I got a bus to the town."
-    },
-    {
-     "cy": "Roedd yr hen dref yn ddiddorol iawn.",
-     "en": "The old town was very interesting."
-    },
-    {
-     "cy": "Wnes i glywed am y Mimosa.",
-     "en": "I heard about the Mimosa."
-    },
-    {
-     "cy": "Roedd y bobl gyntaf wedi dod o Gymru.",
-     "en": "The first people had come from Wales."
-    },
-    {
-     "cy": "Roedd hynny'n drist, ond yn bwysig.",
-     "en": "That was sad, but important."
-    },
-    {
-     "cy": "Wedyn, es i i'r Gaiman.",
-     "en": "Then I went to Gaiman."
-    },
-    {
-     "cy": "Wnaeth Nain Gwen ddweud: 'Dewch i mewn! Steddwch!'",
-     "en": "Nain Gwen said: 'Come in! Sit down!'"
-    },
-    {
-     "cy": "Ges i baned a sgons.",
-     "en": "I had a cuppa and scones."
-    },
-    {
-     "cy": "Dw i wedi blino, ond dw i'n hapus iawn.",
-     "en": "I'm tired, but I'm very happy."
-    }
-   ],
-   "questions": [
-    {
-     "q": "Sut oedd y tywydd yn Nhrelew?",
-     "en": "What was the weather like in Trelew?",
-     "options": [
-      "Poeth",
-      "Oer",
-      "Bwrw glaw"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Be oedd yn drist ond yn bwysig?",
-     "en": "What was sad but important?",
-     "options": [
-      "Y bws",
-      "Y Mimosa",
-      "Y tywydd"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Lle oedd Nain Gwen?",
-     "en": "Where was Nain Gwen?",
-     "options": [
-      "Yn Nhrelew",
-      "Yn Esquel",
-      "Yn y Gaiman"
-     ],
-     "answer": 2
-    }
-   ]
-  },
-  "speak": [
-   {
-    "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Mi ddechreuais i ddysgu Cymraeg yn yr hydref.",
-    "en": "I started learning Welsh in the autumn."
-   },
-   {
-    "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Dw i isio siarad efo pawb.",
-    "en": "I want to talk with everyone."
-   },
-   {
-    "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Ges i de a chacen yn y tŷ te.",
-    "en": "I had tea and cake in the tea house."
-   },
-   {
-    "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Mae fy Nghymraeg i'n gwella.",
-    "en": "My Welsh is getting better."
-   }
-  ]
- },
- {
-  "day": 49,
-  "title": "Catch-up",
-  "why": "Review, reread, rewatch.",
-  "catchUp": true,
-  "grammar": {
-   "explain": "A week of practice: Numbers, time and prices; Asking anything; Introduce yourself; Interview someone; When you don't understand; Your story: why Welsh, why Patagonia. Say each sentence out loud, then cover it and say it from the English.",
-   "examples": [
-    {
-     "cy": "Faint o'r gloch ydy hi? Mae hi'n dri o'r gloch.",
-     "en": "What time is it? It's three o'clock."
-    },
-    {
-     "cy": "Mae hi'n hanner awr wedi pedwar.",
-     "en": "It's half past four."
-    },
-    {
-     "cy": "Mae hi'n chwarter i chwech.",
-     "en": "It's quarter to six."
-    },
-    {
-     "cy": "Be ydy dy enw di? Lle dach chi isio mynd?",
-     "en": "What's your name? Where do you want to go?"
-    },
-    {
-     "cy": "O lle dach chi'n dod? Pwy ydy hi?",
-     "en": "Where do you come from? Who is she?"
-    },
-    {
-     "cy": "Pryd ddaethoch chi? Pam wnaethoch chi ddysgu Cymraeg?",
-     "en": "When did you come? Why did you learn Welsh?"
-    },
-    {
-     "cy": "Alex ydy fy enw i, a dw i'n dysgu Cymraeg.",
-     "en": "My name is Alex and I'm learning Welsh."
-    },
-    {
-     "cy": "Mi ddechreuais i ddysgu Cymraeg dwy wythnos yn ôl.",
-     "en": "I started learning Welsh two weeks ago."
-    },
-    {
-     "cy": "Des i i'r Wladfa i siarad Cymraeg.",
-     "en": "I came to Y Wladfa to speak Welsh."
-    },
-    {
-     "cy": "Ga i ofyn cwestiwn i chi?",
-     "en": "May I ask you a question?"
-    },
-    {
-     "cy": "Dach chi'n siarad Cymraeg adra?",
-     "en": "Do you speak Welsh at home?"
-    },
-    {
-     "cy": "Oedd eich rhieni chi'n siarad Cymraeg?",
-     "en": "Did your parents speak Welsh?"
-    },
-    {
-     "cy": "Dw i ddim yn deall.",
-     "en": "I don't understand."
-    },
-    {
-     "cy": "Allwch chi ddeud o eto?",
-     "en": "Can you say it again?"
-    },
-    {
-     "cy": "Yn arafach, os gwelwch yn dda.",
-     "en": "More slowly, please."
-    },
-    {
-     "cy": "Dw i'n dysgu Cymraeg achos dw i'n caru Cymru.",
-     "en": "I'm learning Welsh because I love Wales."
-    },
-    {
-     "cy": "Mi ddechreuais i ddysgu Cymraeg yn yr hydref.",
-     "en": "I started learning Welsh in the autumn."
-    },
-    {
-     "cy": "Es i i Gaiman wythnos diwethaf. Weles i'r capel.",
-     "en": "I went to Gaiman last week. I saw the chapel."
-    }
-   ]
-  },
-  "build": [
-   {
-    "cy": "Faint o'r gloch ydy hi?",
-    "en": "What time is it?"
-   },
-   {
-    "cy": "Mae'r siop yn agor am naw.",
-    "en": "The shop opens at nine."
-   },
-   {
-    "cy": "Mae o'n bedwar deg pump peso.",
-    "en": "It's forty-five pesos."
-   },
-   {
-    "cy": "Be ydy dy enw di?",
-    "en": "What's your name? (friend)"
-   },
-   {
-    "cy": "Pam wnaethoch chi ddysgu Cymraeg?",
-    "en": "Why did you learn Welsh?"
-   },
-   {
-    "cy": "Fyddwch chi'n dod yfory?",
-    "en": "Will you come tomorrow?"
-   },
-   {
-    "cy": "Shwmae, Alex ydy fy enw i.",
-    "en": "Hello, my name is Alex."
-   },
-   {
-    "cy": "Dw i wedi bod yn Gaiman ac yn Nhrelew.",
-    "en": "I've been to Gaiman and Trelew."
-   },
-   {
-    "cy": "Dydy fy Nghymraeg i ddim yn dda eto.",
-    "en": "My Welsh isn't good yet."
-   },
-   {
-    "cy": "Ga i ofyn cwestiwn i chi?",
-    "en": "Can I ask you a question?"
-   },
-   {
-    "cy": "Fasech chi'n hoffi mynd?",
-    "en": "Would you like to go?"
-   },
-   {
-    "cy": "Be wnewch chi yfory?",
-    "en": "What will you do tomorrow?"
-   },
-   {
-    "cy": "Dw i ddim yn deall.",
-    "en": "I don't understand."
-   },
-   {
-    "cy": "Dw i ddim yn gwybod y gair.",
-    "en": "I don't know the word."
-   },
-   {
-    "cy": "Pob lwc!",
-    "en": "Good luck!"
-   },
-   {
-    "cy": "Mi ddechreuais i ddysgu Cymraeg yn yr hydref.",
-    "en": "I started learning Welsh in the autumn."
-   },
-   {
-    "cy": "Weles i'r capel.",
-    "en": "I saw the chapel."
-   },
-   {
-    "cy": "Mae o'n anodd ond dw i'n ei garu o.",
-    "en": "It's hard but I love it."
-   }
-  ],
-  "story": {
-   "title": "Dau gapel",
-   "lines": [
-    {
-     "cy": "Mae Nain Gwen yn dangos dau gapel i fi.",
-     "en": "Nain Gwen shows me two chapels."
-    },
-    {
-     "cy": "\"Ylwch, Capel Bethel ydy'r capel mwya yn Gaiman.\"",
-     "en": "\"Look, Bethel is the biggest chapel in Gaiman.\""
-    },
-    {
-     "cy": "\"Mae Capel Bethel yn fwy na'r capel bach.\"",
-     "en": "\"Bethel Chapel is bigger than the little chapel.\""
-    },
-    {
-     "cy": "\"Ond mae'r capel bach yn hen iawn.\"",
-     "en": "\"But the little chapel is very old.\""
-    },
-    {
-     "cy": "\"Pa gapel ydy'r gorau, Nain?\"",
-     "en": "\"Which chapel is the best, Nain?\""
-    },
-    {
-     "cy": "\"Dwn i ddim. Mae'r ddau yn arbennig.\"",
-     "en": "\"I don't know. They're both special.\""
-    },
-    {
-     "cy": "Wedyn dan ni'n cael paned yn y tŷ te.",
-     "en": "Then we have a cuppa in the tea house."
-    },
-    {
-     "cy": "Mae rhai pobl yn yfed mate, ond dw i'n yfed te.",
-     "en": "Some people drink maté, but I drink tea."
-    },
-    {
-     "cy": "Mae Nain Gwen yn gofyn: \"Shwd mae'r te?\"",
-     "en": "Nain Gwen asks: \"How's the tea?\""
-    },
-    {
-     "cy": "\"Mae'r te yma yn well na'r te yng Nghymru!\"",
-     "en": "\"The tea here is better than the tea in Wales!\""
-    },
-    {
-     "cy": "\"Gaiman ydy'r lle gorau!\"",
-     "en": "\"Gaiman is the best place!\""
-    }
-   ],
-   "questions": [
-    {
-     "q": "Pa gapel ydy'r mwya?",
-     "en": "Which chapel is the biggest?",
-     "options": [
-      "Capel Bethel",
-      "Y capel bach",
-      "Capel Trelew"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Sut mae'r capel bach?",
-     "en": "What's the little chapel like?",
-     "options": [
-      "Mae o'n hen iawn",
-      "Mae o'n newydd",
-      "Mae o'n fawr iawn"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Be mae'r dysgwr yn yfed yn y tŷ te?",
-     "en": "What does the learner drink in the tea house?",
-     "options": [
-      "Te",
-      "Mate",
-      "Coffi"
-     ],
-     "answer": 0
-    }
-   ]
-  },
-  "speak": [
-   {
-    "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Faint o'r gloch ydy hi?",
-    "en": "What time is it?"
-   },
-   {
-    "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Pam wnaethoch chi ddysgu Cymraeg?",
-    "en": "Why did you learn Welsh?"
-   },
-   {
-    "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Dydy fy Nghymraeg i ddim yn dda eto.",
-    "en": "My Welsh isn't good yet."
-   },
-   {
-    "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Dw i ddim yn deall.",
-    "en": "I don't understand."
-   }
-  ]
- },
- {
-  "day": 50,
-  "title": "The final rehearsal",
-  "why": "Introduce yourself, interview someone, thank them: say it all out loud, once, properly.",
-  "catchUp": false,
-  "grammar": {
-   "explain": "One run-through of everything. Introduce yourself (day 45), ask your questions (day 46), react (day 47), tell your story (day 48). Say each sentence out loud with the audio, then without it. If a sentence trips you up, mark the day it comes from and drill that day's sentences again.",
-   "examples": [
-    {
-     "cy": "Alex ydy fy enw i, a dw i'n dysgu Cymraeg.",
-     "en": "My name is Alex and I'm learning Welsh."
-    },
-    {
-     "cy": "Ga i ofyn cwestiwn i chi?",
-     "en": "May I ask you a question?"
-    },
-    {
-     "cy": "Allwch chi ddeud o eto?",
-     "en": "Can you say it again?"
-    },
-    {
-     "cy": "Diolch yn fawr iawn am siarad efo fi.",
-     "en": "Thank you very much for talking with me."
-    }
-   ]
-  },
-  "build": [
-   {
-    "cy": "Shwmae, Alex ydy fy enw i.",
-    "en": "Hello, my name is Alex."
-   },
-   {
-    "cy": "Alex ydy fy enw i, a dw i'n dysgu Cymraeg.",
-    "en": "My name is Alex and I'm learning Welsh."
-   },
-   {
-    "cy": "Mi ddechreuais i ddysgu Cymraeg dwy wythnos yn ôl.",
-    "en": "I started learning Welsh two weeks ago."
-   },
-   {
-    "cy": "Des i i'r Wladfa i siarad Cymraeg.",
-    "en": "I came to Y Wladfa to speak Welsh."
-   },
-   {
-    "cy": "Ga i ofyn cwestiwn i chi?",
-    "en": "Can I ask you a question?"
-   },
-   {
-    "cy": "Dach chi'n siarad Cymraeg adra?",
-    "en": "Do you speak Welsh at home?"
-   },
-   {
-    "cy": "Oedd eich rhieni chi'n siarad Cymraeg?",
-    "en": "Did your parents speak Welsh?"
-   },
-   {
-    "cy": "Be dach chi'n hoffi am y Wladfa?",
-    "en": "What do you like about Y Wladfa?"
-   },
-   {
-    "cy": "Dw i ddim yn deall.",
-    "en": "I don't understand."
-   },
-   {
-    "cy": "Allwch chi ddeud o eto?",
-    "en": "Can you say it again?"
-   },
-   {
-    "cy": "Yn arafach, os gwelwch yn dda.",
-    "en": "More slowly, please."
-   },
-   {
-    "cy": "Be mae \"ffrind\" yn ei olygu?",
-    "en": "What does \"ffrind\" mean?"
-   },
-   {
-    "cy": "Mi ddechreuais i ddysgu Cymraeg yn yr hydref.",
-    "en": "I started learning Welsh in the autumn."
-   },
-   {
-    "cy": "Dw i'n dysgu Cymraeg achos dw i'n caru Cymru.",
-    "en": "I'm learning Welsh because I love Wales."
-   },
-   {
-    "cy": "Des i yma i gwrdd â phobl sy'n siarad Cymraeg.",
-    "en": "I came here to meet people who speak Welsh."
-   },
-   {
-    "cy": "Dw i isio siarad efo pawb.",
-    "en": "I want to talk with everyone."
-   }
-  ],
-  "story": {
-   "title": "Bob dydd",
-   "lines": [
-    {
-     "cy": "Bore 'ma, dw i yn yr ysgol efo'r plant.",
-     "en": "This morning I'm at the school with the children."
-    },
-    {
-     "cy": "Dw i'n gofyn: 'Be dach chi'n gwneud bob dydd?'",
-     "en": "I ask: 'What do you do every day?'"
-    },
-    {
-     "cy": "Mari: 'Fel arfer dw i'n yfed mate efo fy nain.'",
-     "en": "Mari: 'Usually I drink mate with my grandmother.'"
-    },
-    {
-     "cy": "Tomás: 'Bob dydd dw i'n siarad Sbaeneg adra a Chymraeg yn yr ysgol.'",
-     "en": "Tomás: 'Every day I speak Spanish at home and Welsh at school.'"
-    },
-    {
-     "cy": "Ana: 'Fel arfer dw i'n yfed llaeth i frecwast.'",
-     "en": "Ana: 'I usually drink milk for breakfast.'"
-    },
-    {
-     "cy": "Tomás: 'Roedd fy hen daid yn siarad Cymraeg bob dydd.'",
-     "en": "Tomás: 'My great-grandfather spoke Welsh every day.'"
-    },
-    {
-     "cy": "Mari: 'Mae ein gwreiddiau ni yng Nghymru.'",
-     "en": "Mari: 'Our roots are in Wales.'"
-    },
-    {
-     "cy": "Dw i'n deud: 'Bob dydd dw i'n dysgu rhywbeth newydd.'",
-     "en": "I say: 'Every day I learn something new.'"
-    },
-    {
-     "cy": "Ana: 'Wyt ti'n hoffi mate?'",
-     "en": "Ana: 'Do you like mate?'"
-    },
-    {
-     "cy": "'Ydw, ond fel arfer dw i'n yfed coffi!'",
-     "en": "'Yes, but I usually drink coffee!'"
-    },
-    {
-     "cy": "Mae'r holl blant yn hapus. Hyfryd!",
-     "en": "All the children are happy. Lovely!"
-    }
-   ],
-   "questions": [
-    {
-     "q": "Be mae Mari'n yfed fel arfer?",
-     "en": "What does Mari usually drink?",
-     "options": [
-      "Mate",
-      "Coffi",
-      "Llaeth"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Lle mae Tomás yn siarad Sbaeneg?",
-     "en": "Where does Tomás speak Spanish?",
-     "options": [
-      "Adra",
-      "Yn yr ysgol",
-      "Yn y caffi"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Be dw i'n gwneud bob dydd?",
-     "en": "What do I do every day?",
-     "options": [
-      "Dysgu rhywbeth newydd",
-      "Yfed llaeth",
-      "Siarad Sbaeneg"
-     ],
-     "answer": 0
-    }
-   ]
-  },
-  "speak": [
-   {
-    "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Shwmae, Alex ydy fy enw i.",
-    "en": "Hello, my name is Alex."
-   },
-   {
-    "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Ga i ofyn cwestiwn i chi?",
-    "en": "Can I ask you a question?"
-   },
-   {
-    "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Dw i ddim yn deall.",
-    "en": "I don't understand."
-   },
-   {
-    "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Mi ddechreuais i ddysgu Cymraeg yn yr hydref.",
-    "en": "I started learning Welsh in the autumn."
    }
   ]
  }

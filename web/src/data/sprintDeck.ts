@@ -2,7 +2,7 @@ import type { NounGender, PartOfSpeech, VocabCard } from '../lib/types'
 import days from './sprint/days.json'
 import words from './sprint/words.json'
 
-/** The 50-day sprint's words as flashcards: lesson "dN" is day N's 25 words. */
+/** The 45-day sprint's words as flashcards: lesson "dN" is day N's 25 words. */
 
 type RawCard = Omit<VocabCard, 'bookId' | 'number' | 'sense'>
 

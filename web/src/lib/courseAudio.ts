@@ -69,7 +69,7 @@ export function courseAudioLines(): WelshLine[] {
       }
     }
   }
-  // The 50-day sprint: every word, its example, and each day's Welsh.
+  // The 45-day sprint: every word, its example, and each day's Welsh.
   for (const w of SPRINT_WORDS) {
     add(w.cy)
     if (w.ex) add(w.ex.cy)

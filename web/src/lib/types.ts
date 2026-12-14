@@ -114,7 +114,7 @@ export type AppView =
       segmentLabel?: string
       /** Started from the Patagonia plan: return there, tick this session. */
       tripSession?: number
-      /** Started from the 50-day sprint: return there afterwards. */
+      /** Started from the 45-day sprint: return there afterwards. */
       sprintDay?: number
     }
   | {

@@ -1026,7 +1026,7 @@ export function isLearningState(card: FSRSCard | undefined): boolean {
 }
 
 /**
- * During the 50-day sprint, "all cards" (the Flashcards page, its new words
+ * During the 45-day sprint, "all cards" (the Flashcards page, its new words
  * and reviews) means the sprint's words, plus the same words where you
  * learned them in another deck. The phrase book and the rest of the old
  * decks wait; you can still open any deck on purpose. Set false to bring

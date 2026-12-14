@@ -1,6 +1,6 @@
 /**
  * Data for step 11: the essentials and person-agreement forms to add, the
- * words to keep from the old plan, and the practice days (32–50).
+ * words to keep from the old plan, and the practice days (32–45).
  * Hand-written Welsh, northern colloquial as in the rest of the course.
  */
 
@@ -168,7 +168,7 @@ export const ADD = [
   [43, 'cefn', 'back', 'noun', '', ['gefn'], "Mae fy nghefn i\'n brifo.", 'My back hurts.'],
   [44, 'wncwl', 'uncle', 'noun', 'Also: ewythr.', ['nhwncwl'], "Mae fy wncwl i\'n byw yn Nhrelew.", 'My uncle lives in Trelew.'],
   [44, 'cefnder', 'cousin (male)', 'noun', 'cyfnither = cousin (female).', ['gefnder', 'nghefnder', 'cyfnither'], "Mae fy nghefnder i\'n gweithio yn y siop.", 'My cousin works in the shop.'],
-  [46, 'cymylog', 'cloudy', 'adjective', '', [], "Mae hi\'n gymylog heddiw.", "It\'s cloudy today."],
+  [41, 'cymylog', 'cloudy', 'adjective', '', [], "Mae hi\'n gymylog heddiw.", "It\'s cloudy today."],
 ]
 
 /** Words already in the plan that move earlier (day ≥ 32 → fits the essentials). */
@@ -182,8 +182,8 @@ export const PULL = [
 
 /** Words from days 29–50 of the old plan that stay (Y Wladfa and interview words). */
 export const KEEP = [
-  ['ymfudo', 45], ['o dras Gymreig', 45], ['cytuno', 46], ['penderfynu', 46], ['Tehuelche', 46],
-  ['llong', 45], ['sefydlu', 46], ['holi', 46], ['codi', 41], ['trefnu', 43],
+  ['ymfudo', 45], ['o dras Gymreig', 45], ['cytuno', 44], ['penderfynu', 45], ['Tehuelche', 45],
+  ['llong', 45], ['sefydlu', 45], ['holi', 44], ['codi', 41], ['trefnu', 43],
   ['mil wyth cant chwe deg pump', 45],
 ]
 
@@ -223,6 +223,12 @@ export const PRACTICE = {
       ["We aren\'t eating cake.", "Dan ni ddim yn bwyta cacen."],
       ['Is he working? Yes, he is.', "Ydy o\'n gweithio? Ydy, mae o\'n gweithio."],
       ['Are you happy? Yes, we are.', "Dach chi\'n hapus? Ydan, dan ni\'n hapus."],
+      ['Do you speak Welsh at home?', 'Dach chi\'n siarad Cymraeg adra?'],
+      ['What do you do?', 'Be dach chi\'n neud?'],
+      ['I\'m learning Welsh because I love Wales.', 'Dw i\'n dysgu Cymraeg achos dw i\'n caru Cymru.'],
+      ['I want to talk with everyone.', 'Dw i isio siarad efo pawb.'],
+      ['I don\'t know the word.', 'Dw i ddim yn gwybod y gair.'],
+      ['Do you speak English?', 'Dach chi\'n siarad Saesneg?'],
     ],
     story: 2,
   },
@@ -257,6 +263,10 @@ export const PRACTICE = {
       ['They came to the tea house.', "Daethon nhw i\'r tŷ te."],
       ["I didn\'t go to the shop.", "Es i ddim i\'r siop."],
       ["She didn\'t come to the chapel.", "Ddaeth hi ddim i\'r capel."],
+      ['I came here to meet people who speak Welsh.', 'Des i yma i gwrdd â phobl sy\'n siarad Cymraeg.'],
+      ['Last week I went to Gaiman.', 'Es i i Gaiman wythnos diwethaf.'],
+      ['Have you been to Wales?', 'Dach chi wedi bod yng Nghymru?'],
+      ['I understood a little.', 'Dw i wedi deall tipyn bach.'],
     ],
     story: 17,
   },
@@ -291,6 +301,11 @@ export const PRACTICE = {
       ['We saw the chapel.', "Welon ni\'r capel."],
       ['Did you (pl.) see it?', 'Weloch chi o?'],
       ["I didn\'t have time.", 'Ches i ddim amser.'],
+      ['I saw the chapel.', 'Weles i\'r capel.'],
+      ['I had tea and cake in the tea house.', 'Ges i de a chacen yn y tŷ te.'],
+      ['I started learning Welsh in the autumn.', 'Mi ddechreuais i ddysgu Cymraeg yn yr hydref.'],
+      ['Very interesting!', 'Diddorol iawn!'],
+      ['Well done!', 'Da iawn!'],
     ],
     story: 15,
   },
@@ -326,6 +341,9 @@ export const PRACTICE = {
       ['Were you (pl.) happy?', "Oeddech chi\'n hapus?"],
       ['They were learning Welsh.', "Oedden nhw\'n dysgu Cymraeg."],
       ['It was cold yesterday.', "Oedd hi\'n oer ddoe."],
+      ['Did your parents speak Welsh?', 'Oedd eich rhieni chi\'n siarad Cymraeg?'],
+      ['What will you do tomorrow?', 'Be wnewch chi yfory?'],
+      ['Good luck!', 'Pob lwc!'],
     ],
     story: 22,
   },
@@ -360,6 +378,9 @@ export const PRACTICE = {
       ['Can you say it again?', 'Allwch chi ddeud o eto?'],
       ["I\'d like to speak Welsh with you.", "Baswn i\'n hoffi siarad Cymraeg efo chi."],
       ["I can\'t see the chapel.", 'Alla i ddim gweld y capel.'],
+      ['Would you like to go?', 'Fasech chi\'n hoffi mynd?'],
+      ['Can I film you?', 'Ga i ffilmio?'],
+      ['I\'d like to come again.', 'Baswn i\'n hoffi dod eto.'],
     ],
     story: 24,
   },
@@ -395,6 +416,8 @@ export const PRACTICE = {
       ['The cake is for them.', "Mae\'r gacen iddyn nhw."],
       ["I\'m with them.", 'Dw i efo nhw.'],
       ['Are you with us?', 'Wyt ti efo ni?'],
+      ['Do you have a family?', 'Oes gynnoch chi deulu?'],
+      ['Everyone is very kind.', 'Mae pawb yn glên iawn.'],
     ],
     story: 29,
   },
@@ -429,6 +452,7 @@ export const PRACTICE = {
       ["I\'m helping you. (pl.)", "Dw i\'n eich helpu chi."],
       ['Can you hear me?', "Wyt ti\'n fy nghlywed i?"],
       ["I can\'t hear you. (friend)", "Dw i ddim yn dy glywed di."],
+      ['It\'s hard but I love it.', 'Mae o\'n anodd ond dw i\'n ei garu o.'],
     ],
     story: 19,
   },
@@ -461,6 +485,7 @@ export const PRACTICE = {
       ['Are you working today?', "Wyt ti\'n gweithio heddiw?"],
       ['Will you work tomorrow?', "Fyddi di\'n gweithio yfory?"],
       ['I used to live in town; now I live here.', "Ro\'n i\'n arfer byw yn y dref; dw i\'n byw yma rŵan."],
+      ['What do you like about Y Wladfa?', 'Be dach chi\'n hoffi am y Wladfa?'],
     ],
     story: 30,
   },
@@ -492,6 +517,7 @@ export const PRACTICE = {
       ['I have two dogs.', 'Mae gen i ddau gi.'],
       ['I have three dogs.', 'Mae gen i dri chi.'],
       ['I have five cats.', 'Mae gen i bum cath.'],
+      ['My Welsh is getting better.', 'Mae fy Nghymraeg i\'n gwella.'],
     ],
     story: 9,
   },
@@ -555,14 +581,15 @@ export const PRACTICE = {
       ['Do you have children?', 'Oes gynnoch chi blant?'],
       ['Can I ask you a question?', 'Ga i ofyn cwestiwn i chi?'],
       ['How long have you been learning Welsh?', "Ers pryd dach chi\'n dysgu Cymraeg?"],
+      ['How long have you lived here?', 'Ers pryd dach chi\'n byw yma?'],
     ],
     story: 4,
   },
   45: {
-    title: 'Introduce yourself',
+    title: 'Introduce yourself: the full run-through',
     why: 'A whole introduction in the right tenses: who you are, why you are here, what you will do.',
     explain:
-      "Say it in this order: who you are (present), when you started and came (past), what you\'ve done (wedi), what you will do (future), what you\'d like (baswn i). Practise it out loud until it runs without thinking. Use 'ydy fy enw i' for your name and 'Mi ddechreuais i' for 'I started'.",
+      "Say it in this order: who you are (present), when you started and came (past), what you\'ve done (wedi), what you will do (future), what you\'d like (baswn i). Practise it out loud until it runs without thinking. Use 'ydy fy enw i' for your name and 'Mi ddechreuais i' for 'I started'. Then run a whole conversation out loud: introduce yourself, ask your questions, ask them to repeat, thank them.",
     rows: [
       ["Alex ydy fy enw i, a dw i\'n dysgu Cymraeg.", "My name is Alex and I\'m learning Welsh."],
       ["Mi ddechreuais i ddysgu Cymraeg dwy wythnos yn ôl.", 'I started learning Welsh two weeks ago.'],
@@ -570,6 +597,9 @@ export const PRACTICE = {
       ["Dw i wedi bod yn Gaiman ac yn Nhrelew.", "I\'ve been to Gaiman and Trelew."],
       ["Wna i fynd i Drevelin wythnos nesa.", "I\'ll go to Trevelin next week."],
       ["Baswn i\'n hoffi siarad efo chi.", "I\'d like to talk with you."],
+      ['Ga i ofyn cwestiwn i chi?', 'May I ask you a question?'],
+      ['Allwch chi ddeud o eto?', 'Can you say it again?'],
+      ['Diolch yn fawr iawn am siarad efo fi.', 'Thank you very much for talking with me.'],
     ],
     build: [
       ['Hello, my name is Alex.', 'Shwmae, Alex ydy fy enw i.'],
@@ -586,109 +616,9 @@ export const PRACTICE = {
       ['I think your Welsh is very good.', "Dw i\'n meddwl bod eich Cymraeg chi\'n dda iawn."],
       ['Can I film?', 'Ga i ffilmio?'],
       ['Thank you very much.', 'Diolch yn fawr iawn.'],
+      ['Thank you very much for talking with me.', 'Diolch yn fawr iawn am siarad efo fi.'],
     ],
     story: 1,
-  },
-  46: {
-    title: 'Interview someone',
-    why: 'Ten good questions for a stranger, and how to ask them politely.',
-    explain:
-      "Interview in the polite form: dach chi, wnaethoch chi, fasech chi, oedd eich rhieni chi. Start with 'Ga i ofyn cwestiwn?', ask about the present first (Dach chi\'n siarad Cymraeg adra?), then the past (Oedd eich rhieni chi\'n siarad Cymraeg?), then the future (Be wnewch chi yfory?). Finish with 'Diolch yn fawr iawn am siarad efo fi.'",
-    rows: [
-      ["Ga i ofyn cwestiwn i chi?", 'May I ask you a question?'],
-      ["Dach chi\'n siarad Cymraeg adra?", 'Do you speak Welsh at home?'],
-      ["Oedd eich rhieni chi\'n siarad Cymraeg?", 'Did your parents speak Welsh?'],
-      ["Dach chi wedi bod yng Nghymru?", 'Have you been to Wales?'],
-      ["Be wnewch chi yfory?", 'What will you do tomorrow?'],
-      ["Diolch yn fawr iawn am siarad efo fi.", 'Thank you very much for talking with me.'],
-    ],
-    build: [
-      ['Can I ask you a question?', 'Ga i ofyn cwestiwn i chi?'],
-      ['Do you speak Welsh at home?', "Dach chi\'n siarad Cymraeg adra?"],
-      ['Did your parents speak Welsh?', "Oedd eich rhieni chi\'n siarad Cymraeg?"],
-      ['What do you like about Y Wladfa?', "Be dach chi\'n hoffi am y Wladfa?"],
-      ['Have you been to Wales?', 'Dach chi wedi bod yng Nghymru?'],
-      ["Would you like to go?", "Fasech chi\'n hoffi mynd?"],
-      ['What do you do?', "Be dach chi\'n neud?"],
-      ['How long have you lived here?', "Ers pryd dach chi\'n byw yma?"],
-      ['Do you have a family?', 'Oes gynnoch chi deulu?'],
-      ['What did you do yesterday?', 'Be wnaethoch chi ddoe?'],
-      ['What will you do tomorrow?', 'Be wnewch chi yfory?'],
-      ['Thank you very much for talking with me.', 'Diolch yn fawr iawn am siarad efo fi.'],
-      ['Can I film you?', 'Ga i ffilmio?'],
-    ],
-    story: 11,
-  },
-  47: {
-    title: "When you don\'t understand",
-    why: "Ask people to slow down, repeat and explain, and react: the sentences that keep a conversation alive.",
-    explain:
-      "You will not understand everything: the skill is to keep going. Slow them down (Arafach, os gwelwch yn dda), ask them to repeat (Allwch chi ddeud o eto?), ask what a word means (Be mae … yn ei olygu?), say what you got (Dw i\'n meddwl 'mod i\'n deall). React: Diddorol iawn! Da iawn! Pob lwc!",
-    rows: [
-      ["Dw i ddim yn deall.", "I don\'t understand."],
-      ["Allwch chi ddeud o eto?", 'Can you say it again?'],
-      ["Yn arafach, os gwelwch yn dda.", 'More slowly, please.'],
-      ['Be mae "ffrind" yn ei olygu?', 'What does "ffrind" mean?'],
-      ["Sut dach chi\'n deud \"friend\" yn Gymraeg?", 'How do you say "friend" in Welsh?'],
-      ["Dw i\'n meddwl 'mod i\'n deall.", 'I think I understand.'],
-    ],
-    build: [
-      ["I don\'t understand.", 'Dw i ddim yn deall.'],
-      ['Can you say it again?', 'Allwch chi ddeud o eto?'],
-      ['More slowly, please.', 'Yn arafach, os gwelwch yn dda.'],
-      ['What does "ffrind" mean?', 'Be mae "ffrind" yn ei olygu?'],
-      ['How do you say "friend" in Welsh?', 'Sut dach chi\'n deud "friend" yn Gymraeg?'],
-      ["I don\'t know the word.", 'Dw i ddim yn gwybod y gair.'],
-      ['Do you speak English?', "Dach chi\'n siarad Saesneg?"],
-      ['I think I understand.', "Dw i\'n meddwl 'mod i\'n deall."],
-      ['I understood a little.', 'Dw i wedi deall tipyn bach.'],
-      ['Very interesting!', 'Diddorol iawn!'],
-      ['Good luck!', 'Pob lwc!'],
-      ['Well done!', 'Da iawn!'],
-    ],
-    story: 20,
-  },
-  48: {
-    title: 'Your story: why Welsh, why Patagonia',
-    why: 'Tell it in the past, the present and the future, in about a minute.',
-    explain:
-      "A good minute: why (present: dw i\'n dysgu … achos …), how it began (past: mi ddechreuais i …), what you did (past: es i, weles i, ges i), where you\'re going next (future: wna i, bydda i), what you\'d love (baswn i\'n hoffi …). One tense per sentence, the person carried by the verb.",
-    rows: [
-      ["Dw i\'n dysgu Cymraeg achos dw i\'n caru Cymru.", "I\'m learning Welsh because I love Wales."],
-      ["Mi ddechreuais i ddysgu Cymraeg yn yr hydref.", 'I started learning Welsh in the autumn.'],
-      ["Es i i Gaiman wythnos diwethaf. Weles i\'r capel.", 'I went to Gaiman last week. I saw the chapel.'],
-      ["Wna i fynd i Drevelin wythnos nesa.", "I\'ll go to Trevelin next week."],
-      ["Baswn i\'n hoffi dod eto.", "I\'d like to come again."],
-    ],
-    build: [
-      ['I started learning Welsh in the autumn.', 'Mi ddechreuais i ddysgu Cymraeg yn yr hydref.'],
-      ["I\'m learning Welsh because I love Wales.", "Dw i\'n dysgu Cymraeg achos dw i\'n caru Cymru."],
-      ['I came here to meet people who speak Welsh.', "Des i yma i gwrdd â phobl sy\'n siarad Cymraeg."],
-      ['I want to talk with everyone.', 'Dw i isio siarad efo pawb.'],
-      ['Last week I went to Gaiman.', 'Es i i Gaiman wythnos diwethaf.'],
-      ['I saw the chapel.', "Weles i\'r capel."],
-      ['I had tea and cake in the tea house.', 'Ges i de a chacen yn y tŷ te.'],
-      ["Next week I\'ll go to Trevelin.", 'Wna i fynd i Drevelin wythnos nesa.'],
-      ["I\'d like to come again.", "Baswn i\'n hoffi dod eto."],
-      ['My Welsh is getting better.', "Mae fy Nghymraeg i\'n gwella."],
-      ["It\'s hard but I love it.", "Mae o\'n anodd ond dw i\'n ei garu o."],
-      ['Everyone is very kind.', "Mae pawb yn glên iawn."],
-    ],
-    story: 21,
-  },
-  50: {
-    title: 'The final rehearsal',
-    why: 'Introduce yourself, interview someone, thank them: say it all out loud, once, properly.',
-    explain:
-      "One run-through of everything. Introduce yourself (day 45), ask your questions (day 46), react (day 47), tell your story (day 48). Say each sentence out loud with the audio, then without it. If a sentence trips you up, mark the day it comes from and drill that day\'s sentences again.",
-    rows: [
-      ["Alex ydy fy enw i, a dw i\'n dysgu Cymraeg.", "My name is Alex and I\'m learning Welsh."],
-      ["Ga i ofyn cwestiwn i chi?", 'May I ask you a question?'],
-      ["Allwch chi ddeud o eto?", 'Can you say it again?'],
-      ["Diolch yn fawr iawn am siarad efo fi.", 'Thank you very much for talking with me.'],
-    ],
-    build: 'MIX',
-    story: 31,
   },
 }
 
@@ -696,5 +626,4 @@ export const PRACTICE = {
 export const CATCH_UP = {
   35: { from: [32, 33, 34], story: 18 },
   42: { from: [36, 37, 38, 39, 40, 41], story: 25 },
-  49: { from: [43, 44, 45, 46, 47, 48], story: 27 },
 }

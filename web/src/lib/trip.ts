@@ -101,14 +101,14 @@ export interface TripState {
   recentFixes?: string[]
   /** Hours logged outside the app: audio course, radio, tutor, real people. */
   outside: OutsideLog[]
-  /** The 50-day sprint, kept here so it syncs with the account. */
+  /** The 45-day sprint, kept here so it syncs with the account. */
   sprint: SprintState
 }
 
 export type SprintBlock = 'words' | 'pattern' | 'story' | 'speak'
 
 export interface SprintState {
-  /** Day 50 falls on this day, YYYY-MM-DD. */
+  /** The last day falls on this day, YYYY-MM-DD. */
   finishBy: string
   /** Blocks finished, by sprint day. */
   done: Record<string, SprintBlock[]>

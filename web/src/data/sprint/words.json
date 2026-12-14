@@ -17794,6 +17794,21 @@
   }
  },
  {
+  "id": "sp-cymylog",
+  "day": 41,
+  "n": 11,
+  "cy": "cymylog",
+  "en": "cloudy",
+  "pos": "adjective",
+  "forms": [
+   "cymylog"
+  ],
+  "ex": {
+   "cy": "Mae hi'n gymylog heddiw.",
+   "en": "It's cloudy today."
+  }
+ },
+ {
   "id": "sp-trefnu",
   "day": 43,
   "n": 1,
@@ -18082,9 +18097,47 @@
   }
  },
  {
-  "id": "sp-ewythr",
+  "id": "sp-holi",
   "day": 44,
   "n": 1,
+  "cy": "holi",
+  "en": "to ask, question",
+  "pos": "verb",
+  "videos": [
+   "2wx65QIg65Q",
+   "KC1zIuBKkdY",
+   "FtAjyCUDCmQ"
+  ],
+  "forms": [
+   "holi"
+  ],
+  "ex": {
+   "cy": "Dw i'n holi fy nain am y teulu.",
+   "en": "I'm asking my grandmother about the family."
+  }
+ },
+ {
+  "id": "sp-cytuno",
+  "day": 44,
+  "n": 2,
+  "cy": "cytuno",
+  "en": "to agree",
+  "pos": "verb",
+  "videos": [
+   "JZC_q1ZuDik"
+  ],
+  "forms": [
+   "cytuno"
+  ],
+  "ex": {
+   "cy": "Dw i'n cytuno efo chi.",
+   "en": "I agree with you."
+  }
+ },
+ {
+  "id": "sp-ewythr",
+  "day": 44,
+  "n": 3,
   "cy": "ewythr",
   "en": "uncle",
   "pos": "noun",
@@ -18099,7 +18152,7 @@
  {
   "id": "sp-modryb",
   "day": 44,
-  "n": 2,
+  "n": 4,
   "cy": "modryb",
   "en": "aunt",
   "pos": "noun",
@@ -18114,7 +18167,7 @@
  {
   "id": "sp-wyr",
   "day": 44,
-  "n": 3,
+  "n": 5,
   "cy": "wyr",
   "en": "grandson",
   "pos": "noun",
@@ -18129,7 +18182,7 @@
  {
   "id": "sp-wyres",
   "day": 44,
-  "n": 4,
+  "n": 6,
   "cy": "wyres",
   "en": "granddaughter",
   "pos": "noun",
@@ -18144,7 +18197,7 @@
  {
   "id": "sp-melyn",
   "day": 44,
-  "n": 5,
+  "n": 7,
   "cy": "melyn",
   "en": "yellow",
   "pos": "adjective",
@@ -18160,7 +18213,7 @@
  {
   "id": "sp-oren",
   "day": 44,
-  "n": 6,
+  "n": 8,
   "cy": "oren",
   "en": "orange",
   "pos": "adjective",
@@ -18175,7 +18228,7 @@
  {
   "id": "sp-llwyd",
   "day": 44,
-  "n": 7,
+  "n": 9,
   "cy": "llwyd",
   "en": "grey",
   "pos": "adjective",
@@ -18191,7 +18244,7 @@
  {
   "id": "sp-pinc",
   "day": 44,
-  "n": 8,
+  "n": 10,
   "cy": "pinc",
   "en": "pink",
   "pos": "adjective",
@@ -18206,7 +18259,7 @@
  {
   "id": "sp-wncwl",
   "day": 44,
-  "n": 9,
+  "n": 11,
   "cy": "wncwl",
   "en": "uncle",
   "pos": "noun",
@@ -18223,7 +18276,7 @@
  {
   "id": "sp-cefnder",
   "day": 44,
-  "n": 10,
+  "n": 12,
   "cy": "cefnder",
   "en": "cousin (male)",
   "pos": "noun",
@@ -18302,72 +18355,9 @@
   ]
  },
  {
-  "id": "sp-chubut",
+  "id": "sp-sefydlu",
   "day": 45,
   "n": 5,
-  "cy": "Chubut",
-  "en": "Chubut",
-  "pos": "name",
-  "forms": [
-   "chubut"
-  ],
-  "note": "The province Gaiman and Trelew are in.",
-  "ex": {
-   "cy": "Mae Gaiman yn Chubut.",
-   "en": "Gaiman is in Chubut."
-  }
- },
- {
-  "id": "sp-mimosa",
-  "day": 45,
-  "n": 6,
-  "cy": "Mimosa",
-  "en": "Mimosa",
-  "pos": "name",
-  "forms": [
-   "mimosa"
-  ],
-  "note": "The ship that brought the Welsh settlers in 1865.",
-  "ex": {
-   "cy": "Daeth y Mimosa i Batagonia.",
-   "en": "The Mimosa came to Patagonia."
-  }
- },
- {
-  "id": "sp-andes",
-  "day": 45,
-  "n": 7,
-  "cy": "Andes",
-  "en": "Andes",
-  "pos": "name",
-  "forms": [
-   "andes",
-   "yr andes"
-  ],
-  "ex": {
-   "cy": "Mae Trevelin yn yr Andes.",
-   "en": "Trevelin is in the Andes."
-  }
- },
- {
-  "id": "sp-sbaen",
-  "day": 45,
-  "n": 8,
-  "cy": "Sbaen",
-  "en": "Spain",
-  "pos": "name",
-  "forms": [
-   "sbaen"
-  ],
-  "ex": {
-   "cy": "Mae Sbaeneg yn dod o Sbaen.",
-   "en": "Spanish comes from Spain."
-  }
- },
- {
-  "id": "sp-sefydlu",
-  "day": 46,
-  "n": 1,
   "cy": "sefydlu",
   "en": "to establish, settle",
   "pos": "verb",
@@ -18382,8 +18372,8 @@
  },
  {
   "id": "sp-penderfynu",
-  "day": 46,
-  "n": 2,
+  "day": 45,
+  "n": 6,
   "cy": "penderfynu",
   "en": "to decide",
   "pos": "verb",
@@ -18397,8 +18387,8 @@
  },
  {
   "id": "sp-tehuelche",
-  "day": 46,
-  "n": 3,
+  "day": 45,
+  "n": 7,
   "cy": "Tehuelche",
   "en": "Tehuelche (indigenous people)",
   "pos": "noun",
@@ -18414,56 +18404,66 @@
   }
  },
  {
-  "id": "sp-holi",
-  "day": 46,
-  "n": 4,
-  "cy": "holi",
-  "en": "to ask, question",
-  "pos": "verb",
-  "videos": [
-   "2wx65QIg65Q",
-   "KC1zIuBKkdY",
-   "FtAjyCUDCmQ"
-  ],
+  "id": "sp-chubut",
+  "day": 45,
+  "n": 8,
+  "cy": "Chubut",
+  "en": "Chubut",
+  "pos": "name",
   "forms": [
-   "holi"
+   "chubut"
   ],
+  "note": "The province Gaiman and Trelew are in.",
   "ex": {
-   "cy": "Dw i'n holi fy nain am y teulu.",
-   "en": "I'm asking my grandmother about the family."
+   "cy": "Mae Gaiman yn Chubut.",
+   "en": "Gaiman is in Chubut."
   }
  },
  {
-  "id": "sp-cytuno",
-  "day": 46,
-  "n": 5,
-  "cy": "cytuno",
-  "en": "to agree",
-  "pos": "verb",
-  "videos": [
-   "JZC_q1ZuDik"
-  ],
+  "id": "sp-mimosa",
+  "day": 45,
+  "n": 9,
+  "cy": "Mimosa",
+  "en": "Mimosa",
+  "pos": "name",
   "forms": [
-   "cytuno"
+   "mimosa"
   ],
+  "note": "The ship that brought the Welsh settlers in 1865.",
   "ex": {
-   "cy": "Dw i'n cytuno efo chi.",
-   "en": "I agree with you."
+   "cy": "Daeth y Mimosa i Batagonia.",
+   "en": "The Mimosa came to Patagonia."
   }
  },
  {
-  "id": "sp-cymylog",
-  "day": 46,
-  "n": 6,
-  "cy": "cymylog",
-  "en": "cloudy",
-  "pos": "adjective",
+  "id": "sp-andes",
+  "day": 45,
+  "n": 10,
+  "cy": "Andes",
+  "en": "Andes",
+  "pos": "name",
   "forms": [
-   "cymylog"
+   "andes",
+   "yr andes"
   ],
   "ex": {
-   "cy": "Mae hi'n gymylog heddiw.",
-   "en": "It's cloudy today."
+   "cy": "Mae Trevelin yn yr Andes.",
+   "en": "Trevelin is in the Andes."
+  }
+ },
+ {
+  "id": "sp-sbaen",
+  "day": 45,
+  "n": 11,
+  "cy": "Sbaen",
+  "en": "Spain",
+  "pos": "name",
+  "forms": [
+   "sbaen"
+  ],
+  "ex": {
+   "cy": "Mae Sbaeneg yn dod o Sbaen.",
+   "en": "Spanish comes from Spain."
   }
  }
 ]

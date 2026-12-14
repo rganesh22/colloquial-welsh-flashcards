@@ -5,8 +5,8 @@ import type { BookId, BookMeta, LessonMeta } from './types'
 export const BOOKS: BookMeta[] = [
   {
     id: 'sprint',
-    short: '50',
-    title: '50-day sprint',
+    short: '45',
+    title: '45-day sprint',
     author: 'Easy Welsh + Y Wladfa words, 25 a day',
   },
   {

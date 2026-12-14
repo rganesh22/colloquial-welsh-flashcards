@@ -47,7 +47,7 @@ interface Props {
 }
 
 /**
- * The 50-day sprint, one screen: today's four steps in order, one tap each.
+ * The 45-day sprint, one screen: today's four steps in order, one tap each.
  */
 export function SprintView(props: Props) {
   const { state, onState, progress, direction } = props
@@ -343,7 +343,7 @@ function ListsPanel({
     <section className="sprint sprint-panel">
       <PanelHead
         title="Everything in the sprint"
-        sub={`${SPRINT_WORDS.length} words · ${learned.size} learned · 50 patterns · ${SPRINT_VIDEOS.length} videos`}
+        sub={`${SPRINT_WORDS.length} words · ${learned.size} learned · ${SPRINT_DAYS} patterns · ${SPRINT_VIDEOS.length} videos`}
         onBack={onBack}
       />
       <div className="sprint-tabs" role="tablist">
@@ -436,7 +436,7 @@ function ListsPanel({
                 </span>
                 <span className="sprint-en">
                   Ready day {v.readyDay ?? '—'} · {Math.round((v.coverage[current - 1] ?? 0) * 100)}% of its words after today,{' '}
-                  {Math.round((v.coverage.at(-1) ?? 0) * 100)}% by day 50
+                  {Math.round((v.coverage.at(-1) ?? 0) * 100)}% by day {SPRINT_DAYS}
                 </span>
               </li>
             ))}
