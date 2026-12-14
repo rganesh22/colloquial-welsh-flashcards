@@ -6,7 +6,6 @@ import { getSession, sessionMinutes } from '../data/trip/plan'
 import { localCalendarDay, notifyLocalChange } from './srs'
 import type { TripState } from './trip'
 
-export const GOALS_YEAR = 2027
 export const YEAR_START = '2027-01-01'
 export const YEAR_END = '2027-12-31'
 const YEAR_DAYS = 365
@@ -33,58 +32,34 @@ export const AREAS: { id: AreaId; title: string }[] = [
   { id: 'community', title: 'Community & service' },
 ]
 
-export function areaTitle(id: AreaId): string {
-  return AREAS.find((a) => a.id === id)?.title ?? id
-}
-
 /**
  * count: log items (books, videos) toward a total.
  * weekly: a week counts once you log at least one session in it.
  * metric: a number you measure (body fat, 1RM) moving from a start to a target.
  * milestones: a checklist of steps with due dates.
- * language: hours of study toward a CEFR level.
+ * language: hours of study toward a level.
  */
 export type GoalKind = 'count' | 'weekly' | 'metric' | 'milestones' | 'language'
 
-export const KIND_LABEL: Record<GoalKind, string> = {
-  count: 'Count',
-  weekly: 'Weekly habit',
-  metric: 'Measurement',
-  milestones: 'Steps',
-  language: 'Language hours',
-}
-
-export const CEFR = ['A0', 'A1', 'A2', 'B1', 'B2'] as const
-export type Cefr = (typeof CEFR)[number]
-
-/** How hard a language is for an English speaker; sets the hour estimate. */
-export type LangGroup = 1 | 2 | 3 | 4
+type Cefr = 'A0' | 'A1' | 'A2' | 'B1'
+const LEVELS: Cefr[] = ['A0', 'A1', 'A2', 'B1']
 
 /**
- * Rough focused hours per level step (A0→A1, A1→A2, A2→B1, B1→B2) for an adult
- * English speaker. Built from Cambridge guided-learning hours (A2 ≈ 180–200,
- * B1 ≈ 350–400) scaled by FSI difficulty. A guide for pacing, not a promise.
+ * Rough focused hours per level step (A0→A1, A1→A2, A2→B1) for an adult English
+ * speaker, by difficulty 1–4. From Cambridge guided hours (B1 ≈ 350–400) scaled by
+ * FSI difficulty. Only the starting target: change it on the goal.
  */
-const STEP_HOURS: Record<LangGroup, number[]> = {
-  1: [70, 110, 170, 200],
-  2: [90, 130, 210, 250],
-  3: [100, 150, 250, 300],
-  4: [120, 180, 300, 350],
+const STEP_HOURS: Record<number, number[]> = {
+  1: [70, 110, 170],
+  2: [90, 130, 210],
+  3: [100, 150, 250],
+  4: [120, 180, 300],
 }
 
-export const GROUP_LABEL: Record<LangGroup, string> = {
-  1: 'Closest to English',
-  2: 'Moderate',
-  3: 'Hard',
-  4: 'Hardest',
-}
-
-export function estimateHours(now: Cefr, target: Cefr, group: LangGroup, factor = 1): number {
-  const a = CEFR.indexOf(now)
-  const b = CEFR.indexOf(target)
+function estimateHours(now: Cefr, target: Cefr, group: number, factor = 1): number {
   let h = 0
-  for (let i = a; i < b; i++) h += STEP_HOURS[group][i] ?? 0
-  return Math.max(0, Math.round((h * factor) / 10) * 10)
+  for (let i = LEVELS.indexOf(now); i < LEVELS.indexOf(target); i++) h += STEP_HOURS[group]![i] ?? 0
+  return Math.round((h * factor) / 10) * 10
 }
 
 export interface Milestone {
@@ -112,17 +87,11 @@ export interface Goal {
   /** Metric starting value. Filled from the first measurement if empty. */
   start?: number | null
   lowerIsBetter?: boolean
-  /** Language level and difficulty. */
-  level?: { now: Cefr; target: Cefr; group: LangGroup; factor?: number }
-  /** Language: target hours follow the level estimate until you change them. */
-  autoTarget?: boolean
+  /** Language: the level you're aiming for. */
+  level?: string
   milestones?: Milestone[]
-  /** Your own notes: why this matters, the plan, links. */
-  notes?: string
   order: number
   updatedAt: string
-  deleted?: boolean
-  custom?: boolean
 }
 
 export interface GoalLog {
@@ -156,11 +125,10 @@ export function dayDiff(from: string, to: string): number {
 }
 
 export function addDays(day: string, n: number): string {
-  const t = new Date(utc(day) + n * 86_400_000)
-  return t.toISOString().slice(0, 10)
+  return new Date(utc(day) + n * 86_400_000).toISOString().slice(0, 10)
 }
 
-export function mondayOf(day: string): string {
+function mondayOf(day: string): string {
   const dow = new Date(utc(day)).getUTCDay()
   return addDays(day, -((dow + 6) % 7))
 }
@@ -231,7 +199,7 @@ export function yearClock(today = goalsToday()): YearClock {
   }
 }
 
-// ---------- Defaults ----------
+// ---------- Your goals ----------
 
 function steps(list: [string, string][]): Milestone[] {
   return list.map(([text, due], i) => ({ id: `m${i + 1}`, text, due }))
@@ -243,7 +211,7 @@ function lang(
   id: string,
   title: string,
   target: Cefr,
-  group: LangGroup,
+  group: number,
   now: Cefr = 'A0',
   detail?: string,
   factor = 1,
@@ -258,8 +226,7 @@ function lang(
     unit: 'hours',
     unitOne: 'hour',
     notePlaceholder: 'What you did (lesson, tutor, podcast…)',
-    level: { now, target, group, ...(factor !== 1 ? { factor } : {}) },
-    autoTarget: true,
+    level: target,
   }
 }
 
@@ -527,15 +494,21 @@ export function writeGoalsRaw(raw: Record<string, unknown>): void {
   localStorage.setItem(GOALS_KEY, JSON.stringify(raw))
 }
 
-export function goalsFromRaw(raw: Record<string, unknown> | null): GoalsState {
+function goalsFromRaw(raw: Record<string, unknown> | null): GoalsState {
   const goals = defaultGoals()
   const stored = raw?.goals
   if (stored && typeof stored === 'object' && !Array.isArray(stored)) {
     for (const [id, g] of Object.entries(stored as Record<string, unknown>)) {
-      if (!g || typeof g !== 'object') continue
-      const goal = g as Goal
-      if (typeof goal.title !== 'string' || typeof goal.kind !== 'string') continue
-      goals[id] = { ...goals[id], ...goal, id }
+      const base = goals[id]
+      if (!base || !g || typeof g !== 'object') continue
+      const goal = g as Partial<Goal>
+      goals[id] = {
+        ...base,
+        ...(typeof goal.target === 'number' ? { target: goal.target } : {}),
+        ...(goal.start !== undefined ? { start: goal.start } : {}),
+        ...(Array.isArray(goal.milestones) ? { milestones: goal.milestones } : {}),
+        updatedAt: typeof goal.updatedAt === 'string' ? goal.updatedAt : '',
+      }
     }
   }
   const logs = Array.isArray(raw?.logs)
@@ -549,18 +522,14 @@ export function goalsFromRaw(raw: Record<string, unknown> | null): GoalsState {
           typeof (l as GoalLog).value === 'number',
       )
     : []
-  return {
-    goals,
-    logs,
-    updatedAt: typeof raw?.updatedAt === 'string' ? raw.updatedAt : '',
-  }
+  return { goals, logs, updatedAt: typeof raw?.updatedAt === 'string' ? raw.updatedAt : '' }
 }
 
 export function loadGoals(): GoalsState {
   return goalsFromRaw(readGoalsRaw())
 }
 
-export function saveGoals(state: GoalsState): GoalsState {
+function saveGoals(state: GoalsState): GoalsState {
   const next = { ...state, updatedAt: new Date().toISOString() }
   writeGoalsRaw(next as unknown as Record<string, unknown>)
   notifyLocalChange()
@@ -571,10 +540,8 @@ function newId(prefix: string): string {
   return `${prefix}${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`
 }
 
-export function activeGoals(state: GoalsState): Goal[] {
-  return Object.values(state.goals)
-    .filter((g) => !g.deleted)
-    .sort((a, b) => a.order - b.order)
+export function allGoals(state: GoalsState): Goal[] {
+  return Object.values(state.goals).sort((a, b) => a.order - b.order)
 }
 
 export function logsFor(state: GoalsState, goalId: string): GoalLog[] {
@@ -600,9 +567,7 @@ export function addLog(
   let next: GoalsState = { ...state, logs: [...state.logs, log] }
   // The first measurement becomes the starting point.
   const g = state.goals[goalId]
-  if (g?.kind === 'metric' && (g.start == null || Number.isNaN(g.start))) {
-    next = withGoal(next, goalId, { start: entry.value })
-  }
+  if (g?.kind === 'metric' && g.start == null) next = withGoal(next, goalId, { start: entry.value })
   return { state: saveGoals(next), id }
 }
 
@@ -617,11 +582,7 @@ export function removeLog(state: GoalsState, logId: string): GoalsState {
 function withGoal(state: GoalsState, id: string, patch: Partial<Goal>): GoalsState {
   const cur = state.goals[id]
   if (!cur) return state
-  let next: Goal = { ...cur, ...patch, updatedAt: new Date().toISOString() }
-  if (next.kind === 'language' && next.level && next.autoTarget !== false && patch.target == null) {
-    next = { ...next, target: estimateHours(next.level.now, next.level.target, next.level.group, next.level.factor) }
-  }
-  return { ...state, goals: { ...state.goals, [id]: next } }
+  return { ...state, goals: { ...state.goals, [id]: { ...cur, ...patch, updatedAt: new Date().toISOString() } } }
 }
 
 export function updateGoal(state: GoalsState, id: string, patch: Partial<Goal>): GoalsState {
@@ -634,45 +595,9 @@ export function toggleMilestone(state: GoalsState, goalId: string, msId: string,
   const milestones = g.milestones.map((m) => {
     if (m.id !== msId) return m
     if (!m.done) return { ...m, done: today }
-    const { done: _drop, ...rest } = m
-    void _drop
-    return rest
+    return { id: m.id, text: m.text, ...(m.due ? { due: m.due } : {}) }
   })
   return updateGoal(state, goalId, { milestones })
-}
-
-export function newMilestoneId(): string {
-  return newId('m')
-}
-
-export function addGoal(
-  state: GoalsState,
-  seed: { area: AreaId; title: string; kind: GoalKind; target: number; unit: string },
-): { state: GoalsState; id: string } {
-  const id = newId('g')
-  const order = Math.max(0, ...Object.values(state.goals).map((g) => g.order)) + 1
-  const goal: Goal = {
-    id,
-    area: seed.area,
-    title: seed.title,
-    kind: seed.kind,
-    target: seed.kind === 'milestones' ? 0 : seed.target,
-    unit: seed.kind === 'weekly' ? 'weeks' : seed.kind === 'milestones' ? 'steps' : seed.unit,
-    ...(seed.kind === 'weekly' ? { unitOne: 'week' } : {}),
-    ...(seed.kind === 'metric' ? { start: null } : {}),
-    ...(seed.kind === 'milestones' ? { milestones: [] } : {}),
-    ...(seed.kind === 'language'
-      ? { level: { now: 'A0' as Cefr, target: 'B1' as Cefr, group: 2 as LangGroup }, autoTarget: false, unit: 'hours', unitOne: 'hour' }
-      : {}),
-    custom: true,
-    order,
-    updatedAt: new Date().toISOString(),
-  }
-  return { state: saveGoals({ ...state, goals: { ...state.goals, [id]: goal } }), id }
-}
-
-export function deleteGoal(state: GoalsState, id: string): GoalsState {
-  return updateGoal(state, id, { deleted: true })
 }
 
 // ---------- Welsh hours from the Patagonia plan ----------
@@ -694,14 +619,12 @@ export function welshPlanMinutes(trip: TripState): number {
 
 // ---------- Pace ----------
 
-export type Status = 'done' | 'ahead' | 'on' | 'behind' | 'off' | 'setup' | 'upcoming'
+export type Status = 'done' | 'on' | 'behind' | 'setup' | 'upcoming'
 
 export const STATUS_LABEL: Record<Status, string> = {
   done: 'Done',
-  ahead: 'Ahead',
   on: 'On track',
   behind: 'Behind',
-  off: 'Off track',
   setup: 'Needs a start',
   upcoming: 'Starts Jan 1',
 }
@@ -714,28 +637,21 @@ export interface GoalReport {
   pacePct: number
   /** "4 / 10 books" */
   headline: string
-  /** "2 weeks behind pace" */
-  paceLine: string
+  /** "2 weeks behind" or "Next: Working MVP · by Apr 30" */
+  line: string
   /** "1 book every 5 weeks" */
-  needLine: string
-  /** Days behind (+) or ahead (−) of a straight-line pace. */
-  daysBehind: number
-  /** Language goals: hours a week still needed. */
-  hoursPerWeek?: number
+  need: string
   /** Weekly goals: logged in the current week. */
   thisWeek?: boolean
-  /** Count/language/weekly: the amount so far. */
-  amount: number
 }
 
-function round(n: number, digits = 1): number {
-  const p = 10 ** digits
-  return Math.round(n * p) / p
+function round1(n: number): number {
+  return Math.round(n * 10) / 10
 }
 
 export function fmtNum(n: number): string {
   if (!Number.isFinite(n)) return '–'
-  return Number.isInteger(round(n)) ? String(Math.round(n)) : String(round(n))
+  return String(round1(n))
 }
 
 export function span(days: number): string {
@@ -746,71 +662,52 @@ export function span(days: number): string {
   return `${m} month${m === 1 ? '' : 's'}`
 }
 
-function paceWords(daysBehind: number): string {
-  if (Math.abs(daysBehind) <= 3) return 'Right on pace'
-  return daysBehind > 0 ? `${span(daysBehind)} behind pace` : `${span(daysBehind)} ahead of pace`
+/** Three weeks of slack before a goal counts as behind. */
+const SLACK_DAYS = 21
+
+function paceLine(daysBehind: number): string {
+  return daysBehind > 3 ? `${span(daysBehind)} behind` : 'On pace'
 }
 
-function statusFor(daysBehind: number): Status {
-  if (daysBehind < -10) return 'ahead'
-  if (daysBehind <= 21) return 'on'
-  if (daysBehind <= 60) return 'behind'
-  return 'off'
-}
-
-function rateLine(remaining: number, weeksLeft: number, one: string, many: string): string {
-  if (remaining <= 0) return 'Target reached'
-  if (weeksLeft <= 0) return `${fmtNum(remaining)} ${remaining === 1 ? one : many} short`
+function rate(remaining: number, weeksLeft: number, one: string, many: string): string {
+  if (remaining <= 0) return ''
+  if (weeksLeft <= 0) return `${fmtNum(remaining)} ${many} short`
   const perWeek = remaining / weeksLeft
   if (perWeek >= 0.95) return `${fmtNum(perWeek)} ${perWeek < 1.05 ? one : many} a week`
   const perMonth = perWeek * 4.345
   if (perMonth >= 1.5) return `${fmtNum(perMonth)} ${many} a month`
-  const every = weeksLeft / remaining
-  return `1 ${one} every ${fmtNum(every)} weeks`
+  return `1 ${one} every ${fmtNum(weeksLeft / remaining)} weeks`
 }
 
-function hoursLine(h: number): string {
-  if (h <= 0) return 'Target reached'
-  if (h < 1) return `${Math.round(h * 60)} min a week`
-  return `${fmtNum(h)} h a week`
+function metricUnit(goal: Goal): string {
+  return goal.unit === '%' ? '%' : ` ${goal.unit}`
 }
 
-export function goalReport(
-  goal: Goal,
-  logs: GoalLog[],
-  clock: YearClock,
-  extraMinutes = 0,
-): GoalReport {
-  const { f, weeksLeft, started } = clock
-  const one = goal.unitOne ?? goal.unit
-  const many = goal.unit
+export function goalReport(goal: Goal, logs: GoalLog[], clock: YearClock, extraMinutes = 0): GoalReport {
+  const { f, started } = clock
+  const weeksLeft = started ? clock.weeksLeft : YEAR_DAYS / 7
 
   if (goal.kind === 'count' || goal.kind === 'language') {
     const isLang = goal.kind === 'language'
     let amount = logs.filter((l) => inYear(l.date)).reduce((n, l) => n + l.value, 0)
     if (isLang) amount = (amount + extraMinutes) / 60
     const target = Math.max(0.0001, goal.target)
-    const pct = Math.min(1, amount / target)
-    const expected = target * f
-    // Items like books arrive in lumps; give most of one item's grace.
-    const raw = expected - amount
-    const gap = isLang || raw <= 0 ? raw : Math.max(0, raw - 0.7)
+    const raw = target * f - amount
+    // Books and songs arrive in lumps: allow most of one before calling it behind.
+    const gap = isLang ? raw : Math.max(0, raw - 0.7)
     const daysBehind = gap / (target / YEAR_DAYS)
-    const remaining = Math.max(0, goal.target - amount)
-    const fullYear = started ? weeksLeft : YEAR_DAYS / 7
-    const hoursPerWeek = isLang ? remaining / Math.max(0.1, fullYear) : undefined
-    const status: Status =
-      amount >= goal.target && goal.target > 0 ? 'done' : !started ? 'upcoming' : statusFor(Math.max(daysBehind, -999))
+    const done = amount >= goal.target
+    const status: Status = done ? 'done' : !started ? 'upcoming' : daysBehind > SLACK_DAYS ? 'behind' : 'on'
+    const remaining = goal.target - amount
     return {
       status,
-      pct,
-      pacePct: Math.min(1, f),
-      headline: `${fmtNum(amount)} / ${fmtNum(goal.target)} ${many}`,
-      paceLine: status === 'done' ? 'Target reached' : !started ? 'Not started yet' : paceWords(daysBehind),
-      needLine: isLang ? hoursLine(hoursPerWeek ?? 0) : rateLine(remaining, fullYear, one, many),
-      daysBehind: started ? daysBehind : 0,
-      hoursPerWeek,
-      amount,
+      pct: Math.min(1, amount / target),
+      pacePct: f,
+      headline: `${fmtNum(amount)} / ${fmtNum(goal.target)} ${isLang ? 'h' : goal.unit}`,
+      line: done ? 'Target reached' : started ? paceLine(daysBehind) : '',
+      need: isLang
+        ? remaining > 0 ? `${fmtNum(remaining / weeksLeft)} h a week` : ''
+        : rate(remaining, weeksLeft, goal.unitOne ?? goal.unit, goal.unit),
     }
   }
 
@@ -818,161 +715,87 @@ export function goalReport(
     const weeks = new Set<number>()
     for (const l of logs) if (inYear(l.date)) weeks.add(weekIndex(l.date))
     const hit = weeks.size
-    const cur = clock.week
-    const completed = started ? (clock.ended ? TOTAL_WEEKS : cur) : 0
+    const completed = started ? (clock.ended ? TOTAL_WEEKS : clock.week) : 0
     let hitBefore = 0
     for (const w of weeks) if (w < completed) hitBefore++
-    const thisWeek = started && !clock.ended && weeks.has(cur)
-    const allowed = Math.max(0, TOTAL_WEEKS - goal.target)
-    const used = completed - hitBefore
-    const allowedSoFar = (allowed * completed) / TOTAL_WEEKS
-    let status: Status
-    if (hit >= goal.target) status = 'done'
-    else if (!started) status = 'upcoming'
-    else if (used > allowed) status = 'off'
-    else if (used <= allowedSoFar - 2) status = 'ahead'
-    else if (used <= allowedSoFar + 1) status = 'on'
-    else status = 'behind'
-    const left = Math.max(0, allowed - used)
-    const expectedHits = (goal.target * completed) / TOTAL_WEEKS
+    const missed = completed - hitBefore
+    const canMiss = Math.max(0, TOTAL_WEEKS - goal.target)
+    const fairShare = (canMiss * completed) / TOTAL_WEEKS
+    const status: Status =
+      hit >= goal.target ? 'done' : !started ? 'upcoming' : missed > fairShare + 1 ? 'behind' : 'on'
+    const left = canMiss - missed
     return {
       status,
       pct: Math.min(1, hit / Math.max(1, goal.target)),
-      pacePct: Math.min(1, expectedHits / Math.max(1, goal.target)),
+      pacePct: (completed / TOTAL_WEEKS),
       headline: `${hit} / ${goal.target} weeks`,
-      paceLine:
+      line:
         status === 'done'
           ? 'Target reached'
-          : status === 'off'
-            ? `Can’t reach ${goal.target} now: used ${used} skip weeks`
-            : `${used} of ${allowed} skip weeks used`,
-      needLine: !started
-        ? `${allowed} skip weeks allowed`
-        : thisWeek
-          ? 'Done this week'
-          : `Not yet this week · ${left} skip${left === 1 ? '' : 's'} left`,
-      daysBehind: (used - allowedSoFar) * 7,
-      thisWeek,
-      amount: hit,
+          : left < 0
+            ? `Missed too many weeks to reach ${goal.target}`
+            : `Can miss ${left} more week${left === 1 ? '' : 's'}`,
+      need: '',
+      thisWeek: started && !clock.ended && weeks.has(clock.week),
     }
   }
 
   if (goal.kind === 'metric') {
-    const latestLog = logs.length ? logs[logs.length - 1] : undefined
-    const start = goal.start ?? (logs[0]?.value ?? null)
+    const u = metricUnit(goal)
+    const start = goal.start ?? logs[0]?.value ?? null
     if (start == null) {
       return {
         status: 'setup',
         pct: 0,
-        pacePct: Math.min(1, f),
-        headline: `Target ${fmtNum(goal.target)}${goal.unit === '%' ? '%' : ` ${goal.unit}`}`,
-        paceLine: 'Log your starting value',
-        needLine: '',
-        daysBehind: 0,
-        amount: 0,
+        pacePct: f,
+        headline: `Goal: ${fmtNum(goal.target)}${u}`,
+        line: 'Log where you’re starting',
+        need: '',
       }
     }
-    const latest = latestLog?.value ?? start
+    const latest = logs[logs.length - 1]?.value ?? start
     const span0 = goal.target - start
-    const down = goal.lowerIsBetter ?? span0 < 0
-    const reached = down ? latest <= goal.target : latest >= goal.target
-    const pct = span0 === 0 ? 1 : Math.max(0, Math.min(1, (latest - start) / span0))
+    const reached = goal.lowerIsBetter ? latest <= goal.target : latest >= goal.target
     const expected = start + span0 * f
-    const sign = span0 >= 0 ? 1 : -1
-    const gap = (expected - latest) * sign
     const perDay = Math.abs(span0) / YEAR_DAYS
-    const daysBehind = perDay > 0 ? gap / perDay : 0
-    const status: Status = reached ? 'done' : !started ? 'upcoming' : statusFor(daysBehind)
-    const monthsLeft = Math.max(0.25, (started ? clock.daysLeft : YEAR_DAYS) / 30.4)
-    const remaining = goal.target - latest
-    const perMonth = remaining / monthsLeft
-    const u = goal.unit === '%' ? '%' : ` ${goal.unit}`
+    const daysBehind = perDay > 0 ? ((expected - latest) * Math.sign(span0)) / perDay : 0
+    const status: Status = reached ? 'done' : !started ? 'upcoming' : daysBehind > SLACK_DAYS ? 'behind' : 'on'
+    const perMonth = (goal.target - latest) / Math.max(0.25, (started ? clock.daysLeft : YEAR_DAYS) / 30.4)
     return {
       status,
-      pct,
-      pacePct: Math.min(1, f),
+      pct: span0 === 0 ? 1 : Math.max(0, Math.min(1, (latest - start) / span0)),
+      pacePct: f,
       headline: `${fmtNum(latest)}${u} → ${fmtNum(goal.target)}${u}`,
-      paceLine: reached ? 'Target reached' : !started ? `Starting from ${fmtNum(start)}${u}` : paceWords(daysBehind),
-      needLine: reached ? 'Hold it there' : `${perMonth > 0 ? '+' : '−'}${fmtNum(Math.abs(perMonth))}${u} a month`,
-      daysBehind: started ? daysBehind : 0,
-      amount: latest,
+      line: reached ? 'Target reached' : started ? paceLine(daysBehind) : `Starting at ${fmtNum(start)}${u}`,
+      need: reached ? '' : `${perMonth > 0 ? '+' : '−'}${fmtNum(Math.abs(perMonth))}${u} a month`,
     }
   }
 
-  // Milestones
+  // Steps
   const ms = goal.milestones ?? []
-  const total = ms.length
   const done = ms.filter((m) => m.done).length
-  if (total === 0) {
-    return {
-      status: 'setup',
-      pct: 0,
-      pacePct: 0,
-      headline: 'No steps yet',
-      paceLine: 'Add the steps to get there',
-      needLine: '',
-      daysBehind: 0,
-      amount: 0,
-    }
-  }
   const today = clock.today
   const dueSoFar = ms.filter((m) => m.due && m.due < today).length
-  const overdue = ms.filter((m) => !m.done && m.due && m.due < today)
-  const worst = overdue.reduce((d, m) => Math.max(d, dayDiff(m.due!, today)), 0)
-  const next = ms
-    .filter((m) => !m.done)
-    .sort((a, b) => (a.due ?? '9999').localeCompare(b.due ?? '9999'))[0]
-  let status: Status
-  if (done === total) status = 'done'
-  else if (worst > 45) status = 'off'
-  else if (worst > 14) status = 'behind'
-  else if (done > dueSoFar) status = 'ahead'
-  else if (!started && done === 0) status = 'upcoming'
-  else status = 'on'
-  const worstStep = overdue.sort((a, b) => a.due!.localeCompare(b.due!))[0]
+  const late = ms
+    .filter((m) => !m.done && m.due && m.due < today)
+    .sort((a, b) => a.due!.localeCompare(b.due!))[0]
+  const lateBy = late ? dayDiff(late.due!, today) : 0
+  const next = ms.filter((m) => !m.done).sort((a, b) => (a.due ?? '9999').localeCompare(b.due ?? '9999'))[0]
+  const status: Status =
+    ms.length && done === ms.length ? 'done' : lateBy > 14 ? 'behind' : !started && done === 0 ? 'upcoming' : 'on'
   return {
     status,
-    pct: done / total,
-    pacePct: dueSoFar / total,
-    headline: `${done} / ${total} steps`,
-    paceLine:
+    pct: ms.length ? done / ms.length : 0,
+    pacePct: ms.length ? dueSoFar / ms.length : 0,
+    headline: `${done} / ${ms.length} steps`,
+    line:
       status === 'done'
         ? 'All steps done'
-        : worstStep && worst > 0
-          ? `“${worstStep.text}” is ${span(worst)} overdue`
-          : done > dueSoFar
-            ? `${done - dueSoFar} step${done - dueSoFar === 1 ? '' : 's'} ahead of schedule`
-            : started
-              ? 'On schedule'
-              : 'Not started yet',
-    needLine: next ? `Next: ${next.text}${next.due ? ` · by ${fmtDay(next.due)}` : ''}` : '',
-    daysBehind: worst,
-    amount: done,
+        : late && lateBy > 0
+          ? `“${late.text}” is ${span(lateBy)} late`
+          : next
+            ? `Next: ${next.text}${next.due ? ` · by ${fmtDay(next.due)}` : ''}`
+            : 'Add a step',
+    need: '',
   }
-}
-
-export const STATUS_ORDER: Status[] = ['off', 'behind', 'setup', 'on', 'upcoming', 'ahead', 'done']
-
-/** Cumulative amount by day, for count, language and weekly charts. */
-export function cumulative(goal: Goal, logs: GoalLog[]): { date: string; total: number }[] {
-  const out: { date: string; total: number }[] = []
-  let total = 0
-  if (goal.kind === 'weekly') {
-    const seen = new Set<number>()
-    for (const l of logs) {
-      if (!inYear(l.date)) continue
-      const w = weekIndex(l.date)
-      if (seen.has(w)) continue
-      seen.add(w)
-      total += 1
-      out.push({ date: l.date, total })
-    }
-    return out
-  }
-  for (const l of logs) {
-    if (!inYear(l.date)) continue
-    total += goal.kind === 'language' ? l.value / 60 : l.value
-    out.push({ date: l.date, total })
-  }
-  return out
 }
