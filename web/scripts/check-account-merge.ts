@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 import {
   chunkProgress,
   mergeDaily,
+  mergeGoals,
   mergeIntroHistory,
   mergePayloads,
   mergeProgress,
@@ -162,3 +163,33 @@ const oneSided = mergeTrip({ updatedAt: '2026-11-13T09:00:00.000Z' }, { updatedA
 assert.deepEqual((oneSided.sprint as { done: Record<string, string[]> }).done['3'], ['speak'])
 
 console.log('trip merge ok')
+
+// Goals: newer goal edit wins; logs union by id; a later delete beats the older entry.
+const goalsMerged = mergeGoals(
+  {
+    goals: { books: { title: 'Read 10 books', target: 10, updatedAt: '2027-02-01T00:00:00.000Z' } },
+    logs: [
+      { id: 'a', goalId: 'books', date: '2027-01-05', value: 1, at: '2027-01-05T00:00:00.000Z' },
+      { id: 'b', goalId: 'books', date: '2027-01-09', value: 1, at: '2027-01-09T00:00:00.000Z' },
+    ],
+    updatedAt: '2027-02-01T00:00:00.000Z',
+  },
+  {
+    goals: {
+      books: { title: 'Read 12 books', target: 12, updatedAt: '2027-03-01T00:00:00.000Z' },
+      bench: { title: 'Bench', target: 225, updatedAt: '' },
+    },
+    logs: [
+      { id: 'b', goalId: 'books', date: '2027-01-09', value: 1, at: '2027-02-10T00:00:00.000Z', deleted: true },
+      { id: 'c', goalId: 'bench', date: '2027-01-10', value: 185, at: '2027-01-10T00:00:00.000Z' },
+    ],
+    updatedAt: '2027-03-01T00:00:00.000Z',
+  },
+)!
+assert.equal((goalsMerged.goals as Record<string, { target: number }>).books!.target, 12)
+assert.ok((goalsMerged.goals as Record<string, unknown>).bench)
+const mergedLogs = goalsMerged.logs as { id: string; deleted?: boolean }[]
+assert.equal(mergedLogs.length, 3)
+assert.equal(mergedLogs.find((l) => l.id === 'b')!.deleted, true)
+assert.equal(mergeGoals(null, { goals: {}, logs: [] })!.logs instanceof Array, true)
+console.log('goals merge ok')

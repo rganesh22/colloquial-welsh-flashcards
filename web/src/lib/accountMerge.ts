@@ -14,6 +14,8 @@ export interface AccountPayload {
   introHistory: Record<string, unknown>
   /** Patagonia trip plan; absent on accounts saved before it existed. */
   trip?: Record<string, unknown> | null
+  /** 2027 goals and their logs; absent on accounts saved before it existed. */
+  goals?: Record<string, unknown> | null
 }
 
 const DEFAULT_CHUNK_BYTES = 700_000
@@ -229,6 +231,41 @@ export function mergeTrip(
   }
 }
 
+/**
+ * Goals: each goal follows its newer copy (a deleted flag is an edit too);
+ * logs are unioned by id and the newer copy of each wins.
+ */
+export function mergeGoals(
+  local: Record<string, unknown> | null | undefined,
+  remote: Record<string, unknown> | null | undefined,
+): Record<string, unknown> | null {
+  if (!local) return remote ?? null
+  if (!remote) return local
+  const goals: Record<string, unknown> = {}
+  const lg = asRecord(local.goals)
+  const rg = asRecord(remote.goals)
+  for (const id of new Set([...Object.keys(lg), ...Object.keys(rg)])) {
+    const a = lg[id]
+    const b = rg[id]
+    if (!a) goals[id] = b
+    else if (!b) goals[id] = a
+    else goals[id] = stamp(asRecord(b).updatedAt) > stamp(asRecord(a).updatedAt) ? b : a
+  }
+  const logs = new Map<string, unknown>()
+  for (const list of [local.logs, remote.logs]) {
+    if (!Array.isArray(list)) continue
+    for (const l of list) {
+      const id = asRecord(l).id
+      if (typeof id !== 'string') continue
+      const have = logs.get(id)
+      if (!have || stamp(asRecord(l).at) > stamp(asRecord(have).at)) logs.set(id, l)
+    }
+  }
+  const updatedAt =
+    stamp(remote.updatedAt) > stamp(local.updatedAt) ? remote.updatedAt : local.updatedAt
+  return { goals, logs: [...logs.values()], updatedAt: updatedAt ?? '' }
+}
+
 export function chooseNewer<T>(args: {
   local: T
   localAt: string | null
@@ -279,6 +316,7 @@ export function mergePayloads(
       remote?.introHistory ?? {},
     ),
     trip: mergeTrip(local.trip, remote?.trip),
+    goals: mergeGoals(local.goals, remote?.goals),
   }
 }
 

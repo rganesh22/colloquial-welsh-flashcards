@@ -126,6 +126,7 @@ export type AppView =
   | { name: 'guide'; bookId: BookId; lessonId: LessonId }
   | { name: 'trip' }
   | { name: 'sprint' }
+  | { name: 'goals' }
   | { name: 'story' }
   | {
       name: 'trip-block'
