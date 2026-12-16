@@ -16348,9 +16348,27 @@
   }
  },
  {
-  "id": "sp-yn-gynnar",
+  "id": "sp-cytuno",
   "day": 32,
   "n": 1,
+  "cy": "cytuno",
+  "en": "to agree",
+  "pos": "verb",
+  "videos": [
+   "JZC_q1ZuDik"
+  ],
+  "forms": [
+   "cytuno"
+  ],
+  "ex": {
+   "cy": "Dw i'n cytuno efo chi.",
+   "en": "I agree with you."
+  }
+ },
+ {
+  "id": "sp-yn-gynnar",
+  "day": 32,
+  "n": 2,
   "cy": "yn gynnar",
   "en": "early",
   "pos": "adverb",
@@ -16366,7 +16384,7 @@
  {
   "id": "sp-yn-hwyr",
   "day": 32,
-  "n": 2,
+  "n": 3,
   "cy": "yn hwyr",
   "en": "late",
   "pos": "adverb",
@@ -16382,7 +16400,7 @@
  {
   "id": "sp-penwythnos",
   "day": 32,
-  "n": 3,
+  "n": 4,
   "cy": "penwythnos",
   "en": "weekend",
   "pos": "noun",
@@ -16398,7 +16416,7 @@
  {
   "id": "sp-ac-yna",
   "day": 32,
-  "n": 4,
+  "n": 5,
   "cy": "ac yna",
   "en": "and then",
   "pos": "conjunction",
@@ -16413,7 +16431,7 @@
  {
   "id": "sp-yn-barod",
   "day": 32,
-  "n": 5,
+  "n": 6,
   "cy": "yn barod",
   "en": "already, ready",
   "pos": "adverb",
@@ -16429,7 +16447,7 @@
  {
   "id": "sp-ydan",
   "day": 32,
-  "n": 6,
+  "n": 7,
   "cy": "ydan",
   "en": "we are (yes)",
   "pos": "verb-form",
@@ -16446,7 +16464,7 @@
  {
   "id": "sp-ydach",
   "day": 32,
-  "n": 7,
+  "n": 8,
   "cy": "ydach",
   "en": "you are (yes)",
   "pos": "verb-form",
@@ -16462,7 +16480,7 @@
  {
   "id": "sp-dwyt-ti-ddim",
   "day": 32,
-  "n": 8,
+  "n": 9,
   "cy": "dwyt ti ddim",
   "en": "you aren't",
   "pos": "verb-form",
@@ -16479,7 +16497,7 @@
  {
   "id": "sp-dydy-o-ddim",
   "day": 32,
-  "n": 9,
+  "n": 10,
   "cy": "dydy o ddim",
   "en": "he isn't",
   "pos": "verb-form",
@@ -16498,7 +16516,7 @@
  {
   "id": "sp-dydyn-nhw-ddim",
   "day": 32,
-  "n": 10,
+  "n": 11,
   "cy": "dydyn nhw ddim",
   "en": "they aren't",
   "pos": "verb-form",
@@ -16512,9 +16530,24 @@
   }
  },
  {
+  "id": "sp-amgueddfa",
+  "day": 32,
+  "n": 12,
+  "cy": "amgueddfa",
+  "en": "museum",
+  "pos": "noun",
+  "forms": [
+   "amgueddfa"
+  ],
+  "ex": {
+   "cy": "Dan ni'n mynd i'r amgueddfa.",
+   "en": "We're going to the museum."
+  }
+ },
+ {
   "id": "sp-un-ar-hugain",
   "day": 32,
-  "n": 11,
+  "n": 13,
   "cy": "un ar hugain",
   "en": "twenty-one",
   "pos": "numeral",
@@ -16533,7 +16566,7 @@
  {
   "id": "sp-bron",
   "day": 32,
-  "n": 12,
+  "n": 14,
   "cy": "bron",
   "en": "almost",
   "pos": "adverb",
@@ -16543,6 +16576,73 @@
   "ex": {
    "cy": "Mae hi bron yn bump o'r gloch.",
    "en": "It's almost five o'clock."
+  }
+ },
+ {
+  "id": "sp-dw-in-cytuno",
+  "day": 32,
+  "n": 15,
+  "cy": "dw i'n cytuno",
+  "en": "I agree",
+  "pos": "phrase",
+  "forms": [
+   "dw i'n cytuno",
+   "dw i ddim yn cytuno"
+  ],
+  "note": "Disagree: dw i'n anghytuno / dw i ddim yn cytuno.",
+  "ex": {
+   "cy": "Dw i'n cytuno efo chi.",
+   "en": "I agree with you."
+  }
+ },
+ {
+  "id": "sp-ers-talwm",
+  "day": 32,
+  "n": 16,
+  "cy": "ers talwm",
+  "en": "for ages, a long time ago",
+  "pos": "phrase",
+  "forms": [
+   "ers talwm"
+  ],
+  "ex": {
+   "cy": "Dw i ddim wedi gweld Mirta ers talwm.",
+   "en": "I haven't seen Mirta for ages."
+  }
+ },
+ {
+  "id": "sp-oes-gen-ti",
+  "day": 32,
+  "n": 17,
+  "cy": "oes gen ti",
+  "en": "do you have?",
+  "pos": "phrase",
+  "forms": [
+   "oes gen ti",
+   "oes gen ti gwestiwn"
+  ],
+  "note": "Then a soft mutation: Oes gen ti gwestiwn? (not cwestiwn).",
+  "ex": {
+   "cy": "Oes gen ti gwestiwn?",
+   "en": "Do you have a question?"
+  }
+ },
+ {
+  "id": "sp-y-gair-yma",
+  "day": 32,
+  "n": 18,
+  "cy": "y gair yma",
+  "en": "this word",
+  "pos": "phrase",
+  "forms": [
+   "y gair yma",
+   "y gair 'ma",
+   "gair 'ma"
+  ],
+  "note": "Spoken: y gair 'ma.",
+  "ex": {
+   "cy": "Be ydy'r gair yma?",
+   "en": "What is this word?"
   }
  },
  {
@@ -16710,6 +16810,126 @@
   "ex": {
    "cy": "Daethon nhw i'r tŷ te.",
    "en": "They came to the tea house."
+  }
+ },
+ {
+  "id": "sp-gallai",
+  "day": 33,
+  "n": 11,
+  "cy": "gallai",
+  "en": "could (he, she, it)",
+  "pos": "verb-form",
+  "forms": [
+   "gallai",
+   "gallai hi",
+   "gallai fo",
+   "alla"
+  ],
+  "note": "gallai hi = she could. Gallwn i = I could.",
+  "ex": {
+   "cy": "Gallai bob dydd fod yn brysur.",
+   "en": "Every day could be busy."
+  }
+ },
+ {
+  "id": "sp-anfon",
+  "day": 33,
+  "n": 12,
+  "cy": "anfon",
+  "en": "to send",
+  "pos": "verb",
+  "forms": [
+   "anfon",
+   "yn anfon"
+  ],
+  "ex": {
+   "cy": "Dw i'n anfon llun i fy mam.",
+   "en": "I send a picture to my mum."
+  }
+ },
+ {
+  "id": "sp-fy-mam-i",
+  "day": 33,
+  "n": 13,
+  "cy": "fy mam i",
+  "en": "my mum",
+  "pos": "phrase",
+  "forms": [
+   "fy mam i"
+  ],
+  "note": "fy … i around the noun: fy mam i, fy nhad i.",
+  "ex": {
+   "cy": "Mae fy mam i'n dod o Gymru.",
+   "en": "My mum comes from Wales."
+  }
+ },
+ {
+  "id": "sp-yn-araf",
+  "day": 33,
+  "n": 14,
+  "cy": "yn araf",
+  "en": "slowly",
+  "pos": "phrase",
+  "forms": [
+   "yn araf",
+   "araf",
+   "allwch chi siarad yn araf",
+   "gallwch chi siarad yn araf"
+  ],
+  "note": "Gallwch chi siarad yn araf? = Can you speak slowly?",
+  "ex": {
+   "cy": "Allwch chi siarad yn araf, os gwelwch yn dda?",
+   "en": "Can you speak slowly, please?"
+  }
+ },
+ {
+  "id": "sp-dw-in-arfer",
+  "day": 33,
+  "n": 15,
+  "cy": "dw i'n arfer",
+  "en": "I usually, I am used to",
+  "pos": "phrase",
+  "forms": [
+   "dw i'n arfer"
+  ],
+  "note": "ro'n i'n arfer = I used to.",
+  "ex": {
+   "cy": "Dw i'n arfer yfed te yn y bore.",
+   "en": "I usually drink tea in the morning."
+  }
+ },
+ {
+  "id": "sp-yn-arferol",
+  "day": 33,
+  "n": 16,
+  "cy": "yn arferol",
+  "en": "usually, normally",
+  "pos": "adverb",
+  "forms": [
+   "yn arferol",
+   "arferol"
+  ],
+  "note": "Also: fel arfer.",
+  "ex": {
+   "cy": "Yn arferol, dw i'n mynd am naw.",
+   "en": "Normally I go at nine."
+  }
+ },
+ {
+  "id": "sp-misoedd",
+  "day": 33,
+  "n": 17,
+  "cy": "misoedd",
+  "en": "months",
+  "pos": "noun",
+  "forms": [
+   "misoedd",
+   "fisoedd"
+  ],
+  "note": "mis = month.",
+  "ex": {
+   "cy": "Dw i wedi bod yma ers misoedd.",
+   "en": "I have been here for months."
   }
  },
  {
@@ -16898,6 +17118,105 @@
   }
  },
  {
+  "id": "sp-unrhyw",
+  "day": 34,
+  "n": 12,
+  "cy": "unrhyw",
+  "en": "any",
+  "pos": "adjective",
+  "forms": [
+   "unrhyw",
+   "unrhyw beth"
+  ],
+  "note": "Then a soft mutation: unrhyw beth, unrhyw gwestiwn.",
+  "ex": {
+   "cy": "Oes gynnoch chi unrhyw gwestiwn?",
+   "en": "Do you have any question?"
+  }
+ },
+ {
+  "id": "sp-meddai",
+  "day": 34,
+  "n": 13,
+  "cy": "meddai",
+  "en": "said (he, she)",
+  "pos": "verb-form",
+  "forms": [
+   "meddai",
+   "medde"
+  ],
+  "note": "Used after a quote: 'Ie,' meddai Mirta.",
+  "ex": {
+   "cy": "'Dewch i mewn,' meddai Nain Gwen.",
+   "en": "'Come in,' said Nain Gwen."
+  }
+ },
+ {
+  "id": "sp-gwahaniaeth-rhwng",
+  "day": 34,
+  "n": 14,
+  "cy": "gwahaniaeth rhwng",
+  "en": "difference between",
+  "pos": "phrase",
+  "forms": [
+   "gwahaniaeth rhwng"
+  ],
+  "ex": {
+   "cy": "Be ydy'r gwahaniaeth rhwng te a choffi?",
+   "en": "What is the difference between tea and coffee?"
+  }
+ },
+ {
+  "id": "sp-straeon",
+  "day": 34,
+  "n": 15,
+  "cy": "straeon",
+  "en": "stories",
+  "pos": "noun",
+  "forms": [
+   "straeon",
+   "stori",
+   "storïau"
+  ],
+  "note": "stori = story. ei straeon o = his stories.",
+  "ex": {
+   "cy": "Dw i'n meddwl bod ei straeon o'n dda.",
+   "en": "I think his stories are good."
+  }
+ },
+ {
+  "id": "sp-dw-i-erioed-wedi-bod",
+  "day": 34,
+  "n": 16,
+  "cy": "dw i erioed wedi bod",
+  "en": "I've never been",
+  "pos": "phrase",
+  "forms": [
+   "dw i erioed wedi bod",
+   "erioed wedi bod"
+  ],
+  "note": "Dw i erioed wedi bod tu allan i'r Ariannin.",
+  "ex": {
+   "cy": "Dw i erioed wedi bod yn yr Ariannin.",
+   "en": "I've never been to Argentina."
+  }
+ },
+ {
+  "id": "sp-tu-allan-i",
+  "day": 34,
+  "n": 17,
+  "cy": "tu allan i",
+  "en": "outside",
+  "pos": "preposition",
+  "forms": [
+   "tu allan i"
+  ],
+  "ex": {
+   "cy": "Dw i'n aros tu allan i'r capel.",
+   "en": "I'm waiting outside the chapel."
+  }
+ },
+ {
   "id": "sp-byddi-di",
   "day": 36,
   "n": 1,
@@ -17050,6 +17369,77 @@
   "ex": {
    "cy": "Pa un dach chi isio?",
    "en": "Which one do you want?"
+  }
+ },
+ {
+  "id": "sp-tro-nesa",
+  "day": 36,
+  "n": 10,
+  "cy": "tro nesa",
+  "en": "next time",
+  "pos": "phrase",
+  "forms": [
+   "tro nesa",
+   "tro nesaf"
+  ],
+  "note": "Also: tro nesaf.",
+  "ex": {
+   "cy": "Tro nesa, bydda i'n siarad mwy.",
+   "en": "Next time I'll speak more."
+  }
+ },
+ {
+  "id": "sp-dw-in-meddwl-mod-in-deall",
+  "day": 36,
+  "n": 11,
+  "cy": "dw i'n meddwl 'mod i'n deall",
+  "en": "I think I understand",
+  "pos": "phrase",
+  "forms": [
+   "dw i'n meddwl 'mod i'n deall",
+   "dw i'n meddwl bod fi'n deall",
+   "bod fi'n",
+   "bo fi'n"
+  ],
+  "note": "'mod i'n = that I am (not 'bod dw i'). Also heard: bod fi'n deall.",
+  "ex": {
+   "cy": "Dw i'n meddwl 'mod i'n deall rŵan.",
+   "en": "I think I understand now."
+  }
+ },
+ {
+  "id": "sp-maen-rhaid-iddi-hi",
+  "day": 36,
+  "n": 12,
+  "cy": "mae'n rhaid iddi hi",
+  "en": "she has to",
+  "pos": "phrase",
+  "forms": [
+   "mae'n rhaid iddi hi",
+   "mae'n rhaid iddo fo",
+   "rhaid iddi hi"
+  ],
+  "note": "i fi, i ti, iddo fo, iddi hi, i ni, i chi, iddyn nhw.",
+  "ex": {
+   "cy": "Mae'n rhaid iddi hi fynd adra.",
+   "en": "She has to go home."
+  }
+ },
+ {
+  "id": "sp-dwy-fil",
+  "day": 36,
+  "n": 13,
+  "cy": "dwy fil",
+  "en": "two thousand",
+  "pos": "numeral",
+  "forms": [
+   "dwy fil",
+   "ddwy fil"
+  ],
+  "note": "Years: dwy fil dau ddeg chwech = 2026.",
+  "ex": {
+   "cy": "Mae dwy fil o bobl yn byw yma.",
+   "en": "Two thousand people live here."
   }
  },
  {
@@ -17235,6 +17625,77 @@
   }
  },
  {
+  "id": "sp-cyfrifiadur",
+  "day": 37,
+  "n": 12,
+  "cy": "cyfrifiadur",
+  "en": "computer",
+  "pos": "noun",
+  "forms": [
+   "cyfrifiadur",
+   "cyfrifiaduron",
+   "gyfrifiadur",
+   "chyfrifiadur"
+  ],
+  "note": "Plural: cyfrifiaduron.",
+  "ex": {
+   "cy": "Mae gen i gyfrifiadur newydd.",
+   "en": "I have a new computer."
+  }
+ },
+ {
+  "id": "sp-ffon-symudol",
+  "day": 37,
+  "n": 13,
+  "cy": "ffôn symudol",
+  "en": "mobile phone",
+  "pos": "noun",
+  "forms": [
+   "ffôn symudol",
+   "ffôn"
+  ],
+  "ex": {
+   "cy": "Lle mae fy ffôn symudol i?",
+   "en": "Where is my mobile phone?"
+  }
+ },
+ {
+  "id": "sp-corrach",
+  "day": 37,
+  "n": 14,
+  "cy": "corrach",
+  "en": "dwarf",
+  "pos": "noun",
+  "forms": [
+   "corrach",
+   "gorrach",
+   "corachod"
+  ],
+  "note": "Dwarf Fortress: corrach + caer.",
+  "ex": {
+   "cy": "Mae'r corrach yn byw yma.",
+   "en": "The dwarf lives here."
+  }
+ },
+ {
+  "id": "sp-caer",
+  "day": 37,
+  "n": 15,
+  "cy": "caer",
+  "en": "fort, fortress",
+  "pos": "noun",
+  "forms": [
+   "caer",
+   "gaer",
+   "chaer"
+  ],
+  "note": "Also in place names: Caerdydd, Caernarfon.",
+  "ex": {
+   "cy": "Mae hen gaer yn y dref.",
+   "en": "There is an old fort in the town."
+  }
+ },
+ {
   "id": "sp-i-ni",
   "day": 38,
   "n": 1,
@@ -17359,6 +17820,23 @@
   }
  },
  {
+  "id": "sp-rhan-wrth-ran",
+  "day": 38,
+  "n": 9,
+  "cy": "rhan wrth ran",
+  "en": "part by part",
+  "pos": "phrase",
+  "forms": [
+   "rhan wrth ran",
+   "bob yn dipyn"
+  ],
+  "note": "Also: bob yn dipyn = bit by bit.",
+  "ex": {
+   "cy": "Dw i'n dysgu rhan wrth ran.",
+   "en": "I learn part by part."
+  }
+ },
+ {
   "id": "sp-dy-weld-di",
   "day": 39,
   "n": 1,
@@ -17477,6 +17955,71 @@
   }
  },
  {
+  "id": "sp-hon",
+  "day": 39,
+  "n": 8,
+  "cy": "hon",
+  "en": "this one (feminine)",
+  "pos": "pronoun",
+  "forms": [
+   "hon"
+  ],
+  "note": "hwn (masculine), hon (feminine), hyn (an idea, or plural).",
+  "ex": {
+   "cy": "Pwy ydy hon?",
+   "en": "Who is this?"
+  }
+ },
+ {
+  "id": "sp-hyn",
+  "day": 39,
+  "n": 9,
+  "cy": "hyn",
+  "en": "this, these",
+  "pos": "pronoun",
+  "forms": [
+   "hyn"
+  ],
+  "ex": {
+   "cy": "Dw i ddim yn deall hyn.",
+   "en": "I don't understand this."
+  }
+ },
+ {
+  "id": "sp-hwnnw",
+  "day": 39,
+  "n": 10,
+  "cy": "hwnnw",
+  "en": "that one (masculine)",
+  "pos": "pronoun",
+  "forms": [
+   "hwnnw",
+   "hwnna"
+  ],
+  "note": "Spoken: hwnna.",
+  "ex": {
+   "cy": "Be ydy hwnnw?",
+   "en": "What is that?"
+  }
+ },
+ {
+  "id": "sp-honno",
+  "day": 39,
+  "n": 11,
+  "cy": "honno",
+  "en": "that one (feminine)",
+  "pos": "pronoun",
+  "forms": [
+   "honno",
+   "honna"
+  ],
+  "note": "Spoken: honna.",
+  "ex": {
+   "cy": "Dw i'n cofio honno.",
+   "en": "I remember that one."
+  }
+ },
+ {
   "id": "sp-dde",
   "day": 40,
   "n": 1,
@@ -17589,24 +18132,9 @@
   }
  },
  {
-  "id": "sp-amgueddfa",
-  "day": 40,
-  "n": 8,
-  "cy": "amgueddfa",
-  "en": "museum",
-  "pos": "noun",
-  "forms": [
-   "amgueddfa"
-  ],
-  "ex": {
-   "cy": "Dan ni'n mynd i'r amgueddfa.",
-   "en": "We're going to the museum."
-  }
- },
- {
   "id": "sp-bwyty",
   "day": 40,
-  "n": 9,
+  "n": 8,
   "cy": "bwyty",
   "en": "restaurant",
   "pos": "noun",
@@ -17621,7 +18149,7 @@
  {
   "id": "sp-gorsaf",
   "day": 40,
-  "n": 10,
+  "n": 9,
   "cy": "gorsaf",
   "en": "station",
   "pos": "noun",
@@ -17794,9 +18322,58 @@
   }
  },
  {
-  "id": "sp-cymylog",
+  "id": "sp-fy-nhy",
   "day": 41,
   "n": 11,
+  "cy": "fy nhŷ",
+  "en": "my house",
+  "pos": "phrase",
+  "forms": [
+   "fy nhŷ",
+   "nhŷ"
+  ],
+  "note": "tŷ → fy nhŷ i (nasal), dy dŷ di (soft), ei thŷ hi (aspirate).",
+  "ex": {
+   "cy": "Mae fy nhŷ i yn Gaiman.",
+   "en": "My house is in Gaiman."
+  }
+ },
+ {
+  "id": "sp-dy-dy",
+  "day": 41,
+  "n": 12,
+  "cy": "dy dŷ",
+  "en": "your house",
+  "pos": "phrase",
+  "forms": [
+   "dy dŷ"
+  ],
+  "ex": {
+   "cy": "Lle mae dy dŷ di?",
+   "en": "Where is your house?"
+  }
+ },
+ {
+  "id": "sp-tei",
+  "day": 41,
+  "n": 13,
+  "cy": "tei",
+  "en": "tie",
+  "pos": "noun",
+  "forms": [
+   "tei",
+   "dei",
+   "nhei"
+  ],
+  "ex": {
+   "cy": "Mae gen i dei du.",
+   "en": "I have a black tie."
+  }
+ },
+ {
+  "id": "sp-cymylog",
+  "day": 41,
+  "n": 14,
   "cy": "cymylog",
   "en": "cloudy",
   "pos": "adjective",
@@ -18117,27 +18694,9 @@
   }
  },
  {
-  "id": "sp-cytuno",
-  "day": 44,
-  "n": 2,
-  "cy": "cytuno",
-  "en": "to agree",
-  "pos": "verb",
-  "videos": [
-   "JZC_q1ZuDik"
-  ],
-  "forms": [
-   "cytuno"
-  ],
-  "ex": {
-   "cy": "Dw i'n cytuno efo chi.",
-   "en": "I agree with you."
-  }
- },
- {
   "id": "sp-ewythr",
   "day": 44,
-  "n": 3,
+  "n": 2,
   "cy": "ewythr",
   "en": "uncle",
   "pos": "noun",
@@ -18152,7 +18711,7 @@
  {
   "id": "sp-modryb",
   "day": 44,
-  "n": 4,
+  "n": 3,
   "cy": "modryb",
   "en": "aunt",
   "pos": "noun",
@@ -18167,7 +18726,7 @@
  {
   "id": "sp-wyr",
   "day": 44,
-  "n": 5,
+  "n": 4,
   "cy": "wyr",
   "en": "grandson",
   "pos": "noun",
@@ -18182,7 +18741,7 @@
  {
   "id": "sp-wyres",
   "day": 44,
-  "n": 6,
+  "n": 5,
   "cy": "wyres",
   "en": "granddaughter",
   "pos": "noun",
@@ -18197,7 +18756,7 @@
  {
   "id": "sp-melyn",
   "day": 44,
-  "n": 7,
+  "n": 6,
   "cy": "melyn",
   "en": "yellow",
   "pos": "adjective",
@@ -18213,7 +18772,7 @@
  {
   "id": "sp-oren",
   "day": 44,
-  "n": 8,
+  "n": 7,
   "cy": "oren",
   "en": "orange",
   "pos": "adjective",
@@ -18228,7 +18787,7 @@
  {
   "id": "sp-llwyd",
   "day": 44,
-  "n": 9,
+  "n": 8,
   "cy": "llwyd",
   "en": "grey",
   "pos": "adjective",
@@ -18244,7 +18803,7 @@
  {
   "id": "sp-pinc",
   "day": 44,
-  "n": 10,
+  "n": 9,
   "cy": "pinc",
   "en": "pink",
   "pos": "adjective",
@@ -18259,7 +18818,7 @@
  {
   "id": "sp-wncwl",
   "day": 44,
-  "n": 11,
+  "n": 10,
   "cy": "wncwl",
   "en": "uncle",
   "pos": "noun",
@@ -18276,7 +18835,7 @@
  {
   "id": "sp-cefnder",
   "day": 44,
-  "n": 12,
+  "n": 11,
   "cy": "cefnder",
   "en": "cousin (male)",
   "pos": "noun",
