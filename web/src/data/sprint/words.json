@@ -14048,7 +14048,7 @@
   "en": "boy, lad",
   "pos": "noun",
   "gender": "m",
-  "note": "north. Also heard: boi (from English).",
+  "note": "north. Also heard: boi (from English). South Wales: bachgen.",
   "videos": [
    "KC1zIuBKkdY"
   ],
@@ -14611,7 +14611,7 @@
   "cy": "adra",
   "en": "at home, home",
   "pos": "adverb",
-  "note": "north; south: gartref.",
+  "note": "north; south: gartref. South Wales: adre.",
   "videos": [
    "2wx65QIg65Q",
    "ufKf4eORcKA",
@@ -16190,10 +16190,9 @@
   "pos": "numeral",
   "forms": [
    "trydydd",
-   "pedwerydd",
-   "pumed"
+   "y trydydd"
   ],
-  "note": "pedwerydd 4th, pumed 5th. cyntaf 1st, ail 2nd.",
+  "note": "cyntaf 1st, ail 2nd, trydydd 3rd.",
   "ex": {
    "cy": "Mae'r trydydd capel yn hen.",
    "en": "This is the third chapel."
@@ -16646,6 +16645,107 @@
   }
  },
  {
+  "id": "sp-pedwerydd",
+  "day": 32,
+  "n": 19,
+  "cy": "pedwerydd",
+  "en": "fourth",
+  "pos": "numeral",
+  "forms": [
+   "pedwerydd",
+   "y pedwerydd"
+  ],
+  "note": "Ordinals: cyntaf 1st, ail 2nd, trydydd 3rd, pedwerydd 4th, pumed 5th, chweched 6th. Say y pedwerydd.",
+  "ex": {
+   "cy": "Mae'r pedwerydd capel yn hen.",
+   "en": "The fourth chapel is old."
+  }
+ },
+ {
+  "id": "sp-pumed",
+  "day": 32,
+  "n": 20,
+  "cy": "pumed",
+  "en": "fifth",
+  "pos": "numeral",
+  "forms": [
+   "pumed",
+   "y pumed"
+  ],
+  "ex": {
+   "cy": "Mae'r pumed capel yn newydd.",
+   "en": "The fifth chapel is new."
+  }
+ },
+ {
+  "id": "sp-chweched",
+  "day": 32,
+  "n": 21,
+  "cy": "chweched",
+  "en": "sixth",
+  "pos": "numeral",
+  "forms": [
+   "chweched",
+   "y chweched"
+  ],
+  "note": "Then seithfed 7th, wythfed 8th, nawfed 9th, degfed 10th.",
+  "ex": {
+   "cy": "Mae'r chweched capel yn fawr.",
+   "en": "The sixth chapel is big."
+  }
+ },
+ {
+  "id": "sp-y-trydydd-o-ionawr",
+  "day": 32,
+  "n": 22,
+  "cy": "y trydydd o Ionawr",
+  "en": "the third of January",
+  "pos": "phrase",
+  "forms": [
+   "y trydydd o ionawr",
+   "ionawr y trydydd",
+   "trydydd o ionawr",
+   "ar y trydydd o ionawr"
+  ],
+  "note": "Date = y + ordinal + o + month. Also said month first: Ionawr y trydydd.",
+  "ex": {
+   "cy": "Bydda i yn yr Ariannin ar y trydydd o Ionawr.",
+   "en": "I'll be in Argentina on the third of January."
+  }
+ },
+ {
+  "id": "sp-mwy-neu-lai",
+  "day": 32,
+  "n": 23,
+  "cy": "mwy neu lai",
+  "en": "more or less",
+  "pos": "phrase",
+  "forms": [
+   "mwy neu lai"
+  ],
+  "ex": {
+   "cy": "Mae deg o bobl yma, mwy neu lai.",
+   "en": "There are ten people here, more or less."
+  }
+ },
+ {
+  "id": "sp-dyma",
+  "day": 32,
+  "n": 24,
+  "cy": "dyma",
+  "en": "here is, this is",
+  "pos": "phrase",
+  "forms": [
+   "dyma",
+   "dyma fy"
+  ],
+  "note": "dyna = there is, that is. Dyma fy nghwestiwn diwetha = Here is my last question.",
+  "ex": {
+   "cy": "Dyma fy ffrind i, Mirta.",
+   "en": "This is my friend, Mirta."
+  }
+ },
+ {
   "id": "sp-penblwydd-hapus",
   "day": 33,
   "n": 1,
@@ -16933,6 +17033,121 @@
   }
  },
  {
+  "id": "sp-seithfed",
+  "day": 33,
+  "n": 18,
+  "cy": "seithfed",
+  "en": "seventh",
+  "pos": "numeral",
+  "forms": [
+   "seithfed",
+   "y seithfed"
+  ],
+  "ex": {
+   "cy": "Mae'r seithfed tŷ yn fawr.",
+   "en": "The seventh house is big."
+  }
+ },
+ {
+  "id": "sp-wythfed",
+  "day": 33,
+  "n": 19,
+  "cy": "wythfed",
+  "en": "eighth",
+  "pos": "numeral",
+  "forms": [
+   "wythfed",
+   "yr wythfed"
+  ],
+  "note": "Before a vowel: yr wythfed.",
+  "ex": {
+   "cy": "Mae'r wythfed tŷ yn hen.",
+   "en": "The eighth house is old."
+  }
+ },
+ {
+  "id": "sp-nawfed",
+  "day": 33,
+  "n": 20,
+  "cy": "nawfed",
+  "en": "ninth",
+  "pos": "numeral",
+  "forms": [
+   "nawfed",
+   "y nawfed"
+  ],
+  "ex": {
+   "cy": "Mae'r nawfed tŷ yn newydd.",
+   "en": "The ninth house is new."
+  }
+ },
+ {
+  "id": "sp-degfed",
+  "day": 33,
+  "n": 21,
+  "cy": "degfed",
+  "en": "tenth",
+  "pos": "numeral",
+  "forms": [
+   "degfed",
+   "y degfed"
+  ],
+  "ex": {
+   "cy": "Dw i'n byw yn y degfed tŷ.",
+   "en": "I live in the tenth house."
+  }
+ },
+ {
+  "id": "sp-tua",
+  "day": 33,
+  "n": 22,
+  "cy": "tua",
+  "en": "about, approximately",
+  "pos": "preposition",
+  "forms": [
+   "tua"
+  ],
+  "note": "Before a number: tua ugain = about twenty.",
+  "ex": {
+   "cy": "Mae tua ugain o bobl yma.",
+   "en": "There are about twenty people here."
+  }
+ },
+ {
+  "id": "sp-hwyrach",
+  "day": 33,
+  "n": 23,
+  "cy": "hwyrach",
+  "en": "later, perhaps",
+  "pos": "adverb",
+  "forms": [
+   "hwyrach",
+   "yn hwyrach"
+  ],
+  "note": "hwyr = late.",
+  "ex": {
+   "cy": "Dw i'n mynd i'r siop hwyrach.",
+   "en": "I'm going to the shop later."
+  }
+ },
+ {
+  "id": "sp-adre",
+  "day": 33,
+  "n": 24,
+  "cy": "adre",
+  "en": "at home, home",
+  "pos": "adverb",
+  "forms": [
+   "adre",
+   "adref"
+  ],
+  "note": "Same as adra (north). Also: adref (written). North Wales: adra.",
+  "ex": {
+   "cy": "Dan ni'n siarad Sbaeneg adre.",
+   "en": "We speak Spanish at home."
+  }
+ },
+ {
   "id": "sp-gaeth-o",
   "day": 34,
   "n": 1,
@@ -17217,6 +17432,107 @@
   }
  },
  {
+  "id": "sp-ychwanegu",
+  "day": 34,
+  "n": 18,
+  "cy": "ychwanegu",
+  "en": "to add",
+  "pos": "verb",
+  "forms": [
+   "ychwanegu",
+   "yn ychwanegu"
+  ],
+  "ex": {
+   "cy": "Dw i'n ychwanegu un gair newydd bob dydd.",
+   "en": "I add one new word every day."
+  }
+ },
+ {
+  "id": "sp-ychwanegol",
+  "day": 34,
+  "n": 19,
+  "cy": "ychwanegol",
+  "en": "extra, additional",
+  "pos": "adjective",
+  "forms": [
+   "ychwanegol"
+  ],
+  "ex": {
+   "cy": "Mae gen i amser ychwanegol heddiw.",
+   "en": "I have extra time today."
+  }
+ },
+ {
+  "id": "sp-oed",
+  "day": 34,
+  "n": 20,
+  "cy": "oed",
+  "en": "age, years old",
+  "pos": "noun",
+  "forms": [
+   "oed",
+   "faint ydy dy oed di"
+  ],
+  "note": "chwech oed = six years old. Faint ydy dy oed di? = How old are you?",
+  "ex": {
+   "cy": "Mae'r plentyn yn chwech oed.",
+   "en": "The child is six years old."
+  }
+ },
+ {
+  "id": "sp-chwech-oed",
+  "day": 34,
+  "n": 21,
+  "cy": "chwech oed",
+  "en": "six years old",
+  "pos": "phrase",
+  "forms": [
+   "chwech oed",
+   "pan o'n i'n chwech oed"
+  ],
+  "note": "pan o'n i'n chwech oed = when I was six.",
+  "ex": {
+   "cy": "Pan o'n i'n chwech oed, o'n i'n byw yma.",
+   "en": "When I was six, I lived here."
+  }
+ },
+ {
+  "id": "sp-fy-nheulu",
+  "day": 34,
+  "n": 22,
+  "cy": "fy nheulu",
+  "en": "my family",
+  "pos": "phrase",
+  "forms": [
+   "fy nheulu",
+   "nheulu",
+   "fy nheulu i"
+  ],
+  "note": "Nasal mutation after fy: teulu → fy nheulu (t → nh).",
+  "ex": {
+   "cy": "Mae fy nheulu i'n byw yn Nhrelew.",
+   "en": "My family lives in Trelew."
+  }
+ },
+ {
+  "id": "sp-dy-deulu",
+  "day": 34,
+  "n": 23,
+  "cy": "dy deulu",
+  "en": "your family",
+  "pos": "phrase",
+  "forms": [
+   "dy deulu",
+   "dy deulu di",
+   "deulu"
+  ],
+  "note": "Soft mutation after dy: teulu → dy deulu (t → d).",
+  "ex": {
+   "cy": "Dydy dy deulu di ddim yn siarad Saesneg.",
+   "en": "Your family doesn't speak English."
+  }
+ },
+ {
   "id": "sp-byddi-di",
   "day": 36,
   "n": 1,
@@ -17440,6 +17756,110 @@
   "ex": {
    "cy": "Mae dwy fil o bobl yn byw yma.",
    "en": "Two thousand people live here."
+  }
+ },
+ {
+  "id": "sp-mae-gan",
+  "day": 36,
+  "n": 14,
+  "cy": "mae gan",
+  "en": "has, (X) has",
+  "pos": "phrase",
+  "forms": [
+   "mae gan",
+   "mae gan bawb",
+   "gan bawb"
+  ],
+  "note": "gan + noun or name, gen + pronoun: Mae gan Mirta gar. Mae gen i gar.",
+  "ex": {
+   "cy": "Mae gan bawb gwestiwn.",
+   "en": "Everyone has a question."
+  }
+ },
+ {
+  "id": "sp-sgen-i-ddim",
+  "day": 36,
+  "n": 15,
+  "cy": "sgen i ddim",
+  "en": "I don't have",
+  "pos": "phrase",
+  "forms": [
+   "sgen i ddim",
+   "s'gen i ddim",
+   "sgen ti ddim",
+   "sgynno fo ddim"
+  ],
+  "note": "Spoken short form of does gen i ddim. Also: sgen ti ddim, sgynno fo ddim.",
+  "ex": {
+   "cy": "Sgen i ddim amser heddiw.",
+   "en": "I don't have time today."
+  }
+ },
+ {
+  "id": "sp-brodorol",
+  "day": 36,
+  "n": 16,
+  "cy": "brodorol",
+  "en": "native",
+  "pos": "adjective",
+  "forms": [
+   "brodorol",
+   "frodorol",
+   "iaith frodorol"
+  ],
+  "note": "iaith frodorol = native language (iaith is feminine, so brodorol → frodorol).",
+  "ex": {
+   "cy": "Sbaeneg ydy fy iaith frodorol i.",
+   "en": "Spanish is my native language."
+  }
+ },
+ {
+  "id": "sp-yn-gyffredinol",
+  "day": 36,
+  "n": 17,
+  "cy": "yn gyffredinol",
+  "en": "in general",
+  "pos": "phrase",
+  "forms": [
+   "yn gyffredinol",
+   "cyffredinol"
+  ],
+  "note": "cyffredin = common. Mae'n gyffredin i bobl siarad iaith arall adre = It's common for people to speak another language at home.",
+  "ex": {
+   "cy": "Yn gyffredinol, dan ni'n siarad Sbaeneg adre.",
+   "en": "In general, we speak Spanish at home."
+  }
+ },
+ {
+  "id": "sp-mae-llawer-o",
+  "day": 36,
+  "n": 18,
+  "cy": "mae llawer o",
+  "en": "there are many",
+  "pos": "phrase",
+  "forms": [
+   "mae llawer o"
+  ],
+  "note": "No yn here: llawer is the subject, there is no action word after it.",
+  "ex": {
+   "cy": "Mae llawer o bobl yma.",
+   "en": "There are many people here."
+  }
+ },
+ {
+  "id": "sp-oedran",
+  "day": 36,
+  "n": 19,
+  "cy": "oedran",
+  "en": "age",
+  "pos": "noun",
+  "forms": [
+   "oedran"
+  ],
+  "note": "oed after a number (chwech oed); oedran is “age” as a thing.",
+  "ex": {
+   "cy": "Be ydy dy oedran di?",
+   "en": "What is your age?"
   }
  },
  {
@@ -17696,6 +18116,109 @@
   }
  },
  {
+  "id": "sp-anoddach",
+  "day": 37,
+  "n": 16,
+  "cy": "anoddach",
+  "en": "harder",
+  "pos": "adjective",
+  "forms": [
+   "anoddach",
+   "yn anoddach"
+  ],
+  "note": "Comparative: add -ach (mwy anodd also works).",
+  "ex": {
+   "cy": "Mae Cymraeg yn anoddach na Sbaeneg.",
+   "en": "Welsh is harder than Spanish."
+  }
+ },
+ {
+  "id": "sp-hawddach",
+  "day": 37,
+  "n": 17,
+  "cy": "hawddach",
+  "en": "easier",
+  "pos": "adjective",
+  "forms": [
+   "hawddach",
+   "yn hawddach"
+  ],
+  "ex": {
+   "cy": "Mae'r gair yma'n hawddach.",
+   "en": "This word is easier."
+  }
+ },
+ {
+  "id": "sp-yr-anodda",
+  "day": 37,
+  "n": 18,
+  "cy": "yr anodda",
+  "en": "the hardest",
+  "pos": "phrase",
+  "forms": [
+   "yr anodda",
+   "anodda",
+   "yr anoddaf"
+  ],
+  "note": "Superlative: yr + adjective + -a (written -af): yr anodda, y hawdda, y mwya.",
+  "ex": {
+   "cy": "Y gair anodda ydy hwn.",
+   "en": "The hardest word is this one."
+  }
+ },
+ {
+  "id": "sp-y-hawdda",
+  "day": 37,
+  "n": 19,
+  "cy": "y hawdda",
+  "en": "the easiest",
+  "pos": "phrase",
+  "forms": [
+   "y hawdda",
+   "hawdda",
+   "y hawddaf"
+  ],
+  "ex": {
+   "cy": "Y cwestiwn hawdda ydy hwn.",
+   "en": "The easiest question is this one."
+  }
+ },
+ {
+  "id": "sp-yn-well-na",
+  "day": 37,
+  "n": 20,
+  "cy": "yn well na",
+  "en": "better than",
+  "pos": "phrase",
+  "forms": [
+   "yn well na",
+   "well na"
+  ],
+  "note": "gwell = better. Mae fy Sbaeneg i yn well na fy Mhortiwgaleg i.",
+  "ex": {
+   "cy": "Mae fy Sbaeneg i'n well na fy Saesneg i.",
+   "en": "My Spanish is better than my English."
+  }
+ },
+ {
+  "id": "sp-gwrando",
+  "day": 37,
+  "n": 21,
+  "cy": "gwrando",
+  "en": "to listen",
+  "pos": "verb",
+  "forms": [
+   "gwrando",
+   "yn gwrando",
+   "gwrando ar"
+  ],
+  "note": "clywed = to hear (it just happens); gwrando = to listen on purpose. gwrando ar = listen to.",
+  "ex": {
+   "cy": "Dw i'n gwrando ar fy ffrind i.",
+   "en": "I listen to my friend."
+  }
+ },
+ {
   "id": "sp-i-ni",
   "day": 38,
   "n": 1,
@@ -17834,6 +18357,109 @@
   "ex": {
    "cy": "Dw i'n dysgu rhan wrth ran.",
    "en": "I learn part by part."
+  }
+ },
+ {
+  "id": "sp-caf-i",
+  "day": 38,
+  "n": 10,
+  "cy": "caf i",
+  "en": "I'll get, I'll have",
+  "pos": "verb-form",
+  "forms": [
+   "caf i",
+   "cei di",
+   "caiff o",
+   "caiff hi",
+   "cawn ni",
+   "cewch chi",
+   "cân nhw"
+  ],
+  "note": "Future of cael: caf i, cei di, caiff o / hi, cawn ni, cewch chi, cân nhw. -af i is the common future ending.",
+  "ex": {
+   "cy": "Caf i de yfory.",
+   "en": "I'll have tea tomorrow."
+  }
+ },
+ {
+  "id": "sp-af-i",
+  "day": 38,
+  "n": 11,
+  "cy": "af i",
+  "en": "I'll go",
+  "pos": "verb-form",
+  "forms": [
+   "af i",
+   "ei di",
+   "aiff o",
+   "aiff hi",
+   "awn ni",
+   "ewch chi",
+   "ân nhw"
+  ],
+  "note": "Future of mynd: af i, ei di, aiff o / hi, awn ni, ewch chi, ân nhw.",
+  "ex": {
+   "cy": "Af i i Gaiman yfory.",
+   "en": "I'll go to Gaiman tomorrow."
+  }
+ },
+ {
+  "id": "sp-ais-i",
+  "day": 38,
+  "n": 12,
+  "cy": "ais i",
+  "en": "I went (-ais i ending)",
+  "pos": "verb-form",
+  "forms": [
+   "ais i",
+   "aeth o",
+   "aeth hi",
+   "aethon ni",
+   "aethoch chi",
+   "aethon nhw"
+  ],
+  "note": "-ais i is the common past ending, like -af i for the future: es i / ais i, est ti, aeth o / hi, aethon ni, aethoch chi, aethon nhw.",
+  "ex": {
+   "cy": "Ais i i'r capel ddoe.",
+   "en": "I went to the chapel yesterday."
+  }
+ },
+ {
+  "id": "sp-oedd-yna",
+  "day": 38,
+  "n": 13,
+  "cy": "oedd yna",
+  "en": "there was",
+  "pos": "phrase",
+  "forms": [
+   "oedd yna",
+   "roedd yna",
+   "oedd na"
+  ],
+  "note": "Mae yna = there is. Oedd yna …? = Was there …?",
+  "ex": {
+   "cy": "Oedd yna bobl yma ddoe?",
+   "en": "Were there people here yesterday?"
+  }
+ },
+ {
+  "id": "sp-cafodd",
+  "day": 38,
+  "n": 14,
+  "cy": "cafodd",
+  "en": "got, was (he, she, it)",
+  "pos": "verb-form",
+  "forms": [
+   "cafodd",
+   "gaeth",
+   "gafodd",
+   "cafodd o",
+   "cafodd hi"
+  ],
+  "note": "cael + ei + verb-noun is the passive: cafodd yr iaith ei siarad = the language was spoken. Spoken: gaeth.",
+  "ex": {
+   "cy": "Cafodd yr iaith ei siarad yn y Wladfa.",
+   "en": "The language was spoken in Y Wladfa."
   }
  },
  {
@@ -18020,6 +18646,115 @@
   }
  },
  {
+  "id": "sp-ei-fwyta-gan",
+  "day": 39,
+  "n": 12,
+  "cy": "ei fwyta gan",
+  "en": "eaten by",
+  "pos": "phrase",
+  "forms": [
+   "ei fwyta gan",
+   "ei fwyta",
+   "cafodd y bwyd ei fwyta gan y bachgen",
+   "gaeth y bwyd ei fwyta gan y bachgen"
+  ],
+  "note": "ei + soft mutation for “him / it”: ei fwyta. gan = by.",
+  "ex": {
+   "cy": "Cafodd y bwyd ei fwyta gan y bachgen.",
+   "en": "The food was eaten by the boy."
+  }
+ },
+ {
+  "id": "sp-bachgen",
+  "day": 39,
+  "n": 13,
+  "cy": "bachgen",
+  "en": "boy",
+  "pos": "noun",
+  "forms": [
+   "bachgen",
+   "fachgen",
+   "bechgyn"
+  ],
+  "note": "Plural: bechgyn. North also: hogyn. North Wales: hogyn.",
+  "ex": {
+   "cy": "Mae'r bachgen yn chwech oed.",
+   "en": "The boy is six years old."
+  }
+ },
+ {
+  "id": "sp-diwedd",
+  "day": 39,
+  "n": 14,
+  "cy": "diwedd",
+  "en": "end",
+  "pos": "noun",
+  "forms": [
+   "diwedd",
+   "ddiwedd",
+   "ar ddiwedd"
+  ],
+  "note": "diwethaf = last: dyma fy nghwestiwn diwetha. diwedd = end: ar ddiwedd y mis.",
+  "ex": {
+   "cy": "Dw i'n gorffen ar ddiwedd y mis.",
+   "en": "I finish at the end of the month."
+  }
+ },
+ {
+  "id": "sp-dan",
+  "day": 39,
+  "n": 15,
+  "cy": "dan",
+  "en": "under",
+  "pos": "preposition",
+  "forms": [
+   "dan",
+   "dan y"
+  ],
+  "note": "Not the same as dan ni (we are). dan y bws = under the bus.",
+  "ex": {
+   "cy": "Mae'r ci dan y bws.",
+   "en": "The dog is under the bus."
+  }
+ },
+ {
+  "id": "sp-trwy",
+  "day": 39,
+  "n": 16,
+  "cy": "trwy",
+  "en": "through",
+  "pos": "preposition",
+  "forms": [
+   "trwy",
+   "drwy",
+   "trwy'r"
+  ],
+  "note": "trwyn is “nose”, trwy is “through”. Also: drwy.",
+  "ex": {
+   "cy": "Dan ni'n mynd trwy'r dref.",
+   "en": "We're going through the town."
+  }
+ },
+ {
+  "id": "sp-roeddwn-i",
+  "day": 39,
+  "n": 17,
+  "cy": "roeddwn i",
+  "en": "I was (written)",
+  "pos": "verb-form",
+  "forms": [
+   "roeddwn i",
+   "roeddwn",
+   "roedden ni",
+   "roeddech chi"
+  ],
+  "note": "Speech uses ro'n i / o'n i. roeddwn i is the written form.",
+  "ex": {
+   "cy": "Roeddwn i'n byw yma ers talwm.",
+   "en": "I lived here a long time ago."
+  }
+ },
+ {
   "id": "sp-dde",
   "day": 40,
   "n": 1,
@@ -18159,6 +18894,111 @@
   "ex": {
    "cy": "Mae'r orsaf yn agos.",
    "en": "The station is near."
+  }
+ },
+ {
+  "id": "sp-ym-mrasil",
+  "day": 40,
+  "n": 10,
+  "cy": "ym Mrasil",
+  "en": "in Brazil",
+  "pos": "phrase",
+  "forms": [
+   "ym mrasil",
+   "brasil",
+   "mrasil"
+  ],
+  "note": "After yn, places take the nasal mutation: b → m, c → ngh, d → n, g → ng, p → mh, t → nh. Brasil → ym Mrasil.",
+  "ex": {
+   "cy": "Mae fy ffrind i'n byw ym Mrasil.",
+   "en": "My friend lives in Brazil."
+  }
+ },
+ {
+  "id": "sp-ym-mhatagonia",
+  "day": 40,
+  "n": 11,
+  "cy": "ym Mhatagonia",
+  "en": "in Patagonia",
+  "pos": "phrase",
+  "forms": [
+   "ym mhatagonia",
+   "mhatagonia"
+  ],
+  "note": "p → mh. Also: ym Mhatagonia, yn y Wladfa.",
+  "ex": {
+   "cy": "Dw i'n aros ym Mhatagonia.",
+   "en": "I'm staying in Patagonia."
+  }
+ },
+ {
+  "id": "sp-yng-nghymru",
+  "day": 40,
+  "n": 12,
+  "cy": "yng Nghymru",
+  "en": "in Wales",
+  "pos": "phrase",
+  "forms": [
+   "yng nghymru",
+   "nghymru",
+   "yn nghymru"
+  ],
+  "note": "c → ngh. Also written: yn Nghymru.",
+  "ex": {
+   "cy": "Mae fy mam i'n byw yng Nghymru.",
+   "en": "My mum lives in Wales."
+  }
+ },
+ {
+  "id": "sp-yng-nghaliffornia",
+  "day": 40,
+  "n": 13,
+  "cy": "yng Nghaliffornia",
+  "en": "in California",
+  "pos": "phrase",
+  "forms": [
+   "yng nghaliffornia",
+   "califfornia",
+   "nghaliffornia"
+  ],
+  "ex": {
+   "cy": "Mae fy nhad i'n byw yng Nghaliffornia.",
+   "en": "My dad lives in California."
+  }
+ },
+ {
+  "id": "sp-yng-ngogledd-cymru",
+  "day": 40,
+  "n": 14,
+  "cy": "yng ngogledd Cymru",
+  "en": "in north Wales",
+  "pos": "phrase",
+  "forms": [
+   "yng ngogledd cymru",
+   "ngogledd",
+   "yn ngogledd cymru"
+  ],
+  "note": "g → ng (and yn → yng): gogledd → yng ngogledd.",
+  "ex": {
+   "cy": "Mae fy nheulu i'n byw yng ngogledd Cymru.",
+   "en": "My family lives in north Wales."
+  }
+ },
+ {
+  "id": "sp-yn-iberia",
+  "day": 40,
+  "n": 15,
+  "cy": "yn Iberia",
+  "en": "in Iberia",
+  "pos": "phrase",
+  "forms": [
+   "yn iberia",
+   "iberia"
+  ],
+  "note": "A vowel takes no nasal mutation: yn Iberia.",
+  "ex": {
+   "cy": "Mae pobl yn siarad Sbaeneg yn Iberia.",
+   "en": "People speak Spanish in Iberia."
   }
  },
  {
@@ -18383,6 +19223,99 @@
   "ex": {
    "cy": "Mae hi'n gymylog heddiw.",
    "en": "It's cloudy today."
+  }
+ },
+ {
+  "id": "sp-treiglad-trwynol",
+  "day": 41,
+  "n": 15,
+  "cy": "treiglad trwynol",
+  "en": "nasal mutation",
+  "pos": "phrase",
+  "forms": [
+   "treiglad trwynol",
+   "trwynol"
+  ],
+  "note": "trwyn = nose; the sound comes through the nose. After fy (my) and yn (in): fy nghath i, yn Nghymru.",
+  "ex": {
+   "cy": "Mae treiglad trwynol yn anodd.",
+   "en": "The nasal mutation is hard."
+  }
+ },
+ {
+  "id": "sp-treiglad-llaes",
+  "day": 41,
+  "n": 16,
+  "cy": "treiglad llaes",
+  "en": "aspirate mutation",
+  "pos": "phrase",
+  "forms": [
+   "treiglad llaes",
+   "llaes",
+   "treiglad llais"
+  ],
+  "note": "c, p, t → ch, ph, th (after ei hi, a, tri): ei thŷ hi. The chat said “llais” (voice); the word is llaes.",
+  "ex": {
+   "cy": "Mae treiglad llaes yn anodd hefyd.",
+   "en": "The aspirate mutation is hard too."
+  }
+ },
+ {
+  "id": "sp-caernarfon",
+  "day": 41,
+  "n": 17,
+  "cy": "Caernarfon",
+  "en": "Caernarfon (town in north Wales)",
+  "pos": "noun",
+  "forms": [
+   "caernarfon",
+   "gaernarfon",
+   "nghaernarfon"
+  ],
+  "note": "Where the northern accent in the videos is from.",
+  "ex": {
+   "cy": "Mae fy ffrind i'n dod o Gaernarfon.",
+   "en": "My friend comes from Caernarfon."
+  }
+ },
+ {
+  "id": "sp-portiwgaleg",
+  "day": 41,
+  "n": 18,
+  "cy": "Portiwgaleg",
+  "en": "Portuguese",
+  "pos": "noun",
+  "forms": [
+   "portiwgaleg",
+   "bortiwgaleg",
+   "mhortiwgaleg",
+   "portugaleg",
+   "bortugaleg",
+   "mhortugaleg"
+  ],
+  "note": "Mutates like Cymraeg: fy Mhortiwgaleg i (nasal), dy Bortiwgaleg di (soft). Also spelled portugaleg.",
+  "ex": {
+   "cy": "Dw i ddim yn siarad Portiwgaleg.",
+   "en": "I don't speak Portuguese."
+  }
+ },
+ {
+  "id": "sp-dy-gwestiwn-di",
+  "day": 41,
+  "n": 19,
+  "cy": "dy gwestiwn di",
+  "en": "your question",
+  "pos": "phrase",
+  "forms": [
+   "dy gwestiwn di",
+   "dy gwestiwn",
+   "fy nghwestiwn",
+   "fy nghwestiwn i"
+  ],
+  "note": "Soft mutation after dy (cwestiwn → gwestiwn), nasal after fy: fy nghwestiwn i.",
+  "ex": {
+   "cy": "Dyma fy nghwestiwn i.",
+   "en": "Here is my question."
   }
  },
  {
@@ -18674,6 +19607,101 @@
   }
  },
  {
+  "id": "sp-rawson",
+  "day": 43,
+  "n": 19,
+  "cy": "Rawson",
+  "en": "Rawson (town)",
+  "pos": "noun",
+  "forms": [
+   "rawson"
+  ],
+  "note": "Capital of Chubut province, about 20 km from Trelew.",
+  "ex": {
+   "cy": "Dw i'n mynd i Rawson yfory.",
+   "en": "I'm going to Rawson tomorrow."
+  }
+ },
+ {
+  "id": "sp-cilomedr",
+  "day": 43,
+  "n": 20,
+  "cy": "cilomedr",
+  "en": "kilometre",
+  "pos": "noun",
+  "forms": [
+   "cilomedr",
+   "gilomedr",
+   "cilomedrau",
+   "o drelew"
+  ],
+  "note": "Plural: cilomedrau. Mae Rawson ugain cilomedr o Drelew = Rawson is 20 km from Trelew.",
+  "ex": {
+   "cy": "Mae Rawson ugain cilomedr o Drelew.",
+   "en": "Rawson is twenty kilometres from Trelew."
+  }
+ },
+ {
+  "id": "sp-dweud-wrtha-i",
+  "day": 43,
+  "n": 21,
+  "cy": "dweud wrtha i",
+  "en": "to tell me",
+  "pos": "phrase",
+  "forms": [
+   "dweud wrtha i",
+   "wrthot ti",
+   "wrtho fo",
+   "wrthi hi",
+   "wrthon ni",
+   "wrthoch chi",
+   "wrthyn nhw"
+  ],
+  "note": "wrth + person: wrtha i, wrthot ti, wrtho fo, wrthi hi, wrthon ni, wrthoch chi, wrthyn nhw.",
+  "ex": {
+   "cy": "Ti erioed wedi dweud wrtha i hynny.",
+   "en": "You've never told me that."
+  }
+ },
+ {
+  "id": "sp-dw-i-ddim-yn-cofio-taswn-i",
+  "day": 43,
+  "n": 22,
+  "cy": "dw i ddim yn cofio taswn i",
+  "en": "I don't remember if I",
+  "pos": "phrase",
+  "forms": [
+   "dw i ddim yn cofio taswn i",
+   "tasai fo",
+   "tasen ni",
+   "tasech chi",
+   "tasen nhw"
+  ],
+  "note": "taswn i = if I (had). taset ti, tasai fo / hi, tasen ni, tasech chi, tasen nhw.",
+  "ex": {
+   "cy": "Dw i ddim yn cofio taswn i wedi dweud hwn.",
+   "en": "I don't remember if I said this."
+  }
+ },
+ {
+  "id": "sp-dad",
+  "day": 43,
+  "n": 23,
+  "cy": "dad",
+  "en": "dad",
+  "pos": "noun",
+  "forms": [
+   "dad",
+   "nhad",
+   "dy dad"
+  ],
+  "note": "Spoken for tad: fy nhad i, dy dad di.",
+  "ex": {
+   "cy": "Dydy dy dad di ddim yn siarad Saesneg.",
+   "en": "Your dad doesn't speak English."
+  }
+ },
+ {
   "id": "sp-holi",
   "day": 44,
   "n": 1,
@@ -18852,6 +19880,24 @@
   }
  },
  {
+  "id": "sp-am-y-ddinas",
+  "day": 44,
+  "n": 12,
+  "cy": "am y ddinas",
+  "en": "about the city",
+  "pos": "phrase",
+  "forms": [
+   "am y ddinas",
+   "y ddinas",
+   "ddinas"
+  ],
+  "note": "dinas is feminine, so soft mutation after y: y ddinas.",
+  "ex": {
+   "cy": "Dw i'n meddwl bod y ddinas yn dda.",
+   "en": "I think the city is good."
+  }
+ },
+ {
   "id": "sp-ymfudo",
   "day": 45,
   "n": 1,
@@ -19023,6 +20069,23 @@
   "ex": {
    "cy": "Mae Sbaeneg yn dod o Sbaen.",
    "en": "Spanish comes from Spain."
+  }
+ },
+ {
+  "id": "sp-gwas",
+  "day": 45,
+  "n": 12,
+  "cy": "gwas",
+  "en": "lad, farm hand",
+  "pos": "noun",
+  "forms": [
+   "gwas",
+   "gweision"
+  ],
+  "note": "bachgen is the usual word for boy; gwas is the old word for a farm hand.",
+  "ex": {
+   "cy": "Mae'r gwas yn gweithio yn y capel.",
+   "en": "The lad works in the chapel."
   }
  }
 ]

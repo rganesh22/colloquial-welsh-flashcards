@@ -5045,6 +5045,22 @@
    {
     "cy": "Oes gen ti gwestiwn?",
     "en": "Do you have a question?"
+   },
+   {
+    "cy": "Bydda i yn yr Ariannin ar y trydydd o Ionawr.",
+    "en": "I'll be in Argentina on the third of January."
+   },
+   {
+    "cy": "Mae'r chweched capel yn fawr.",
+    "en": "The sixth chapel is big."
+   },
+   {
+    "cy": "Mae deg o bobl yma, mwy neu lai.",
+    "en": "There are ten people here, more or less."
+   },
+   {
+    "cy": "Dyma fy ffrind i, Mirta.",
+    "en": "This is my friend, Mirta."
    }
   ],
   "story": {
@@ -5136,18 +5152,18 @@
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Dan ni'n yfed te.",
-    "en": "We're drinking tea."
+    "cy": "Dach chi'n dod o Gymru?",
+    "en": "Do you come from Wales? (formal)"
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Dydy hi ddim yn gweithio heddiw.",
-    "en": "She isn't working today."
+    "cy": "Dan ni ddim yn bwyta cacen.",
+    "en": "We aren't eating cake."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Dach chi'n siarad Cymraeg adra?",
-    "en": "Do you speak Welsh at home?"
+    "cy": "Dw i isio siarad efo pawb.",
+    "en": "I want to talk with everyone."
    }
   ]
  },
@@ -5281,6 +5297,18 @@
    {
     "cy": "Gallai bob dydd fod yn brysur.",
     "en": "Every day could be busy."
+   },
+   {
+    "cy": "Mae'r degfed tŷ yn newydd.",
+    "en": "The tenth house is new."
+   },
+   {
+    "cy": "Mae tua ugain o bobl yma.",
+    "en": "There are about twenty people here."
+   },
+   {
+    "cy": "Dan ni'n siarad Sbaeneg adre.",
+    "en": "We speak Spanish at home."
    }
   ],
   "story": {
@@ -5372,18 +5400,18 @@
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Aethoch chi i'r ysgol?",
-    "en": "Did you (pl.) go to the school?"
+    "cy": "Aethon nhw i'r capel ddydd Sul.",
+    "en": "They went to the chapel on Sunday."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Daethon ni ar y bws.",
-    "en": "We came on the bus."
+    "cy": "Daethon nhw i'r tŷ te.",
+    "en": "They came to the tea house."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Des i yma i gwrdd â phobl sy'n siarad Cymraeg.",
-    "en": "I came here to meet people who speak Welsh."
+    "cy": "Dw i wedi deall tipyn bach.",
+    "en": "I understood a little."
    }
   ]
  },
@@ -5525,6 +5553,22 @@
    {
     "cy": "Dyna pam dw i yma.",
     "en": "That's why I'm here."
+   },
+   {
+    "cy": "Dw i'n ychwanegu un gair newydd bob dydd.",
+    "en": "I add one new word every day."
+   },
+   {
+    "cy": "Mae'r plentyn yn chwech oed.",
+    "en": "The child is six years old."
+   },
+   {
+    "cy": "Mae fy nheulu i'n byw yn Nhrelew.",
+    "en": "My family lives in Trelew."
+   },
+   {
+    "cy": "Dydy dy deulu di ddim yn siarad Saesneg.",
+    "en": "Your family doesn't speak English."
    }
   ],
   "story": {
@@ -5616,18 +5660,18 @@
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Wnes i weithio yn y siop.",
-    "en": "I worked in the shop."
+    "cy": "Be wnest ti ddoe?",
+    "en": "What did you do yesterday?"
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Welon ni'r capel.",
-    "en": "We saw the chapel."
+    "cy": "Ches i ddim amser.",
+    "en": "I didn't have time."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Diddorol iawn!",
-    "en": "Very interesting!"
+    "cy": "Dw i'n meddwl bod ei straeon o'n dda.",
+    "en": "I think his stories are good."
    }
   ]
  },
@@ -5699,6 +5743,10 @@
     "en": "Do you speak English?"
    },
    {
+    "cy": "Mae deg o bobl yma, mwy neu lai.",
+    "en": "There are ten people here, more or less."
+   },
+   {
     "cy": "Es i i'r siop ddoe.",
     "en": "I went to the shop yesterday."
    },
@@ -5737,6 +5785,10 @@
    {
     "cy": "Be ydy'r gwahaniaeth rhwng te a choffi?",
     "en": "What's the difference between tea and coffee?"
+   },
+   {
+    "cy": "Mae'r plentyn yn chwech oed.",
+    "en": "The child is six years old."
    }
   ],
   "story": {
@@ -5832,18 +5884,18 @@
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Dach chi'n siarad Cymraeg adra?",
-    "en": "Do you speak Welsh at home?"
+    "cy": "Dach chi'n siarad Saesneg?",
+    "en": "Do you speak English?"
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Aethoch chi i'r ysgol?",
-    "en": "Did you (pl.) go to the school?"
+    "cy": "Daethon ni ar y bws.",
+    "en": "We came on the bus."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Dw i'n arfer yfed te yn y bore.",
-    "en": "I usually drink tea in the morning."
+    "cy": "Cawson nhw fara a chaws.",
+    "en": "They had bread and cheese."
    }
   ]
  },
@@ -5973,6 +6025,22 @@
    {
     "cy": "Hwyl am y tro, wela i chi!",
     "en": "Goodbye for now, see you!"
+   },
+   {
+    "cy": "Mae gan bawb gwestiwn.",
+    "en": "Everyone has a question."
+   },
+   {
+    "cy": "Sgen i ddim amser heddiw.",
+    "en": "I don't have time today."
+   },
+   {
+    "cy": "Sbaeneg ydy fy iaith frodorol i.",
+    "en": "Spanish is my native language."
+   },
+   {
+    "cy": "Mae llawer o bobl yma.",
+    "en": "Many people are here."
    }
   ],
   "story": {
@@ -6068,18 +6136,18 @@
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Fyddwch chi yma?",
-    "en": "Will you (pl.) be here?"
+    "cy": "Byddan nhw yn y tŷ te am bump.",
+    "en": "They'll be in the tea house at five."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Oeddet ti yn Gaiman?",
-    "en": "Were you in Gaiman?"
+    "cy": "Oedden ni yn y capel.",
+    "en": "We were at the chapel."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Oedd hi'n oer ddoe.",
-    "en": "It was cold yesterday."
+    "cy": "Pob lwc!",
+    "en": "Good luck!"
    }
   ]
  },
@@ -6201,6 +6269,22 @@
    {
     "cy": "Lle mae fy ffôn symudol i?",
     "en": "Where is my mobile phone?"
+   },
+   {
+    "cy": "Mae Cymraeg yn anoddach na Sbaeneg.",
+    "en": "Welsh is harder than Spanish."
+   },
+   {
+    "cy": "Mae'r gair yma'n hawddach.",
+    "en": "This word is easier."
+   },
+   {
+    "cy": "Mae fy Sbaeneg i'n well na fy Saesneg i.",
+    "en": "My Spanish is better than my English."
+   },
+   {
+    "cy": "Dw i'n gwrando ar fy ffrind i.",
+    "en": "I listen to my friend."
    }
   ],
   "story": {
@@ -6292,18 +6376,18 @@
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Basech chi'n hoffi cacen?",
-    "en": "Would you (pl.) like cake?"
+    "cy": "Basen nhw'n hoffi dysgu Cymraeg.",
+    "en": "They'd like to learn Welsh."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "All o siarad Cymraeg.",
-    "en": "He can speak Welsh."
+    "cy": "Allwch chi aros?",
+    "en": "Can you (pl.) wait?"
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Allwch chi ddeud o eto?",
-    "en": "Can you say it again?"
+    "cy": "Fasech chi'n hoffi mynd?",
+    "en": "Would you like to go?"
    }
   ]
  },
@@ -6421,6 +6505,22 @@
    {
     "cy": "Mae pawb yn glên iawn.",
     "en": "Everyone is very kind."
+   },
+   {
+    "cy": "Af i i Gaiman yfory.",
+    "en": "I'll go to Gaiman tomorrow."
+   },
+   {
+    "cy": "Caf i de yfory.",
+    "en": "I'll have tea tomorrow."
+   },
+   {
+    "cy": "Ais i i'r capel ddoe.",
+    "en": "I went to the chapel yesterday."
+   },
+   {
+    "cy": "Cafodd yr iaith ei siarad yn y Wladfa.",
+    "en": "The language was spoken in Y Wladfa."
    }
   ],
   "story": {
@@ -6516,18 +6616,18 @@
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Mae gynnon ni amser.",
-    "en": "We have time."
+    "cy": "Oes gynnoch chi gwestiwn?",
+    "en": "Do you (pl.) have a question?"
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Ydy o i ti?",
-    "en": "Is it for you?"
+    "cy": "Mae'r te iddi hi.",
+    "en": "The tea is for her."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Ydy o i chi?",
-    "en": "Is it for you (pl.)?"
+    "cy": "Wyt ti efo ni?",
+    "en": "Are you with us?"
    }
   ]
  },
@@ -6641,6 +6741,14 @@
    {
     "cy": "Dw i ddim yn deall hyn.",
     "en": "I don't understand this."
+   },
+   {
+    "cy": "Cafodd y bwyd ei fwyta gan y bachgen.",
+    "en": "The food was eaten by the boy."
+   },
+   {
+    "cy": "Dan ni'n mynd trwy'r dref.",
+    "en": "We're going through the town."
    }
   ],
   "story": {
@@ -6849,6 +6957,22 @@
    {
     "cy": "Be dach chi'n hoffi am y Wladfa?",
     "en": "What do you like about Y Wladfa?"
+   },
+   {
+    "cy": "Mae fy ffrind i'n byw ym Mrasil.",
+    "en": "My friend lives in Brazil."
+   },
+   {
+    "cy": "Dw i'n aros ym Mhatagonia.",
+    "en": "I'm staying in Patagonia."
+   },
+   {
+    "cy": "Mae fy mam i'n byw yng Nghymru.",
+    "en": "My mum lives in Wales."
+   },
+   {
+    "cy": "Mae fy nheulu i'n byw yng ngogledd Cymru.",
+    "en": "My family lives in north Wales."
    }
   ],
   "story": {
@@ -6944,18 +7068,18 @@
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Mae hi'n yfed te heddiw.",
-    "en": "Today she's drinking tea."
+    "cy": "Bydd hi'n cael cacen yfory.",
+    "en": "Tomorrow she'll have cake."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Byddwn ni yn y tŷ te yfory.",
-    "en": "Tomorrow we'll be in the tea house."
+    "cy": "Byddan nhw'n dod eto wythnos nesa.",
+    "en": "Next week they'll come again."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Wyt ti'n gweithio heddiw?",
-    "en": "Are you working today?"
+    "cy": "Be dach chi'n hoffi am y Wladfa?",
+    "en": "What do you like about Y Wladfa?"
    }
   ]
  },
@@ -7061,6 +7185,14 @@
    {
     "cy": "Lle mae dy dŷ di?",
     "en": "Where is your house?"
+   },
+   {
+    "cy": "Dyma fy nghwestiwn i.",
+    "en": "Here is my question."
+   },
+   {
+    "cy": "Dw i ddim yn siarad Portiwgaleg.",
+    "en": "I don't speak Portuguese."
    }
   ],
   "story": {
@@ -7287,6 +7419,10 @@
     "en": "Would you like to go?"
    },
    {
+    "cy": "Mae'r gair yma'n hawddach.",
+    "en": "This word is easier."
+   },
+   {
     "cy": "Mae gen i gath.",
     "en": "I have a cat."
    },
@@ -7301,6 +7437,10 @@
    {
     "cy": "Wyt ti efo ni?",
     "en": "Are you with us?"
+   },
+   {
+    "cy": "Ais i i'r capel ddoe.",
+    "en": "I went to the chapel yesterday."
    },
    {
     "cy": "Dw i'n dy weld di.",
@@ -7441,13 +7581,13 @@
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Wyt ti efo ni?",
-    "en": "Are you with us?"
+    "cy": "Mae'r te iddi hi.",
+    "en": "The tea is for her."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Bydd hi'n cael cacen yfory.",
-    "en": "Tomorrow she'll have cake."
+    "cy": "Mae o'n anodd ond dw i'n ei garu o.",
+    "en": "It's hard but I love it."
    }
   ]
  },
@@ -7541,6 +7681,14 @@
    {
     "cy": "Bydda i yma am hanner awr wedi chwech.",
     "en": "I'll be here at half past six."
+   },
+   {
+    "cy": "Mae Rawson ugain cilomedr o Drelew.",
+    "en": "Rawson is twenty kilometres from Trelew."
+   },
+   {
+    "cy": "Ti erioed wedi dweud wrtha i hynny.",
+    "en": "You've never told me that."
    }
   ],
   "story": {
@@ -7636,18 +7784,18 @@
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Mae hi'n chwarter i chwech.",
-    "en": "It's quarter to six."
+    "cy": "Mae hi'n un ar ddeg o'r gloch.",
+    "en": "It's eleven o'clock."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Dw i'n mynd ddydd Llun.",
-    "en": "I'm going on Monday."
+    "cy": "Faint ydy'r te?",
+    "en": "How much is the tea?"
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Mae o'n ugain peso.",
-    "en": "It's twenty pesos."
+    "cy": "Dw i'n byw yma ym mis Ionawr a mis Chwefror.",
+    "en": "I live here in January and February."
    }
   ]
  },
@@ -7749,6 +7897,10 @@
    {
     "cy": "Ers pryd dach chi'n byw yma?",
     "en": "How long have you lived here?"
+   },
+   {
+    "cy": "Dw i'n meddwl bod y ddinas yn dda.",
+    "en": "I think the city is good."
    }
   ],
   "story": {
