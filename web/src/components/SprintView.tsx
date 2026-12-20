@@ -25,6 +25,7 @@ import {
   type SprintState,
 } from '../lib/sprint'
 import { playWelshSequence, speakWelsh } from '../lib/tts'
+import { VideoKit } from './VideoKit'
 import type { DirectionMode, ProgressMap } from '../lib/types'
 
 const STEPS: { id: SprintBlock; cy: string; en: string; minutes: number }[] = [
@@ -44,6 +45,8 @@ interface Props {
   onWords: (day: number, ids: string[]) => void
   /** Reviews only (catch-up days, or once the day's words are in). */
   onReview: (day: number) => void
+  /** Open your story (intro and expected questions). */
+  onStory: () => void
 }
 
 /**
@@ -53,7 +56,7 @@ export function SprintView(props: Props) {
   const { state, onState, progress, direction } = props
   const current = currentSprintDay(state, progress, direction)
   const [viewDay, setViewDay] = useState(current)
-  const [open, setOpen] = useState<SprintBlock | 'lists' | null>(null)
+  const [open, setOpen] = useState<SprintBlock | 'lists' | 'kit' | null>(null)
   const content = sprintDay(viewDay)
   const apiKey = getApiKey(props.apiKeyStored)
 
@@ -87,6 +90,9 @@ export function SprintView(props: Props) {
         }}
       />
     )
+  }
+  if (open === 'kit') {
+    return <VideoKit apiKeyStored={props.apiKeyStored} onBack={() => setOpen(null)} onStory={props.onStory} />
   }
   if (open === 'pattern') {
     return (
@@ -209,6 +215,9 @@ export function SprintView(props: Props) {
         isDone={(d) => dayDone(state, d, progress, direction)}
         onPick={setViewDay}
       />
+      <button type="button" className="secondary-btn sprint-lists-btn" onClick={() => setOpen('kit')}>
+        Video kit: what to say, ask and do on camera
+      </button>
       <button type="button" className="secondary-btn sprint-lists-btn" onClick={() => setOpen('lists')}>
         All words, grammar and videos
       </button>

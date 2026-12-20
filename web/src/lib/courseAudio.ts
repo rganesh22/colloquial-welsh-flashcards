@@ -7,6 +7,7 @@ import { EXPECTED_QUESTIONS } from '../data/trip/story'
 import { PATAGONIA_LESSONS } from './lessons'
 import { B1_CORE_UNITS } from './grammar'
 import { SPRINT_DAY_CONTENT, SPRINT_WORDS } from './sprint'
+import { KIT_DIALOGUES, kitWelsh } from '../data/sprint/kit'
 import { TTS_VOICES, type WelshLine } from './tts'
 
 /** A voice per dialogue character, so you get used to more than one speaker. */
@@ -80,5 +81,8 @@ export function courseAudioLines(): WelshLine[] {
     for (const l of d.story.lines) add(l.cy)
     for (const sp of d.speak) add(sp.cy)
   }
+  // The video kit: its lines, and its conversations in each speaker's voice.
+  for (const t of kitWelsh()) add(t)
+  for (const d of KIT_DIALOGUES) for (const l of d.lines) lines.push(lineVoice(l))
   return lines
 }

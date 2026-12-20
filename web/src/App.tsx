@@ -140,6 +140,8 @@ export default function App() {
   const [view, setView] = useState<AppView>({ name: 'sprint' })
   /** Set while a conversation was opened from the sprint, so closing it goes back there. */
   const fromSprint = useRef(false)
+  /** Set while your story was opened from the sprint's video kit. */
+  const storyFromSprint = useRef(false)
   const moreRef = useRef<HTMLDetailsElement>(null)
   /** Sprint progress lives in the trip state, which syncs with your account. */
   function updateSprint(next: SprintState) {
@@ -270,6 +272,7 @@ export default function App() {
 
   function backTarget(v: AppView): AppView {
     if (v.name === 'trip-block' && fromSprint.current) return { name: 'sprint' }
+    if (v.name === 'story' && storyFromSprint.current) return { name: 'sprint' }
     if (v.name === 'trip-block' || v.name === 'story') return { name: 'trip' }
     if (v.name === 'study' && v.tripSession != null) return { name: 'trip' }
     if (v.name === 'study' && v.sprintDay != null) return { name: 'sprint' }
@@ -696,6 +699,10 @@ export default function App() {
                 sprintDay: day,
               })
             }}
+            onStory={() => {
+              storyFromSprint.current = true
+              setView({ name: 'story' })
+            }}
             onReview={(day) => {
               applySprintTargets()
               setView({
@@ -715,7 +722,10 @@ export default function App() {
             due={tripStats.due}
             onTrip={updateTrip}
             onLaunch={launchTrip}
-            onStory={() => setView({ name: 'story' })}
+            onStory={() => {
+              storyFromSprint.current = false
+              setView({ name: 'story' })
+            }}
             onAsk={openAsk}
           />
         )}
@@ -726,7 +736,10 @@ export default function App() {
             onProfile={(profile: IntroProfile) =>
               setTrip((t) => saveTrip({ ...t, profile }))
             }
-            onDone={() => setView({ name: 'trip' })}
+            onDone={() => {
+              setView(storyFromSprint.current ? { name: 'sprint' } : { name: 'trip' })
+              storyFromSprint.current = false
+            }}
           />
         )}
         {view.name === 'trip-block' && (

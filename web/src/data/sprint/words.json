@@ -20475,6 +20475,72 @@
   }
  },
  {
+  "id": "sp-deufis",
+  "day": 43,
+  "n": 24,
+  "cy": "deufis",
+  "en": "two months",
+  "pos": "noun",
+  "forms": [
+   "deufis",
+   "ddeufis",
+   "dau fis"
+  ],
+  "note": "dau fis; ers deufis = for two months.",
+  "ex": {
+   "cy": "Dw i'n dysgu Cymraeg ers deufis.",
+   "en": "I've been learning Welsh for two months."
+  }
+ },
+ {
+  "id": "sp-wel",
+  "day": 43,
+  "n": 25,
+  "cy": "wel",
+  "en": "well (also a filler while you think)",
+  "pos": "interjection",
+  "forms": [
+   "wel",
+   "wel wel"
+  ],
+  "note": "Wel, … = Well, ….",
+  "ex": {
+   "cy": "Wel, dw i ddim yn gwybod.",
+   "en": "Well, I don't know."
+  }
+ },
+ {
+  "id": "sp-ystyr",
+  "day": 43,
+  "n": 26,
+  "cy": "ystyr",
+  "en": "meaning",
+  "pos": "noun",
+  "forms": [
+   "ystyr"
+  ],
+  "note": "yn golygu = means; ystyr = the meaning.",
+  "ex": {
+   "cy": "Be ydy ystyr y gair yma?",
+   "en": "What is the meaning of this word?"
+  }
+ },
+ {
+  "id": "sp-nerfus",
+  "day": 43,
+  "n": 27,
+  "cy": "nerfus",
+  "en": "nervous",
+  "pos": "adjective",
+  "forms": [
+   "nerfus"
+  ],
+  "ex": {
+   "cy": "Dw i'n nerfus iawn heddiw.",
+   "en": "I'm very nervous today."
+  }
+ },
+ {
   "id": "sp-holi",
   "day": 44,
   "n": 1,
@@ -20671,9 +20737,126 @@
   }
  },
  {
-  "id": "sp-gwaharddedig",
+  "id": "sp-anhygoel",
   "day": 44,
   "n": 13,
+  "cy": "anhygoel",
+  "en": "amazing, incredible",
+  "pos": "adjective",
+  "forms": [
+   "anhygoel"
+  ],
+  "ex": {
+   "cy": "Mae hynny'n anhygoel!",
+   "en": "That is amazing!"
+  }
+ },
+ {
+  "id": "sp-bendigedig",
+  "day": 44,
+  "n": 14,
+  "cy": "bendigedig",
+  "en": "wonderful",
+  "pos": "adjective",
+  "forms": [
+   "bendigedig",
+   "fendigedig"
+  ],
+  "note": "Also: gwych, hyfryd. After yn: yn fendigedig.",
+  "ex": {
+   "cy": "Mae'r deisen yn fendigedig.",
+   "en": "The cake is wonderful."
+  }
+ },
+ {
+  "id": "sp-chwarae-teg",
+  "day": 44,
+  "n": 15,
+  "cy": "chwarae teg",
+  "en": "fair play, good for you",
+  "pos": "phrase",
+  "forms": [
+   "chwarae teg",
+   "teg",
+   "chwarae teg i chi"
+  ],
+  "note": "Chwarae teg i chi! = Good for you! A very common reaction.",
+  "ex": {
+   "cy": "Chwarae teg i chi!",
+   "en": "Good for you!"
+  }
+ },
+ {
+  "id": "sp-siaradwch",
+  "day": 44,
+  "n": 16,
+  "cy": "siaradwch",
+  "en": "speak! (you, pl.)",
+  "pos": "verb-form",
+  "forms": [
+   "siaradwch",
+   "siarada"
+  ],
+  "note": "The “you” command: siaradwch, dewch, eisteddwch, pasiwch, trowch. To a friend: siarada.",
+  "ex": {
+   "cy": "Siaradwch yn araf, os gwelwch yn dda.",
+   "en": "Speak slowly, please."
+  }
+ },
+ {
+  "id": "sp-cyngor",
+  "day": 44,
+  "n": 17,
+  "cy": "cyngor",
+  "en": "advice",
+  "pos": "noun",
+  "forms": [
+   "cyngor",
+   "gyngor"
+  ],
+  "ex": {
+   "cy": "Oes gynnoch chi gyngor i fi?",
+   "en": "Do you have any advice for me?"
+  }
+ },
+ {
+  "id": "sp-ydyn",
+  "day": 44,
+  "n": 18,
+  "cy": "ydyn",
+  "en": "yes, they do / yes, we are",
+  "pos": "verb-form",
+  "forms": [
+   "ydyn",
+   "nac ydyn"
+  ],
+  "note": "Answers to maen nhw and dan ni questions: Ydyn. No: Nac ydyn.",
+  "ex": {
+   "cy": "Ydyn, maen nhw'n siarad Cymraeg.",
+   "en": "Yes, they speak Welsh."
+  }
+ },
+ {
+  "id": "sp-tydi",
+  "day": 44,
+  "n": 19,
+  "cy": "tydi",
+  "en": "isn't it",
+  "pos": "phrase",
+  "forms": [
+   "tydi",
+   "tydi hi"
+  ],
+  "note": "A tag at the end: Mae'n braf, tydi?",
+  "ex": {
+   "cy": "Mae'n braf yma, tydi?",
+   "en": "It's lovely here, isn't it?"
+  }
+ },
+ {
+  "id": "sp-gwaharddedig",
+  "day": 44,
+  "n": 20,
   "cy": "gwaharddedig",
   "en": "forbidden",
   "pos": "adjective",
@@ -20689,7 +20872,7 @@
  {
   "id": "sp-ar-wahardd",
   "day": 44,
-  "n": 14,
+  "n": 21,
   "cy": "ar wahardd",
   "en": "banned",
   "pos": "phrase",
@@ -20891,6 +21074,102 @@
   "ex": {
    "cy": "Mae'r gwas yn gweithio yn y capel.",
    "en": "The lad works in the chapel."
+  }
+ },
+ {
+  "id": "sp-eisteddwch",
+  "day": 45,
+  "n": 13,
+  "cy": "eisteddwch",
+  "en": "sit down! (you, pl.)",
+  "pos": "verb-form",
+  "forms": [
+   "eisteddwch"
+  ],
+  "note": "eistedd = to sit.",
+  "ex": {
+   "cy": "Eisteddwch, os gwelwch yn dda.",
+   "en": "Sit down, please."
+  }
+ },
+ {
+  "id": "sp-pasiwch",
+  "day": 45,
+  "n": 14,
+  "cy": "pasiwch",
+  "en": "pass! (you, pl.)",
+  "pos": "verb-form",
+  "forms": [
+   "pasiwch"
+  ],
+  "note": "pasio = to pass.",
+  "ex": {
+   "cy": "Pasiwch y te, os gwelwch yn dda.",
+   "en": "Pass the tea, please."
+  }
+ },
+ {
+  "id": "sp-trowch",
+  "day": 45,
+  "n": 15,
+  "cy": "trowch",
+  "en": "turn! (you, pl.)",
+  "pos": "verb-form",
+  "forms": [
+   "trowch"
+  ],
+  "note": "Directions: trowch i'r chwith (left), trowch i'r dde (right).",
+  "ex": {
+   "cy": "Trowch i'r chwith wrth y capel.",
+   "en": "Turn left at the chapel."
+  }
+ },
+ {
+  "id": "sp-sgwar",
+  "day": 45,
+  "n": 16,
+  "cy": "sgwâr",
+  "en": "square",
+  "pos": "noun",
+  "forms": [
+   "sgwâr",
+   "sgwar"
+  ],
+  "ex": {
+   "cy": "Mae'r capel wrth y sgwâr.",
+   "en": "The chapel is by the square."
+  }
+ },
+ {
+  "id": "sp-gwyntog",
+  "day": 45,
+  "n": 17,
+  "cy": "gwyntog",
+  "en": "windy",
+  "pos": "adjective",
+  "forms": [
+   "gwyntog",
+   "wyntog"
+  ],
+  "ex": {
+   "cy": "Mae hi'n wyntog heddiw.",
+   "en": "It's windy today."
+  }
+ },
+ {
+  "id": "sp-cryf",
+  "day": 45,
+  "n": 18,
+  "cy": "cryf",
+  "en": "strong",
+  "pos": "adjective",
+  "forms": [
+   "cryf",
+   "gryf"
+  ],
+  "ex": {
+   "cy": "Mae'r gwynt yn gryf.",
+   "en": "The wind is strong."
   }
  }
 ]

@@ -554,3 +554,79 @@
   opacity: 0.85;
   margin-top: 0.1rem;
 }
+
+/* ---- Video kit ---- */
+.kit {
+  gap: 1rem;
+}
+
+.kit-quiz {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-start;
+  margin-top: 0.4rem;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.kit-block {
+  display: grid;
+  gap: 0.5rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--line);
+}
+
+.kit-beat {
+  display: grid;
+  gap: 0.4rem;
+  padding: 0.4rem 0;
+}
+
+.kit-beat > summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.kit-prompt {
+  font-size: 1rem;
+  color: var(--ink);
+}
+
+.kit-asks {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.kit-ask {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.kit-answers {
+  display: grid;
+  gap: 0.15rem;
+  padding-left: 1.4rem;
+  border-left: 2px solid var(--line);
+  margin-left: 1rem;
+}
+
+.kit-dialogues {
+  display: grid;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.kit-dialogues li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.kit-dlg-btns {
+  display: flex;
+  gap: 0.4rem;
+}
