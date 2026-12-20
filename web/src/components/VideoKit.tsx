@@ -10,7 +10,9 @@ import {
 } from '../data/sprint/kit'
 import { getApiKey } from '../lib/gemini'
 import { speakWelsh } from '../lib/tts'
+import type { IntroProfile } from '../lib/trip'
 import { DialogueView } from './DialogueView'
+import { MockInterview } from './MockInterview'
 
 /** Ready-made conversations from the Patagonia course that fit the sprint's words. */
 const COURSE_DIALOGUE_IDS = ['d1', 'd3', 'd4', 'd7', 'd8']
@@ -21,17 +23,23 @@ const COURSE_DIALOGUE_IDS = ['d1', 'd3', 'd4', 'd7', 'd8']
  */
 export function VideoKit({
   apiKeyStored,
+  profile,
   onBack,
   onStory,
 }: {
   apiKeyStored: string
+  profile: IntroProfile
   onBack: () => void
   onStory: () => void
 }) {
   const apiKey = getApiKey(apiKeyStored)
   const [quiz, setQuiz] = useState(false)
+  const [mock, setMock] = useState(false)
   const [open, setOpen] = useState<{ dialogue: Dialogue; mode: 'listen' | 'shadow' } | null>(null)
 
+  if (mock) {
+    return <MockInterview profile={profile} apiKeyStored={apiKeyStored} onBack={() => setMock(false)} />
+  }
   if (open) {
     return (
       <DialogueView
@@ -78,7 +86,18 @@ export function VideoKit({
       </div>
 
       <div className="kit-block">
-        <h3 className="sprint-sub">2 · The video, step by step</h3>
+        <h3 className="sprint-sub">2 · Mock interview</h3>
+        <p className="muted-line">
+          The real test: a pretend local asks you questions out loud, you answer, ask your own, and rescue yourself when it gets too
+          fast. Record yourself and compare with a model answer.
+        </p>
+        <button type="button" className="primary-btn" onClick={() => setMock(true)}>
+          Start a mock interview
+        </button>
+      </div>
+
+      <div className="kit-block">
+        <h3 className="sprint-sub">3 · The video, step by step</h3>
         {KIT_BEATS.map((b, i) => (
           <details key={b.id} className="kit-beat" open={i < 2}>
             <summary>
@@ -95,7 +114,7 @@ export function VideoKit({
       </div>
 
       <div className="kit-block">
-        <h3 className="sprint-sub">3 · Rehearse whole conversations</h3>
+        <h3 className="sprint-sub">4 · Rehearse whole conversations</h3>
         <p className="muted-line">
           Listen first without the text, then shadow them: play each line, say it back, and record yourself if you like. The first
           four are the video itself.
@@ -120,7 +139,7 @@ export function VideoKit({
       </div>
 
       <div className="kit-block">
-        <h3 className="sprint-sub">4 · Questions you ask them</h3>
+        <h3 className="sprint-sub">5 · Questions you ask them</h3>
         <p className="muted-line">
           Ask the question, then listen for an answer like these. You won’t catch every word, so aim for the gist and react.
         </p>
@@ -139,7 +158,7 @@ export function VideoKit({
       </div>
 
       <div className="kit-block">
-        <h3 className="sprint-sub">5 · Keep it going</h3>
+        <h3 className="sprint-sub">6 · Keep it going</h3>
         <p className="muted-line">Short reactions keep the other person talking while you think. Use them after every answer.</p>
         <div className="sprint-lines" key={String(quiz)}>
           {KIT_REACTIONS.map((l) => (
@@ -149,7 +168,7 @@ export function VideoKit({
       </div>
 
       <div className="kit-block">
-        <h3 className="sprint-sub">6 · When you’re lost</h3>
+        <h3 className="sprint-sub">7 · When you’re lost</h3>
         <p className="muted-line">Say these without shame. Asking for help is part of the video, and people love helping a learner.</p>
         <div className="sprint-lines" key={String(quiz)}>
           {KIT_RESCUE.map((l) => (

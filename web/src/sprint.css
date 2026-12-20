@@ -630,3 +630,55 @@
   display: flex;
   gap: 0.4rem;
 }
+
+/* ---- Mock interview ---- */
+.mock-card {
+  display: grid;
+  gap: 0.7rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--panel-solid);
+}
+
+.mock-label {
+  margin: 0;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.mock-prompt {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.mock-heard {
+  display: grid;
+  gap: 0.1rem;
+  margin: 0;
+}
+
+.mock-heard .cy {
+  font-size: 1.15rem;
+}
+
+.mock-row,
+.mock-lengths,
+.mock-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.mock-review {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.primary-btn.recording {
+  background: #b3402f;
+  border-color: #b3402f;
+}

@@ -699,6 +699,7 @@ export default function App() {
                 sprintDay: day,
               })
             }}
+            profile={trip.profile}
             onStory={() => {
               storyFromSprint.current = true
               setView({ name: 'story' })

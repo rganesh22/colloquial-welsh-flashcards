@@ -26,6 +26,7 @@ import {
 } from '../lib/sprint'
 import { playWelshSequence, speakWelsh } from '../lib/tts'
 import { VideoKit } from './VideoKit'
+import type { IntroProfile } from '../lib/trip'
 import type { DirectionMode, ProgressMap } from '../lib/types'
 
 const STEPS: { id: SprintBlock; cy: string; en: string; minutes: number }[] = [
@@ -47,6 +48,7 @@ interface Props {
   onReview: (day: number) => void
   /** Open your story (intro and expected questions). */
   onStory: () => void
+  profile: IntroProfile
 }
 
 /**
@@ -92,7 +94,7 @@ export function SprintView(props: Props) {
     )
   }
   if (open === 'kit') {
-    return <VideoKit apiKeyStored={props.apiKeyStored} onBack={() => setOpen(null)} onStory={props.onStory} />
+    return <VideoKit apiKeyStored={props.apiKeyStored} profile={props.profile} onBack={() => setOpen(null)} onStory={props.onStory} />
   }
   if (open === 'pattern') {
     return (

@@ -7,7 +7,7 @@ import { EXPECTED_QUESTIONS } from '../data/trip/story'
 import { PATAGONIA_LESSONS } from './lessons'
 import { B1_CORE_UNITS } from './grammar'
 import { SPRINT_DAY_CONTENT, SPRINT_WORDS } from './sprint'
-import { KIT_DIALOGUES, kitWelsh } from '../data/sprint/kit'
+import { KIT_ASKS, KIT_DIALOGUES, kitWelsh } from '../data/sprint/kit'
 import { TTS_VOICES, type WelshLine } from './tts'
 
 /** A voice per dialogue character, so you get used to more than one speaker. */
@@ -84,5 +84,9 @@ export function courseAudioLines(): WelshLine[] {
   // The video kit: its lines, and its conversations in each speaker's voice.
   for (const t of kitWelsh()) add(t)
   for (const d of KIT_DIALOGUES) for (const l of d.lines) lines.push(lineVoice(l))
+  // The mock interview voices its questions and the local's replies as Elena or Ifor.
+  const interviewers: string[] = EXPECTED_QUESTIONS.map((q) => q.welsh)
+  for (const a of KIT_ASKS) for (const r of a.answers) interviewers.push(r.cy)
+  for (const welsh of interviewers) for (const who of ['Elena', 'Ifor']) lines.push(lineVoice({ who, welsh }))
   return lines
 }
