@@ -17533,6 +17533,74 @@
   }
  },
  {
+  "id": "sp-nadolig",
+  "day": 34,
+  "n": 24,
+  "cy": "Nadolig",
+  "en": "Christmas",
+  "pos": "noun",
+  "forms": [
+   "nadolig",
+   "nadolig",
+   "nadolig llawen"
+  ],
+  "note": "Nadolig llawen = Merry Christmas.",
+  "ex": {
+   "cy": "Mae'r Nadolig yn dod.",
+   "en": "Christmas is coming."
+  }
+ },
+ {
+  "id": "sp-sion-corn",
+  "day": 34,
+  "n": 25,
+  "cy": "Siôn Corn",
+  "en": "Father Christmas",
+  "pos": "noun",
+  "forms": [
+   "siôn corn",
+   "sion corn"
+  ],
+  "note": "Literally “John Horn”.",
+  "ex": {
+   "cy": "Mae Siôn Corn yn dod heno.",
+   "en": "Father Christmas is coming tonight."
+  }
+ },
+ {
+  "id": "sp-anrheg",
+  "day": 34,
+  "n": 26,
+  "cy": "anrheg",
+  "en": "gift, present",
+  "pos": "noun",
+  "forms": [
+   "anrheg",
+   "anrheg i ti"
+  ],
+  "note": "Plural: anrhegion.",
+  "ex": {
+   "cy": "Mae gen i anrheg i ti.",
+   "en": "I have a present for you."
+  }
+ },
+ {
+  "id": "sp-anrhegion",
+  "day": 34,
+  "n": 27,
+  "cy": "anrhegion",
+  "en": "gifts, presents",
+  "pos": "noun",
+  "forms": [
+   "anrhegion",
+   "anrhegion i"
+  ],
+  "ex": {
+   "cy": "Mae llawer o anrhegion yma.",
+   "en": "There are lots of presents here."
+  }
+ },
+ {
   "id": "sp-byddi-di",
   "day": 36,
   "n": 1,
@@ -17860,6 +17928,143 @@
   "ex": {
    "cy": "Be ydy dy oedran di?",
    "en": "What is your age?"
+  }
+ },
+ {
+  "id": "sp-cadw",
+  "day": 36,
+  "n": 20,
+  "cy": "cadw",
+  "en": "to keep",
+  "pos": "verb",
+  "forms": [
+   "cadw",
+   "yn cadw",
+   "cadw'r"
+  ],
+  "ex": {
+   "cy": "Dw i'n cadw'r bwyd yma.",
+   "en": "I keep the food here."
+  }
+ },
+ {
+  "id": "sp-cadwn-heini",
+  "day": 36,
+  "n": 21,
+  "cy": "cadw'n heini",
+  "en": "keeping fit",
+  "pos": "phrase",
+  "forms": [
+   "cadw'n heini",
+   "heini",
+   "cadw yn heini"
+  ],
+  "note": "heini = fit, healthy, lively.",
+  "ex": {
+   "cy": "Dw i'n cadw'n heini bob dydd.",
+   "en": "I keep fit every day."
+  }
+ },
+ {
+  "id": "sp-lleoedd",
+  "day": 36,
+  "n": 22,
+  "cy": "lleoedd",
+  "en": "places",
+  "pos": "noun",
+  "forms": [
+   "lleoedd",
+   "leoedd"
+  ],
+  "note": "lle = place. Plural: lleoedd.",
+  "ex": {
+   "cy": "Mae llawer o leoedd yn y Wladfa.",
+   "en": "There are many places in Y Wladfa."
+  }
+ },
+ {
+  "id": "sp-llawer-o-le",
+  "day": 36,
+  "n": 23,
+  "cy": "llawer o le",
+  "en": "lots of room, a lot of space",
+  "pos": "phrase",
+  "forms": [
+   "llawer o le",
+   "le"
+  ],
+  "ex": {
+   "cy": "Mae llawer o le yn y tŷ.",
+   "en": "There is lots of room in the house."
+  }
+ },
+ {
+  "id": "sp-blaenoriaeth",
+  "day": 36,
+  "n": 24,
+  "cy": "blaenoriaeth",
+  "en": "priority",
+  "pos": "noun",
+  "forms": [
+   "blaenoriaeth",
+   "flaenoriaeth",
+   "blaenoriaethau"
+  ],
+  "note": "Plural: blaenoriaethau.",
+  "ex": {
+   "cy": "Cymraeg ydy fy mlaenoriaeth i.",
+   "en": "Welsh is my priority."
+  }
+ },
+ {
+  "id": "sp-fy-mlaenoriaeth",
+  "day": 36,
+  "n": 25,
+  "cy": "fy mlaenoriaeth",
+  "en": "my priority",
+  "pos": "phrase",
+  "forms": [
+   "fy mlaenoriaeth",
+   "mlaenoriaeth",
+   "fy mlaenoriaeth i"
+  ],
+  "note": "Nasal mutation after fy: b → m.",
+  "ex": {
+   "cy": "Fy mlaenoriaeth i ydy dysgu Cymraeg.",
+   "en": "My priority is learning Welsh."
+  }
+ },
+ {
+  "id": "sp-mis-yn-ol",
+  "day": 36,
+  "n": 26,
+  "cy": "mis yn ôl",
+  "en": "a month ago",
+  "pos": "phrase",
+  "forms": [
+   "mis yn ôl",
+   "fis yn ôl"
+  ],
+  "note": "Time + yn ôl = ago: wythnos yn ôl, blwyddyn yn ôl. Often softens: fis yn ôl.",
+  "ex": {
+   "cy": "Dechreuais i ddysgu Cymraeg fis yn ôl, mwy neu lai.",
+   "en": "I started learning Welsh a month ago, more or less."
+  }
+ },
+ {
+  "id": "sp-dy-help-di",
+  "day": 36,
+  "n": 27,
+  "cy": "dy help di",
+  "en": "your help",
+  "pos": "phrase",
+  "forms": [
+   "dy help di",
+   "dy help"
+  ],
+  "ex": {
+   "cy": "Diolch am dy help di.",
+   "en": "Thanks for your help."
   }
  },
  {
@@ -18219,6 +18424,127 @@
   }
  },
  {
+  "id": "sp-ieithoedd",
+  "day": 37,
+  "n": 22,
+  "cy": "ieithoedd",
+  "en": "languages",
+  "pos": "noun",
+  "forms": [
+   "ieithoedd",
+   "ieithoedd"
+  ],
+  "note": "iaith = language.",
+  "ex": {
+   "cy": "Mae llawer o ieithoedd yn yr Ariannin.",
+   "en": "There are many languages in Argentina."
+  }
+ },
+ {
+  "id": "sp-faint-o-ieithoedd",
+  "day": 37,
+  "n": 23,
+  "cy": "faint o ieithoedd",
+  "en": "how many languages",
+  "pos": "phrase",
+  "forms": [
+   "faint o ieithoedd",
+   "faint o ieithoedd gallet ti siarad"
+  ],
+  "ex": {
+   "cy": "Faint o ieithoedd gallet ti siarad?",
+   "en": "How many languages can you speak?"
+  }
+ },
+ {
+  "id": "sp-mi-alla-i",
+  "day": 37,
+  "n": 24,
+  "cy": "mi alla i",
+  "en": "I can",
+  "pos": "verb-form",
+  "forms": [
+   "mi alla i",
+   "alla i",
+   "mi alla i ddeall",
+   "alla i ddeall",
+   "mi alla i siarad"
+  ],
+  "note": "Then a soft mutation: mi alla i ddeall (not deall). Also: dw i'n gallu deall.",
+  "ex": {
+   "cy": "Mi alla i siarad Cymraeg a Sbaeneg.",
+   "en": "I can speak Welsh and Spanish."
+  }
+ },
+ {
+  "id": "sp-mae-neu-ydy",
+  "day": 37,
+  "n": 25,
+  "cy": "mae neu ydy",
+  "en": "mae OR ydy, not both",
+  "pos": "phrase",
+  "forms": [
+   "mae neu ydy",
+   "bod mae"
+  ],
+  "note": "Both are “to be”, so one sentence takes only one. Learners wrongly say “bod mae”: say “bod Mirta’n hapus”.",
+  "ex": {
+   "cy": "Dw i'n meddwl bod Mirta'n hapus.",
+   "en": "I think Mirta is happy."
+  }
+ },
+ {
+  "id": "sp-don-i-ddim",
+  "day": 37,
+  "n": 26,
+  "cy": "do'n i ddim",
+  "en": "I was not",
+  "pos": "verb-form",
+  "forms": [
+   "do'n i ddim",
+   "doedd o ddim",
+   "do'n i ddim yn deall"
+  ],
+  "note": "Do'n i ddim yn deall = I didn't understand. Also: wnes i ddim.",
+  "ex": {
+   "cy": "Do'n i ddim yn deall hynny.",
+   "en": "I didn't understand that."
+  }
+ },
+ {
+  "id": "sp-yn-rhugl",
+  "day": 37,
+  "n": 27,
+  "cy": "yn rhugl",
+  "en": "fluently",
+  "pos": "phrase",
+  "forms": [
+   "yn rhugl",
+   "rhugl"
+  ],
+  "note": "rhugl = fluent.",
+  "ex": {
+   "cy": "Dw i ddim yn siarad Cymraeg yn rhugl eto.",
+   "en": "I don't speak Welsh fluently yet."
+  }
+ },
+ {
+  "id": "sp-gallet-ti-siarad-yn-arafach",
+  "day": 37,
+  "n": 28,
+  "cy": "gallet ti siarad yn arafach",
+  "en": "could you speak slower",
+  "pos": "phrase",
+  "forms": [
+   "gallet ti siarad yn arafach",
+   "gallet ti siarad yn arafach"
+  ],
+  "ex": {
+   "cy": "Gallet ti siarad yn arafach?",
+   "en": "Could you speak slower?"
+  }
+ },
+ {
   "id": "sp-i-ni",
   "day": 38,
   "n": 1,
@@ -18460,6 +18786,140 @@
   "ex": {
    "cy": "Cafodd yr iaith ei siarad yn y Wladfa.",
    "en": "The language was spoken in Y Wladfa."
+  }
+ },
+ {
+  "id": "sp-ffurflen",
+  "day": 38,
+  "n": 15,
+  "cy": "ffurflen",
+  "en": "form",
+  "pos": "noun",
+  "forms": [
+   "ffurflen",
+   "ffurflenni"
+  ],
+  "note": "Plural: ffurflenni.",
+  "ex": {
+   "cy": "Mae'r ffurflen yn fawr.",
+   "en": "The form is big."
+  }
+ },
+ {
+  "id": "sp-ysgrifennol",
+  "day": 38,
+  "n": 16,
+  "cy": "ysgrifennol",
+  "en": "written",
+  "pos": "adjective",
+  "forms": [
+   "ysgrifennol",
+   "y ffurflen ysgrifennol"
+  ],
+  "note": "y ffurflen ysgrifennol = the written form.",
+  "ex": {
+   "cy": "Mae Cymraeg ysgrifennol yn wahanol.",
+   "en": "Written Welsh is different."
+  }
+ },
+ {
+  "id": "sp-ystyried",
+  "day": 38,
+  "n": 17,
+  "cy": "ystyried",
+  "en": "to consider",
+  "pos": "verb",
+  "forms": [
+   "ystyried",
+   "yn ystyried"
+  ],
+  "ex": {
+   "cy": "Dw i'n ystyried mynd i Gaiman.",
+   "en": "I'm considering going to Gaiman."
+  }
+ },
+ {
+  "id": "sp-yn-golygu",
+  "day": 38,
+  "n": 18,
+  "cy": "yn golygu",
+  "en": "means",
+  "pos": "phrase",
+  "forms": [
+   "yn golygu"
+  ],
+  "note": "golygu = to mean.",
+  "ex": {
+   "cy": "Be mae'r gair yma'n golygu?",
+   "en": "What does this word mean?"
+  }
+ },
+ {
+  "id": "sp-nos-galan",
+  "day": 38,
+  "n": 19,
+  "cy": "Nos Galan",
+  "en": "New Year's Eve",
+  "pos": "noun",
+  "forms": [
+   "nos galan",
+   "nos galan"
+  ],
+  "note": "Nos = night, Calan = the first of the month.",
+  "ex": {
+   "cy": "Dan ni'n bwyta am naw ar Nos Galan.",
+   "en": "We eat at nine on New Year's Eve."
+  }
+ },
+ {
+  "id": "sp-tan-gwyllt",
+  "day": 38,
+  "n": 20,
+  "cy": "tân gwyllt",
+  "en": "fireworks",
+  "pos": "noun",
+  "forms": [
+   "tân gwyllt",
+   "tan gwyllt"
+  ],
+  "note": "Literally “wild fire”.",
+  "ex": {
+   "cy": "Dan ni'n gweld tân gwyllt heno.",
+   "en": "We're seeing fireworks tonight."
+  }
+ },
+ {
+  "id": "sp-maen-arferol",
+  "day": 38,
+  "n": 21,
+  "cy": "mae'n arferol",
+  "en": "it is usual, it is normal",
+  "pos": "phrase",
+  "forms": [
+   "mae'n arferol",
+   "mae'n arferol cael"
+  ],
+  "note": "Mae'n arferol cael … = it's normal to have ….",
+  "ex": {
+   "cy": "Mae'n arferol cael tân gwyllt ar Nos Galan.",
+   "en": "It's normal to have fireworks on New Year's Eve."
+  }
+ },
+ {
+  "id": "sp-os-oes",
+  "day": 38,
+  "n": 22,
+  "cy": "os oes",
+  "en": "if there is",
+  "pos": "phrase",
+  "forms": [
+   "os oes",
+   "os oes amser"
+  ],
+  "note": "os oes amser gen ti = if you have time.",
+  "ex": {
+   "cy": "Os oes amser gen ti yfory, wela i di.",
+   "en": "If you have time tomorrow, I'll see you."
   }
  },
  {
@@ -18755,6 +19215,129 @@
   }
  },
  {
+  "id": "sp-canolradd",
+  "day": 39,
+  "n": 18,
+  "cy": "canolradd",
+  "en": "intermediate",
+  "pos": "adjective",
+  "forms": [
+   "canolradd",
+   "ganolradd"
+  ],
+  "ex": {
+   "cy": "Dw i'n siarad Cymraeg canolradd.",
+   "en": "I speak intermediate Welsh."
+  }
+ },
+ {
+  "id": "sp-weddol",
+  "day": 39,
+  "n": 19,
+  "cy": "weddol",
+  "en": "fairly, so-so",
+  "pos": "adjective",
+  "forms": [
+   "weddol",
+   "yn weddol"
+  ],
+  "note": "Mae fy Sbaeneg i'n weddol = my Spanish is fairly good.",
+  "ex": {
+   "cy": "Mae fy Sbaeneg i'n weddol dda.",
+   "en": "My Spanish is fairly good."
+  }
+ },
+ {
+  "id": "sp-dysgais-i",
+  "day": 39,
+  "n": 20,
+  "cy": "dysgais i",
+  "en": "I learned, I taught",
+  "pos": "verb-form",
+  "forms": [
+   "dysgais i",
+   "dysgaist ti",
+   "dysgodd o",
+   "dysgodd hi",
+   "dysgon ni",
+   "dysgoch chi",
+   "dysgon nhw"
+  ],
+  "note": "Simple past, -ais i: dysgais i, dysgaist ti, dysgodd o / hi, dysgon ni, dysgoch chi, dysgon nhw.",
+  "ex": {
+   "cy": "Dysgais i Gymraeg yn yr ysgol.",
+   "en": "I learned Welsh at school."
+  }
+ },
+ {
+  "id": "sp-dysgodd",
+  "day": 39,
+  "n": 21,
+  "cy": "dysgodd",
+  "en": "learned, taught (he, she)",
+  "pos": "verb-form",
+  "forms": [
+   "dysgodd"
+  ],
+  "note": "Same pattern as gwelodd, dechreuodd, clywodd.",
+  "ex": {
+   "cy": "Dysgodd Mirta Gymraeg yn yr ysgol.",
+   "en": "Mirta learned Welsh at school."
+  }
+ },
+ {
+  "id": "sp-cwestiynau-eraill",
+  "day": 39,
+  "n": 22,
+  "cy": "cwestiynau eraill",
+  "en": "other questions",
+  "pos": "phrase",
+  "forms": [
+   "cwestiynau eraill",
+   "gwestiynau eraill",
+   "cwestiynau"
+  ],
+  "note": "Plural of cwestiwn is cwestiynau; arall → eraill (plural). The chat had “cwestionau arall”.",
+  "ex": {
+   "cy": "Oes gen ti gwestiynau eraill i fi?",
+   "en": "Do you have other questions for me?"
+  }
+ },
+ {
+  "id": "sp-atebion",
+  "day": 39,
+  "n": 23,
+  "cy": "atebion",
+  "en": "answers",
+  "pos": "noun",
+  "forms": [
+   "atebion",
+   "ateb"
+  ],
+  "note": "ateb = answer.",
+  "ex": {
+   "cy": "Dw i'n gwybod yr atebion.",
+   "en": "I know the answers."
+  }
+ },
+ {
+  "id": "sp-dweud-wrth",
+  "day": 39,
+  "n": 24,
+  "cy": "dweud wrth",
+  "en": "to tell",
+  "pos": "phrase",
+  "forms": [
+   "dweud wrth",
+   "wrth"
+  ],
+  "note": "Dweud wrth rywun = to tell someone.",
+  "ex": {
+   "cy": "Dw i'n dweud wrth fy ffrind i.",
+   "en": "I tell my friend."
+  }
+ },
+ {
   "id": "sp-dde",
   "day": 40,
   "n": 1,
@@ -18999,6 +19582,144 @@
   "ex": {
    "cy": "Mae pobl yn siarad Sbaeneg yn Iberia.",
    "en": "People speak Spanish in Iberia."
+  }
+ },
+ {
+  "id": "sp-gwlad",
+  "day": 40,
+  "n": 16,
+  "cy": "gwlad",
+  "en": "country",
+  "pos": "noun",
+  "forms": [
+   "gwlad",
+   "wlad"
+  ],
+  "note": "Plural: gwledydd. After numbers: pum gwlad.",
+  "ex": {
+   "cy": "Mae Cymru'n wlad fach.",
+   "en": "Wales is a small country."
+  }
+ },
+ {
+  "id": "sp-gwledydd",
+  "day": 40,
+  "n": 17,
+  "cy": "gwledydd",
+  "en": "countries",
+  "pos": "noun",
+  "forms": [
+   "gwledydd",
+   "wledydd"
+  ],
+  "ex": {
+   "cy": "Dw i wedi bod mewn pum gwlad.",
+   "en": "I've been in five countries."
+  }
+ },
+ {
+  "id": "sp-geirfa",
+  "day": 40,
+  "n": 18,
+  "cy": "geirfa",
+  "en": "vocabulary",
+  "pos": "noun",
+  "forms": [
+   "geirfa",
+   "eirfa"
+  ],
+  "ex": {
+   "cy": "Mae fy ngeirfa i'n fach.",
+   "en": "My vocabulary is small."
+  }
+ },
+ {
+  "id": "sp-fy-ngeirfa",
+  "day": 40,
+  "n": 19,
+  "cy": "fy ngeirfa",
+  "en": "my vocabulary",
+  "pos": "phrase",
+  "forms": [
+   "fy ngeirfa",
+   "ngeirfa",
+   "fy ngeirfa i"
+  ],
+  "note": "Nasal mutation after fy: g → ng.",
+  "ex": {
+   "cy": "Dw i'n dysgu fy ngeirfa i bob dydd.",
+   "en": "I learn my vocabulary every day."
+  }
+ },
+ {
+  "id": "sp-or-de",
+  "day": 40,
+  "n": 20,
+  "cy": "o'r de",
+  "en": "from the south",
+  "pos": "phrase",
+  "forms": [
+   "o'r de",
+   "o'r gogledd"
+  ],
+  "note": "o'r gogledd = from the north.",
+  "ex": {
+   "cy": "Mae fy ffrind i'n dod o'r de.",
+   "en": "My friend comes from the south."
+  }
+ },
+ {
+  "id": "sp-yn-wreiddiol",
+  "day": 40,
+  "n": 21,
+  "cy": "yn wreiddiol",
+  "en": "originally",
+  "pos": "phrase",
+  "forms": [
+   "yn wreiddiol",
+   "india"
+  ],
+  "note": "gwreiddiol = original. India has no mutation: o India.",
+  "ex": {
+   "cy": "Mae fy nheulu i'n dod o India yn wreiddiol.",
+   "en": "My family comes from India originally."
+  }
+ },
+ {
+  "id": "sp-mi-ges-i-fy-ngeni",
+  "day": 40,
+  "n": 22,
+  "cy": "mi ges i fy ngeni",
+  "en": "I was born",
+  "pos": "phrase",
+  "forms": [
+   "mi ges i fy ngeni",
+   "cael fy ngeni",
+   "ges i fy ngeni",
+   "geni"
+  ],
+  "note": "cael fy ngeni = to be born (g → ng after fy).",
+  "ex": {
+   "cy": "Mi ges i fy ngeni yn Nhrelew.",
+   "en": "I was born in Trelew."
+  }
+ },
+ {
+  "id": "sp-de-america",
+  "day": 40,
+  "n": 23,
+  "cy": "De America",
+  "en": "South America",
+  "pos": "noun",
+  "forms": [
+   "de america",
+   "dde america",
+   "america"
+  ],
+  "note": "i Dde America = to South America.",
+  "ex": {
+   "cy": "Dw i eisiau mynd i Dde America.",
+   "en": "I want to go to South America."
   }
  },
  {
@@ -19316,6 +20037,58 @@
   "ex": {
    "cy": "Dyma fy nghwestiwn i.",
    "en": "Here is my question."
+  }
+ },
+ {
+  "id": "sp-cyfle",
+  "day": 41,
+  "n": 20,
+  "cy": "cyfle",
+  "en": "chance, opportunity",
+  "pos": "noun",
+  "forms": [
+   "cyfle",
+   "gyfle",
+   "y cyfle"
+  ],
+  "ex": {
+   "cy": "Mi ges i'r cyfle i deithio i Dde America.",
+   "en": "I got the chance to travel to South America."
+  }
+ },
+ {
+  "id": "sp-gwlad-lle-mae-pawb-yn-gallu",
+  "day": 41,
+  "n": 21,
+  "cy": "gwlad lle mae pawb yn gallu",
+  "en": "a country where everyone can",
+  "pos": "phrase",
+  "forms": [
+   "gwlad lle mae pawb yn gallu",
+   "gwlad sy'n siarad",
+   "lle mae pawb yn gallu"
+  ],
+  "note": "lle = where. gwlad sy'n siarad iaith = a country that speaks a language.",
+  "ex": {
+   "cy": "Dw i eisiau gwlad lle mae pawb yn gallu siarad Cymraeg.",
+   "en": "I want a country where everyone can speak Welsh."
+  }
+ },
+ {
+  "id": "sp-dinasoedd",
+  "day": 41,
+  "n": 22,
+  "cy": "dinasoedd",
+  "en": "cities",
+  "pos": "noun",
+  "forms": [
+   "dinasoedd",
+   "ddinasoedd"
+  ],
+  "note": "dinas = city.",
+  "ex": {
+   "cy": "Mae llawer o ddinasoedd mawr yn yr Ariannin.",
+   "en": "There are many big cities in Argentina."
   }
  },
  {
@@ -19895,6 +20668,38 @@
   "ex": {
    "cy": "Dw i'n meddwl bod y ddinas yn dda.",
    "en": "I think the city is good."
+  }
+ },
+ {
+  "id": "sp-gwaharddedig",
+  "day": 44,
+  "n": 13,
+  "cy": "gwaharddedig",
+  "en": "forbidden",
+  "pos": "adjective",
+  "forms": [
+   "gwaharddedig",
+   "waharddedig"
+  ],
+  "ex": {
+   "cy": "Mae tân gwyllt yn waharddedig yma.",
+   "en": "Fireworks are forbidden here."
+  }
+ },
+ {
+  "id": "sp-ar-wahardd",
+  "day": 44,
+  "n": 14,
+  "cy": "ar wahardd",
+  "en": "banned",
+  "pos": "phrase",
+  "forms": [
+   "ar wahardd",
+   "wahardd"
+  ],
+  "ex": {
+   "cy": "Mae tân gwyllt ar wahardd yma.",
+   "en": "Fireworks are banned here."
   }
  },
  {
