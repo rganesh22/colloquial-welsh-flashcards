@@ -716,7 +716,9 @@ function SpeakPanel({
   onBack: () => void
   onDone: () => void
 }) {
-  const { now, next } = videosFor(day.day)
+  const { now: today, next, ready } = videosFor(day.day)
+  const [pickId, setPickId] = useState<string | null>(null)
+  const now = (pickId && [today, ...ready].find((v) => v?.id === pickId)) || today
   const known = (v: { coverage: number[] }) => Math.round((v.coverage[day.day - 1] ?? 0) * 100)
   return (
     <section className="sprint sprint-panel">
@@ -746,6 +748,32 @@ function SpeakPanel({
         </div>
       ) : (
         <p className="muted-line">Your first Easy Welsh video unlocks once you know most of its words.</p>
+      )}
+      {ready.length > 0 && (
+        <div className="sprint-more-videos">
+          <h3 className="sprint-sub">More you can follow</h3>
+          <p className="muted-line">
+            You can rewatch any of these. A video you half-followed last week is much clearer now, and that is the point.
+          </p>
+          <ul className="sprint-video-list">
+            {[today, ...ready].map((v) =>
+              v ? (
+                <li key={v.id}>
+                  <button
+                    type="button"
+                    className={`sprint-video-pick ${v.id === now?.id ? 'on' : ''}`}
+                    onClick={() => setPickId(v.id)}
+                  >
+                    <span className="sprint-video-title">{v.title}</span>
+                    <span className="sprint-en">
+                      {v.series} · {v.minutes} min · {known(v)}% of its words known{v.id === today?.id ? ' · today’s pick' : ''}
+                    </span>
+                  </button>
+                </li>
+              ) : null,
+            )}
+          </ul>
+        </div>
       )}
       {next && (
         <p className="muted-line">

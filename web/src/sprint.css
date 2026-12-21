@@ -682,3 +682,35 @@
   background: #b3402f;
   border-color: #b3402f;
 }
+
+/* ---- More Easy Welsh videos ---- */
+.sprint-video-list {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sprint-video-pick {
+  display: grid;
+  gap: 0.1rem;
+  width: 100%;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: none;
+  color: var(--ink);
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+}
+
+.sprint-video-pick.on {
+  border-color: var(--green-deep);
+  background: var(--panel-solid);
+}
+
+.sprint-video-title {
+  font-weight: 600;
+}

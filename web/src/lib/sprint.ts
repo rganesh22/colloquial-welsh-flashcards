@@ -135,15 +135,43 @@ export function calendarDay(s: SprintState, today = localCalendarDay()): number 
   return Math.min(SPRINT_DAYS, Math.max(1, SPRINT_DAYS - daysToFinish(s, today)))
 }
 
-/** The Easy Welsh video to watch today: the newest one you can mostly follow, and the next one. */
-export function videosFor(day: number): { now?: SprintVideo; next?: SprintVideo } {
+/** Videos you can follow by `day`, oldest first. */
+function readyVideos(day: number): SprintVideo[] {
+  return SPRINT_VIDEOS.filter((v) => v.readyDay != null && v.readyDay <= day).sort(
+    (a, b) => (a.readyDay ?? 0) - (b.readyDay ?? 0) || a.id.localeCompare(b.id),
+  )
+}
+
+/** Today's rotation: one-minute phrase videos only while they're still a stretch. */
+function rotationPool(day: number): SprintVideo[] {
+  const ready = readyVideos(day)
+  const longer = ready.filter((v) => v.minutes >= 2)
+  return day >= 17 && longer.length ? longer : ready
+}
+
+function rawPick(day: number): SprintVideo | undefined {
+  const fresh = readyVideos(day).filter((v) => v.readyDay === day && v.minutes >= 2)
+  if (fresh.length) return fresh[0]
+  const pool = rotationPool(day)
+  return pool[(day - 1) % Math.max(1, pool.length)]
+}
+
+/**
+ * The Easy Welsh video to watch today. A video that just became followable comes
+ * first; after that the day rotates through everything you can follow, never the
+ * same one two days running. `ready` is the rest of what's followable.
+ */
+export function videosFor(day: number): { now?: SprintVideo; next?: SprintVideo; ready: SprintVideo[] } {
   const known = (v: SprintVideo) => v.coverage[day - 1] ?? 0
-  const ready = SPRINT_VIDEOS.filter((v) => v.readyDay != null && v.readyDay <= day)
-  const now = ready.sort((a, b) => (b.readyDay ?? 0) - (a.readyDay ?? 0))[0]
+  const pool = rotationPool(day)
+  let now = rawPick(day)
+  if (now && day > 1 && now.id === rawPick(day - 1)?.id && pool.length > 1) {
+    now = pool[(pool.indexOf(now) + 1) % pool.length]
+  }
   const next = SPRINT_VIDEOS.filter((v) => v !== now && (v.readyDay == null || v.readyDay > day)).sort(
     (a, b) => known(b) - known(a),
   )[0]
-  return { now, next }
+  return { now, next, ready: readyVideos(day).filter((v) => v !== now) }
 }
 
 /** Words you'll know by the end of `day`. */
