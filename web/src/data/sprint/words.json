@@ -20737,9 +20737,29 @@
   }
  },
  {
-  "id": "sp-anhygoel",
+  "id": "sp-diwylliant",
   "day": 44,
   "n": 13,
+  "cy": "diwylliant",
+  "en": "culture",
+  "pos": "noun",
+  "forms": [
+   "diwylliant",
+   "ddiwylliant",
+   "diwylliannau",
+   "diwylliant cymru",
+   "diwylliant cymreig"
+  ],
+  "note": "diwylliant Cymru = the culture of Wales. Plural: diwylliannau. Masculine: ei ddiwylliant o = his culture.",
+  "ex": {
+   "cy": "Dw i'n hoffi diwylliant Cymru.",
+   "en": "I like the culture of Wales."
+  }
+ },
+ {
+  "id": "sp-anhygoel",
+  "day": 44,
+  "n": 14,
   "cy": "anhygoel",
   "en": "amazing, incredible",
   "pos": "adjective",
@@ -20754,7 +20774,7 @@
  {
   "id": "sp-bendigedig",
   "day": 44,
-  "n": 14,
+  "n": 15,
   "cy": "bendigedig",
   "en": "wonderful",
   "pos": "adjective",
@@ -20771,7 +20791,7 @@
  {
   "id": "sp-chwarae-teg",
   "day": 44,
-  "n": 15,
+  "n": 16,
   "cy": "chwarae teg",
   "en": "fair play, good for you",
   "pos": "phrase",
@@ -20789,7 +20809,7 @@
  {
   "id": "sp-siaradwch",
   "day": 44,
-  "n": 16,
+  "n": 17,
   "cy": "siaradwch",
   "en": "speak! (you, pl.)",
   "pos": "verb-form",
@@ -20806,7 +20826,7 @@
  {
   "id": "sp-cyngor",
   "day": 44,
-  "n": 17,
+  "n": 18,
   "cy": "cyngor",
   "en": "advice",
   "pos": "noun",
@@ -20822,7 +20842,7 @@
  {
   "id": "sp-ydyn",
   "day": 44,
-  "n": 18,
+  "n": 19,
   "cy": "ydyn",
   "en": "yes, they do / yes, we are",
   "pos": "verb-form",
@@ -20839,7 +20859,7 @@
  {
   "id": "sp-tydi",
   "day": 44,
-  "n": 19,
+  "n": 20,
   "cy": "tydi",
   "en": "isn't it",
   "pos": "phrase",
@@ -20856,7 +20876,7 @@
  {
   "id": "sp-gwaharddedig",
   "day": 44,
-  "n": 20,
+  "n": 21,
   "cy": "gwaharddedig",
   "en": "forbidden",
   "pos": "adjective",
@@ -20872,7 +20892,7 @@
  {
   "id": "sp-ar-wahardd",
   "day": 44,
-  "n": 21,
+  "n": 22,
   "cy": "ar wahardd",
   "en": "banned",
   "pos": "phrase",

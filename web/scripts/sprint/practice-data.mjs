@@ -263,6 +263,7 @@ export const ADD = [
   [43, 'dad', 'dad', 'noun', 'Spoken for tad: fy nhad i, dy dad di.', ['nhad', 'dy dad'], "Dydy dy dad di ddim yn siarad Saesneg.", "Your dad doesn\'t speak English."],
   [44, 'am y ddinas', 'about the city', 'phrase', 'dinas is feminine, so soft mutation after y: y ddinas.', ['y ddinas', 'ddinas'], "Dw i\'n meddwl bod y ddinas yn dda.", 'I think the city is good.'],
   [45, 'gwas', 'lad, farm hand', 'noun', 'bachgen is the usual word for boy; gwas is the old word for a farm hand.', ['gweision'], "Mae\'r gwas yn gweithio yn y capel.", 'The lad works in the chapel.'],
+  [44, 'diwylliant', 'culture', 'noun', 'diwylliant Cymru = the culture of Wales. Plural: diwylliannau. Masculine: ei ddiwylliant o = his culture.', ['ddiwylliant', 'diwylliannau', 'diwylliant Cymru', 'diwylliant Cymreig'], "Dw i'n hoffi diwylliant Cymru.", 'I like the culture of Wales.'],
   // ---- Words the video kit needs ----
   [43, "deufis", "two months", "noun", "dau fis; ers deufis = for two months.", ["ddeufis", "dau fis"], "Dw i'n dysgu Cymraeg ers deufis.", "I've been learning Welsh for two months."],
   [43, "wel", "well (also a filler while you think)", "interjection", "Wel, … = Well, …", ["wel wel"], "Wel, dw i ddim yn gwybod.", "Well, I don't know."],
