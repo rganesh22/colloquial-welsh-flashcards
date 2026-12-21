@@ -6585,6 +6585,10 @@
    {
     "cy": "Os oes amser gen ti yfory, wela i di.",
     "en": "If you have time tomorrow, I'll see you."
+   },
+   {
+    "cy": "Byddai hi'n dda siarad Cymraeg bob dydd.",
+    "en": "It would be good to speak Welsh every day."
    }
   ],
   "story": {
@@ -7061,6 +7065,14 @@
    {
     "cy": "Dw i'n dysgu fy ngeirfa i bob dydd.",
     "en": "I learn my vocabulary every day."
+   },
+   {
+    "cy": "Dw i wedi dysgu llawer erbyn hyn.",
+    "en": "I've learned a lot by now."
+   },
+   {
+    "cy": "Y dyddiau hyn, dw i'n siarad Cymraeg bob dydd.",
+    "en": "These days, I speak Welsh every day."
    }
   ],
   "story": {
@@ -7156,18 +7168,18 @@
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Bydd hi'n cael cacen yfory.",
-    "en": "Tomorrow she'll have cake."
+    "cy": "Oedden ni yn yr ysgol ddoe.",
+    "en": "Yesterday we were at school."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Byddan nhw'n dod eto wythnos nesa.",
-    "en": "Next week they'll come again."
+    "cy": "Wyt ti'n gweithio heddiw?",
+    "en": "Are you working today?"
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Be dach chi'n hoffi am y Wladfa?",
-    "en": "What do you like about Y Wladfa?"
+    "cy": "Mae fy mam i'n byw yng Nghymru.",
+    "en": "My mum lives in Wales."
    }
   ]
  },
@@ -7547,6 +7559,10 @@
     "en": "I went to the chapel yesterday."
    },
    {
+    "cy": "Byddai hi'n dda siarad Cymraeg bob dydd.",
+    "en": "It would be good to speak Welsh every day."
+   },
+   {
     "cy": "Dw i'n dy weld di.",
     "en": "I see you. (friend)"
    },
@@ -7702,8 +7718,8 @@
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Byddan nhw'n dod eto wythnos nesa.",
-    "en": "Next week they'll come again."
+    "cy": "Bydd hi'n cael cacen yfory.",
+    "en": "Tomorrow she'll have cake."
    }
   ]
  },

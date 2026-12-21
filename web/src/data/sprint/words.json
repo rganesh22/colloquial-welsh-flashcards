@@ -18866,9 +18866,30 @@
   }
  },
  {
-  "id": "sp-byd",
+  "id": "sp-byddai-hin-dda",
   "day": 38,
   "n": 15,
+  "cy": "byddai hi'n dda",
+  "en": "it would be good",
+  "pos": "phrase",
+  "forms": [
+   "byddai hi'n dda",
+   "byddai",
+   "byddai fo'n dda",
+   "basai hi'n dda",
+   "basa hi'n dda",
+   "byddai'n dda"
+  ],
+  "note": "byddai fo / hi = it would (be). Also: basai fo'n dda, basa hi'n dda. byddai'n dda … = it would be good to ….",
+  "ex": {
+   "cy": "Byddai hi'n dda siarad Cymraeg bob dydd.",
+   "en": "It would be good to speak Welsh every day."
+  }
+ },
+ {
+  "id": "sp-byd",
+  "day": 38,
+  "n": 16,
   "cy": "byd",
   "en": "world",
   "pos": "noun",
@@ -18887,7 +18908,7 @@
  {
   "id": "sp-ffurflen",
   "day": 38,
-  "n": 16,
+  "n": 17,
   "cy": "ffurflen",
   "en": "form",
   "pos": "noun",
@@ -18904,7 +18925,7 @@
  {
   "id": "sp-ysgrifennol",
   "day": 38,
-  "n": 17,
+  "n": 18,
   "cy": "ysgrifennol",
   "en": "written",
   "pos": "adjective",
@@ -18921,7 +18942,7 @@
  {
   "id": "sp-ystyried",
   "day": 38,
-  "n": 18,
+  "n": 19,
   "cy": "ystyried",
   "en": "to consider",
   "pos": "verb",
@@ -18937,7 +18958,7 @@
  {
   "id": "sp-yn-golygu",
   "day": 38,
-  "n": 19,
+  "n": 20,
   "cy": "yn golygu",
   "en": "means",
   "pos": "phrase",
@@ -18953,7 +18974,7 @@
  {
   "id": "sp-nos-galan",
   "day": 38,
-  "n": 20,
+  "n": 21,
   "cy": "Nos Galan",
   "en": "New Year's Eve",
   "pos": "noun",
@@ -18970,7 +18991,7 @@
  {
   "id": "sp-tan-gwyllt",
   "day": 38,
-  "n": 21,
+  "n": 22,
   "cy": "tân gwyllt",
   "en": "fireworks",
   "pos": "noun",
@@ -18987,7 +19008,7 @@
  {
   "id": "sp-maen-arferol",
   "day": 38,
-  "n": 22,
+  "n": 23,
   "cy": "mae'n arferol",
   "en": "it is usual, it is normal",
   "pos": "phrase",
@@ -19004,7 +19025,7 @@
  {
   "id": "sp-os-oes",
   "day": 38,
-  "n": 23,
+  "n": 24,
   "cy": "os oes",
   "en": "if there is",
   "pos": "phrase",
@@ -19681,9 +19702,45 @@
   }
  },
  {
-  "id": "sp-gwlad",
+  "id": "sp-erbyn-hyn",
   "day": 40,
   "n": 16,
+  "cy": "erbyn hyn",
+  "en": "by now",
+  "pos": "phrase",
+  "forms": [
+   "erbyn hyn",
+   "erbyn",
+   "erbyn hynny"
+  ],
+  "note": "erbyn = by (a time) or against. erbyn dydd Sadwrn = by Saturday.",
+  "ex": {
+   "cy": "Dw i wedi dysgu llawer erbyn hyn.",
+   "en": "I've learned a lot by now."
+  }
+ },
+ {
+  "id": "sp-y-dyddiau-hyn",
+  "day": 40,
+  "n": 17,
+  "cy": "y dyddiau hyn",
+  "en": "these days, nowadays",
+  "pos": "phrase",
+  "forms": [
+   "y dyddiau hyn",
+   "dyddiau",
+   "dyddiau hyn"
+  ],
+  "note": "dyddiau = days (plural of diwrnod / dydd).",
+  "ex": {
+   "cy": "Y dyddiau hyn, dw i'n siarad Cymraeg bob dydd.",
+   "en": "These days, I speak Welsh every day."
+  }
+ },
+ {
+  "id": "sp-gwlad",
+  "day": 40,
+  "n": 18,
   "cy": "gwlad",
   "en": "country",
   "pos": "noun",
@@ -19700,7 +19757,7 @@
  {
   "id": "sp-gwledydd",
   "day": 40,
-  "n": 17,
+  "n": 19,
   "cy": "gwledydd",
   "en": "countries",
   "pos": "noun",
@@ -19716,7 +19773,7 @@
  {
   "id": "sp-geirfa",
   "day": 40,
-  "n": 18,
+  "n": 20,
   "cy": "geirfa",
   "en": "vocabulary",
   "pos": "noun",
@@ -19732,7 +19789,7 @@
  {
   "id": "sp-fy-ngeirfa",
   "day": 40,
-  "n": 19,
+  "n": 21,
   "cy": "fy ngeirfa",
   "en": "my vocabulary",
   "pos": "phrase",
@@ -19750,7 +19807,7 @@
  {
   "id": "sp-or-de",
   "day": 40,
-  "n": 20,
+  "n": 22,
   "cy": "o'r de",
   "en": "from the south",
   "pos": "phrase",
@@ -19767,7 +19824,7 @@
  {
   "id": "sp-yn-wreiddiol",
   "day": 40,
-  "n": 21,
+  "n": 23,
   "cy": "yn wreiddiol",
   "en": "originally",
   "pos": "phrase",
@@ -19784,7 +19841,7 @@
  {
   "id": "sp-mi-ges-i-fy-ngeni",
   "day": 40,
-  "n": 22,
+  "n": 24,
   "cy": "mi ges i fy ngeni",
   "en": "I was born",
   "pos": "phrase",
@@ -19803,7 +19860,7 @@
  {
   "id": "sp-de-america",
   "day": 40,
-  "n": 23,
+  "n": 25,
   "cy": "De America",
   "en": "South America",
   "pos": "noun",
