@@ -263,6 +263,9 @@ export const ADD = [
   [43, 'dad', 'dad', 'noun', 'Spoken for tad: fy nhad i, dy dad di.', ['nhad', 'dy dad'], "Dydy dy dad di ddim yn siarad Saesneg.", "Your dad doesn\'t speak English."],
   [44, 'am y ddinas', 'about the city', 'phrase', 'dinas is feminine, so soft mutation after y: y ddinas.', ['y ddinas', 'ddinas'], "Dw i\'n meddwl bod y ddinas yn dda.", 'I think the city is good.'],
   [45, 'gwas', 'lad, farm hand', 'noun', 'bachgen is the usual word for boy; gwas is the old word for a farm hand.', ['gweision'], "Mae\'r gwas yn gweithio yn y capel.", 'The lad works in the chapel.'],
+  [36, "cymorth", "help (the Welsh word)", "noun", "help is the English word in everyday use (dy help di); cymorth is the Welsh one. dy gymorth di (soft mutation after dy).", ["gymorth", "eich cymorth", "dy gymorth di"], "Diolch am eich cymorth.", "Thank you for your help."],
+  [37, "cynorthwyo", "to help, to assist", "verb", "A Welsh word for helpu. Slightly more formal. fy nghynorthwyo i = to help me.", ["gynorthwyo", "nghynorthwyo", "yn cynorthwyo"], "Allwch chi fy nghynorthwyo i, os gwelwch yn dda?", "Can you help me, please?"],
+  [41, "cymwynas", "a favour", "noun", "Gaf i ofyn cymwynas? = May I ask a favour? Also: gwneud cymwynas = to do a favour.", ["gymwynas", "cymwynas fach"], "Gaf i ofyn cymwynas?", "May I ask a favour?"],
   [38, 'byd', 'world', 'noun', 'y byd = the world. ym mhob man yn y byd = everywhere in the world.', ['y byd', 'fyd', 'yn y byd'], "Mae llawer o ieithoedd yn y byd.", 'There are many languages in the world.'],
   [44, 'diwylliant', 'culture', 'noun', 'diwylliant Cymru = the culture of Wales. Plural: diwylliannau. Masculine: ei ddiwylliant o = his culture.', ['ddiwylliant', 'diwylliannau', 'diwylliant Cymru', 'diwylliant Cymreig'], "Dw i'n hoffi diwylliant Cymru.", 'I like the culture of Wales.'],
   // ---- Words the video kit needs ----

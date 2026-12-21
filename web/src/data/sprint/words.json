@@ -7853,7 +7853,8 @@
   "ex": {
    "cy": "Allwch chi helpu fi, plis?",
    "en": "Can you help me, please?"
-  }
+  },
+  "note": "From English. Welsh word: cynorthwyo."
  },
  {
   "id": "sp-naddo",
@@ -17931,9 +17932,28 @@
   }
  },
  {
-  "id": "sp-cadw",
+  "id": "sp-cymorth",
   "day": 36,
   "n": 20,
+  "cy": "cymorth",
+  "en": "help (the Welsh word)",
+  "pos": "noun",
+  "forms": [
+   "cymorth",
+   "gymorth",
+   "eich cymorth",
+   "dy gymorth di"
+  ],
+  "note": "help is the English word in everyday use (dy help di); cymorth is the Welsh one. dy gymorth di (soft mutation after dy).",
+  "ex": {
+   "cy": "Diolch am eich cymorth.",
+   "en": "Thank you for your help."
+  }
+ },
+ {
+  "id": "sp-cadw",
+  "day": 36,
+  "n": 21,
   "cy": "cadw",
   "en": "to keep",
   "pos": "verb",
@@ -17950,7 +17970,7 @@
  {
   "id": "sp-cadwn-heini",
   "day": 36,
-  "n": 21,
+  "n": 22,
   "cy": "cadw'n heini",
   "en": "keeping fit",
   "pos": "phrase",
@@ -17968,7 +17988,7 @@
  {
   "id": "sp-lleoedd",
   "day": 36,
-  "n": 22,
+  "n": 23,
   "cy": "lleoedd",
   "en": "places",
   "pos": "noun",
@@ -17985,7 +18005,7 @@
  {
   "id": "sp-llawer-o-le",
   "day": 36,
-  "n": 23,
+  "n": 24,
   "cy": "llawer o le",
   "en": "lots of room, a lot of space",
   "pos": "phrase",
@@ -18001,7 +18021,7 @@
  {
   "id": "sp-blaenoriaeth",
   "day": 36,
-  "n": 24,
+  "n": 25,
   "cy": "blaenoriaeth",
   "en": "priority",
   "pos": "noun",
@@ -18019,7 +18039,7 @@
  {
   "id": "sp-fy-mlaenoriaeth",
   "day": 36,
-  "n": 25,
+  "n": 26,
   "cy": "fy mlaenoriaeth",
   "en": "my priority",
   "pos": "phrase",
@@ -18037,7 +18057,7 @@
  {
   "id": "sp-mis-yn-ol",
   "day": 36,
-  "n": 26,
+  "n": 27,
   "cy": "mis yn ôl",
   "en": "a month ago",
   "pos": "phrase",
@@ -18054,7 +18074,7 @@
  {
   "id": "sp-dy-help-di",
   "day": 36,
-  "n": 27,
+  "n": 28,
   "cy": "dy help di",
   "en": "your help",
   "pos": "phrase",
@@ -18424,9 +18444,28 @@
   }
  },
  {
-  "id": "sp-ieithoedd",
+  "id": "sp-cynorthwyo",
   "day": 37,
   "n": 22,
+  "cy": "cynorthwyo",
+  "en": "to help, to assist",
+  "pos": "verb",
+  "forms": [
+   "cynorthwyo",
+   "gynorthwyo",
+   "nghynorthwyo",
+   "yn cynorthwyo"
+  ],
+  "note": "A Welsh word for helpu. Slightly more formal. fy nghynorthwyo i = to help me. Also heard: helpu (from English). A bit formal but understood everywhere.",
+  "ex": {
+   "cy": "Allwch chi fy nghynorthwyo i, os gwelwch yn dda?",
+   "en": "Can you help me, please?"
+  }
+ },
+ {
+  "id": "sp-ieithoedd",
+  "day": 37,
+  "n": 23,
   "cy": "ieithoedd",
   "en": "languages",
   "pos": "noun",
@@ -18443,7 +18482,7 @@
  {
   "id": "sp-faint-o-ieithoedd",
   "day": 37,
-  "n": 23,
+  "n": 24,
   "cy": "faint o ieithoedd",
   "en": "how many languages",
   "pos": "phrase",
@@ -18459,7 +18498,7 @@
  {
   "id": "sp-mi-alla-i",
   "day": 37,
-  "n": 24,
+  "n": 25,
   "cy": "mi alla i",
   "en": "I can",
   "pos": "verb-form",
@@ -18479,7 +18518,7 @@
  {
   "id": "sp-mae-neu-ydy",
   "day": 37,
-  "n": 25,
+  "n": 26,
   "cy": "mae neu ydy",
   "en": "mae OR ydy, not both",
   "pos": "phrase",
@@ -18496,7 +18535,7 @@
  {
   "id": "sp-don-i-ddim",
   "day": 37,
-  "n": 26,
+  "n": 27,
   "cy": "do'n i ddim",
   "en": "I was not",
   "pos": "verb-form",
@@ -18514,7 +18553,7 @@
  {
   "id": "sp-yn-rhugl",
   "day": 37,
-  "n": 27,
+  "n": 28,
   "cy": "yn rhugl",
   "en": "fluently",
   "pos": "phrase",
@@ -18531,7 +18570,7 @@
  {
   "id": "sp-gallet-ti-siarad-yn-arafach",
   "day": 37,
-  "n": 28,
+  "n": 29,
   "cy": "gallet ti siarad yn arafach",
   "en": "could you speak slower",
   "pos": "phrase",
@@ -20059,9 +20098,27 @@
   }
  },
  {
-  "id": "sp-cyfle",
+  "id": "sp-cymwynas",
   "day": 41,
   "n": 20,
+  "cy": "cymwynas",
+  "en": "a favour",
+  "pos": "noun",
+  "forms": [
+   "cymwynas",
+   "gymwynas",
+   "cymwynas fach"
+  ],
+  "note": "Gaf i ofyn cymwynas? = May I ask a favour? Also: gwneud cymwynas = to do a favour.",
+  "ex": {
+   "cy": "Gaf i ofyn cymwynas?",
+   "en": "May I ask a favour?"
+  }
+ },
+ {
+  "id": "sp-cyfle",
+  "day": 41,
+  "n": 21,
   "cy": "cyfle",
   "en": "chance, opportunity",
   "pos": "noun",
@@ -20078,7 +20135,7 @@
  {
   "id": "sp-gwlad-lle-mae-pawb-yn-gallu",
   "day": 41,
-  "n": 21,
+  "n": 22,
   "cy": "gwlad lle mae pawb yn gallu",
   "en": "a country where everyone can",
   "pos": "phrase",
@@ -20096,7 +20153,7 @@
  {
   "id": "sp-dinasoedd",
   "day": 41,
-  "n": 22,
+  "n": 23,
   "cy": "dinasoedd",
   "en": "cities",
   "pos": "noun",
