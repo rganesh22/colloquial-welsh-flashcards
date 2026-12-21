@@ -18789,9 +18789,28 @@
   }
  },
  {
-  "id": "sp-ffurflen",
+  "id": "sp-byd",
   "day": 38,
   "n": 15,
+  "cy": "byd",
+  "en": "world",
+  "pos": "noun",
+  "forms": [
+   "byd",
+   "y byd",
+   "fyd",
+   "yn y byd"
+  ],
+  "note": "y byd = the world. ym mhob man yn y byd = everywhere in the world.",
+  "ex": {
+   "cy": "Mae llawer o ieithoedd yn y byd.",
+   "en": "There are many languages in the world."
+  }
+ },
+ {
+  "id": "sp-ffurflen",
+  "day": 38,
+  "n": 16,
   "cy": "ffurflen",
   "en": "form",
   "pos": "noun",
@@ -18808,7 +18827,7 @@
  {
   "id": "sp-ysgrifennol",
   "day": 38,
-  "n": 16,
+  "n": 17,
   "cy": "ysgrifennol",
   "en": "written",
   "pos": "adjective",
@@ -18825,7 +18844,7 @@
  {
   "id": "sp-ystyried",
   "day": 38,
-  "n": 17,
+  "n": 18,
   "cy": "ystyried",
   "en": "to consider",
   "pos": "verb",
@@ -18841,7 +18860,7 @@
  {
   "id": "sp-yn-golygu",
   "day": 38,
-  "n": 18,
+  "n": 19,
   "cy": "yn golygu",
   "en": "means",
   "pos": "phrase",
@@ -18857,7 +18876,7 @@
  {
   "id": "sp-nos-galan",
   "day": 38,
-  "n": 19,
+  "n": 20,
   "cy": "Nos Galan",
   "en": "New Year's Eve",
   "pos": "noun",
@@ -18874,7 +18893,7 @@
  {
   "id": "sp-tan-gwyllt",
   "day": 38,
-  "n": 20,
+  "n": 21,
   "cy": "tân gwyllt",
   "en": "fireworks",
   "pos": "noun",
@@ -18891,7 +18910,7 @@
  {
   "id": "sp-maen-arferol",
   "day": 38,
-  "n": 21,
+  "n": 22,
   "cy": "mae'n arferol",
   "en": "it is usual, it is normal",
   "pos": "phrase",
@@ -18908,7 +18927,7 @@
  {
   "id": "sp-os-oes",
   "day": 38,
-  "n": 22,
+  "n": 23,
   "cy": "os oes",
   "en": "if there is",
   "pos": "phrase",
