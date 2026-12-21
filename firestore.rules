@@ -7,5 +7,12 @@ service cloud.firestore {
     match /users/{uid}/chunks/{chunkId} {
       allow read, write: if request.auth != null && request.auth.uid == uid;
     }
+    // 2027 goals app (rganesh22.github.io/2027-goals): ticks and reminder devices.
+    match /users/{uid}/goals/{docId} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+    match /users/{uid}/goalsPush/{deviceId} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
   }
 }
