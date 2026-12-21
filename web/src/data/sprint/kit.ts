@@ -180,6 +180,7 @@ export const KIT_REACTIONS: KitLine[] = [
   { cy: 'O, dw i’n gweld.', en: 'Oh, I see.' },
   { cy: 'Dw i’n cytuno.', en: 'I agree.' },
   { cy: 'Dw i’n hoffi hynny!', en: 'I like that!' },
+  { cy: 'Diolch, dw i’n gwerthfawrogi’r cynnig.', en: 'Thanks, I appreciate the offer.' },
   { cy: 'Pam?', en: 'Why?' },
   { cy: 'A chi?', en: 'And you?' },
   { cy: 'Allwch chi ddweud mwy wrtha i?', en: 'Can you tell me more?' },

@@ -17932,9 +17932,28 @@
   }
  },
  {
-  "id": "sp-cymorth",
+  "id": "sp-cynnig",
   "day": 36,
   "n": 20,
+  "cy": "cynnig",
+  "en": "offer, to offer",
+  "pos": "noun",
+  "forms": [
+   "cynnig",
+   "gynnig",
+   "y cynnig",
+   "yn cynnig"
+  ],
+  "note": "Diolch am y cynnig = thanks for the offer. Verb: Ga i gynnig paned i chi? = May I offer you a cuppa?",
+  "ex": {
+   "cy": "Diolch am y cynnig.",
+   "en": "Thanks for the offer."
+  }
+ },
+ {
+  "id": "sp-cymorth",
+  "day": 36,
+  "n": 21,
   "cy": "cymorth",
   "en": "help (the Welsh word)",
   "pos": "noun",
@@ -17953,7 +17972,7 @@
  {
   "id": "sp-cadw",
   "day": 36,
-  "n": 21,
+  "n": 22,
   "cy": "cadw",
   "en": "to keep",
   "pos": "verb",
@@ -17970,7 +17989,7 @@
  {
   "id": "sp-cadwn-heini",
   "day": 36,
-  "n": 22,
+  "n": 23,
   "cy": "cadw'n heini",
   "en": "keeping fit",
   "pos": "phrase",
@@ -17988,7 +18007,7 @@
  {
   "id": "sp-lleoedd",
   "day": 36,
-  "n": 23,
+  "n": 24,
   "cy": "lleoedd",
   "en": "places",
   "pos": "noun",
@@ -18005,7 +18024,7 @@
  {
   "id": "sp-llawer-o-le",
   "day": 36,
-  "n": 24,
+  "n": 25,
   "cy": "llawer o le",
   "en": "lots of room, a lot of space",
   "pos": "phrase",
@@ -18021,7 +18040,7 @@
  {
   "id": "sp-blaenoriaeth",
   "day": 36,
-  "n": 25,
+  "n": 26,
   "cy": "blaenoriaeth",
   "en": "priority",
   "pos": "noun",
@@ -18039,7 +18058,7 @@
  {
   "id": "sp-fy-mlaenoriaeth",
   "day": 36,
-  "n": 26,
+  "n": 27,
   "cy": "fy mlaenoriaeth",
   "en": "my priority",
   "pos": "phrase",
@@ -18057,7 +18076,7 @@
  {
   "id": "sp-mis-yn-ol",
   "day": 36,
-  "n": 27,
+  "n": 28,
   "cy": "mis yn ôl",
   "en": "a month ago",
   "pos": "phrase",
@@ -18074,7 +18093,7 @@
  {
   "id": "sp-dy-help-di",
   "day": 36,
-  "n": 28,
+  "n": 29,
   "cy": "dy help di",
   "en": "your help",
   "pos": "phrase",
@@ -18444,9 +18463,28 @@
   }
  },
  {
-  "id": "sp-cynorthwyo",
+  "id": "sp-gwerthfawrogi",
   "day": 37,
   "n": 22,
+  "cy": "gwerthfawrogi",
+  "en": "to appreciate",
+  "pos": "verb",
+  "forms": [
+   "gwerthfawrogi",
+   "yn gwerthfawrogi",
+   "gwerthfawrogi'r",
+   "dw i'n gwerthfawrogi"
+  ],
+  "note": "Dw i'n gwerthfawrogi … = I appreciate … A warm, polite thing to say to anyone who helps you.",
+  "ex": {
+   "cy": "Diolch, dw i'n gwerthfawrogi'r cynnig.",
+   "en": "Thanks, I appreciate the offer."
+  }
+ },
+ {
+  "id": "sp-cynorthwyo",
+  "day": 37,
+  "n": 23,
   "cy": "cynorthwyo",
   "en": "to help, to assist",
   "pos": "verb",
@@ -18465,7 +18503,7 @@
  {
   "id": "sp-ieithoedd",
   "day": 37,
-  "n": 23,
+  "n": 24,
   "cy": "ieithoedd",
   "en": "languages",
   "pos": "noun",
@@ -18482,7 +18520,7 @@
  {
   "id": "sp-faint-o-ieithoedd",
   "day": 37,
-  "n": 24,
+  "n": 25,
   "cy": "faint o ieithoedd",
   "en": "how many languages",
   "pos": "phrase",
@@ -18498,7 +18536,7 @@
  {
   "id": "sp-mi-alla-i",
   "day": 37,
-  "n": 25,
+  "n": 26,
   "cy": "mi alla i",
   "en": "I can",
   "pos": "verb-form",
@@ -18518,7 +18556,7 @@
  {
   "id": "sp-mae-neu-ydy",
   "day": 37,
-  "n": 26,
+  "n": 27,
   "cy": "mae neu ydy",
   "en": "mae OR ydy, not both",
   "pos": "phrase",
@@ -18535,7 +18573,7 @@
  {
   "id": "sp-don-i-ddim",
   "day": 37,
-  "n": 27,
+  "n": 28,
   "cy": "do'n i ddim",
   "en": "I was not",
   "pos": "verb-form",
@@ -18553,7 +18591,7 @@
  {
   "id": "sp-yn-rhugl",
   "day": 37,
-  "n": 28,
+  "n": 29,
   "cy": "yn rhugl",
   "en": "fluently",
   "pos": "phrase",
@@ -18570,7 +18608,7 @@
  {
   "id": "sp-gallet-ti-siarad-yn-arafach",
   "day": 37,
-  "n": 29,
+  "n": 30,
   "cy": "gallet ti siarad yn arafach",
   "en": "could you speak slower",
   "pos": "phrase",
