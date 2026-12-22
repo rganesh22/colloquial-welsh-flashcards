@@ -15,15 +15,18 @@ import { speakWelsh } from '../lib/tts'
 
 type Screen = { name: 'list' } | { name: 'topic'; topic: GrammarTopic } | { name: 'quiz'; topics: GrammarTopic[] }
 
-/** The grammar you need for the trip: twelve short topics, each with a table and a quiz. */
+/** The grammar you need for the trip: short topics, each with a table and a quiz. */
 export function GrammarCram({
   apiKey,
   daysLeft,
   onBack,
+  onDone,
 }: {
   apiKey: string | null
   daysLeft: number
   onBack: () => void
+  /** Ticks the day's grammar: a topic made solid, or a mixed quiz finished. */
+  onDone: () => void
 }) {
   const [screen, setScreen] = useState<Screen>({ name: 'list' })
   const [scores, setScores] = useState<GrammarScores>(loadGrammarScores)
@@ -48,6 +51,9 @@ export function GrammarCram({
         scores={scores}
         say={say}
         onAnswer={record}
+        onFinish={() => {
+          if (!one || topicSolid(one, scores)) onDone()
+        }}
         onBack={() => go(one ? { name: 'topic', topic: one } : { name: 'list' })}
         onList={() => go({ name: 'list' })}
       />
@@ -78,8 +84,8 @@ export function GrammarCram({
         </button>
         <h2>Gramadeg · The grammar you need</h2>
         <p className="muted-line">
-          Twelve short topics, the most useful first. Read the table, then take the quiz. A topic is solid when you’ve answered each
-          key question right twice in a row.
+          {GRAMMAR_TOPICS.length} short topics, the most useful first. Read the table, then take the quiz. A topic is solid when you’ve answered each
+          key question right twice in a row. Make one solid, or finish a mixed quiz, to tick off today’s grammar.
         </p>
         <p className="muted-line">
           {solid} of {GRAMMAR_TOPICS.length} solid
@@ -214,6 +220,7 @@ function Quiz({
   scores,
   say,
   onAnswer,
+  onFinish,
   onBack,
   onList,
 }: {
@@ -221,6 +228,7 @@ function Quiz({
   scores: GrammarScores
   say: (t: string) => void
   onAnswer: (id: string, right: boolean) => void
+  onFinish: () => void
   onBack: () => void
   onList: () => void
 }) {
@@ -246,12 +254,19 @@ function Quiz({
   const item = items[i]
   if (!item) {
     const first = items.length - again.length
+    const p = topics.length === 1 ? topicProgress(topics[0]!, scores) : null
+    const ticked = !p || p.solid === p.total
     return (
       <section className="sprint sprint-panel">
         <header className="sprint-panel-head">
           <h2>{missed.length ? 'Da iawn! · Done' : 'Perffaith! · Perfect'}</h2>
           <p className="muted-line">
             {first - missed.length} of {first} right first time
+          </p>
+          <p className="muted-line">
+            {ticked
+              ? 'That’s your grammar ticked off for today.'
+              : `${p!.solid} of ${p!.total} solid. Do another round to finish this topic.`}
           </p>
         </header>
         {missed.length > 0 && (
@@ -300,6 +315,7 @@ function Quiz({
   const forward = () => {
     setGiven(null)
     setDraft('')
+    if (i + 1 >= items.length) onFinish()
     setI((n) => n + 1)
   }
 

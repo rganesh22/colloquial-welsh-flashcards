@@ -78,7 +78,7 @@ export const SPRINT_LESSON_ID = (day: number) => `d${day}`
 // ---------- your progress ----------
 
 export type { SprintBlock, SprintState } from './trip'
-export const SPRINT_BLOCKS: SprintBlock[] = ['words', 'pattern', 'story', 'speak']
+export const SPRINT_BLOCKS: SprintBlock[] = ['words', 'grammar', 'pattern', 'story', 'speak']
 
 export function markBlock(s: SprintState, day: number, block: SprintBlock): SprintState {
   const have = s.done[day] ?? []
@@ -112,6 +112,8 @@ export function blockDone(
   if (block === 'words' && !isCatchUpDay(day)) {
     return cardsForLesson('sprint', SPRINT_LESSON_ID(day)).length > 0 && unseenWordIds(progress, day, direction).length === 0
   }
+  // Grammar joined the day late, so it never reopens a day you've already moved past.
+  if (block === 'grammar') return Object.entries(s.done).some(([d, blocks]) => Number(d) > day && blocks.length > 0)
   return false
 }
 

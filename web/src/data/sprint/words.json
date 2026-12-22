@@ -20968,9 +20968,46 @@
   }
  },
  {
-  "id": "sp-dwedaist-ti",
+  "id": "sp-dyna-be-ddwedais-i",
   "day": 43,
   "n": 24,
+  "cy": "dyna be ddwedais i",
+  "en": "that's what I said",
+  "pos": "phrase",
+  "forms": [
+   "dyna be ddwedais i",
+   "dyna be",
+   "dyna be wnes i"
+  ],
+  "note": "be = what, that which. dyna be wnes i = that’s what I did. dyna pam = that’s why.",
+  "ex": {
+   "cy": "Dyna be ddwedais i!",
+   "en": "That’s what I said!"
+  }
+ },
+ {
+  "id": "sp-yr-un-syn",
+  "day": 43,
+  "n": 25,
+  "cy": "yr un sy'n",
+  "en": "the one who",
+  "pos": "phrase",
+  "forms": [
+   "yr un sy'n",
+   "yr un",
+   "y rhai",
+   "y rhai sy'n"
+  ],
+  "note": "y rhai sy’n = the ones who. If someone else does it, no sy: yr un dw i’n hoffi = the one I like.",
+  "ex": {
+   "cy": "Mirta ydy'r un sy'n siarad Cymraeg.",
+   "en": "Mirta is the one who speaks Welsh."
+  }
+ },
+ {
+  "id": "sp-dwedaist-ti",
+  "day": 43,
+  "n": 26,
   "cy": "dwedaist ti",
   "en": "you said",
   "pos": "verb-form",
@@ -20992,7 +21029,7 @@
  {
   "id": "sp-deufis",
   "day": 43,
-  "n": 25,
+  "n": 27,
   "cy": "deufis",
   "en": "two months",
   "pos": "noun",
@@ -21010,7 +21047,7 @@
  {
   "id": "sp-wel",
   "day": 43,
-  "n": 26,
+  "n": 28,
   "cy": "wel",
   "en": "well (also a filler while you think)",
   "pos": "interjection",
@@ -21027,7 +21064,7 @@
  {
   "id": "sp-ystyr",
   "day": 43,
-  "n": 27,
+  "n": 29,
   "cy": "ystyr",
   "en": "meaning",
   "pos": "noun",
@@ -21043,7 +21080,7 @@
  {
   "id": "sp-nerfus",
   "day": 43,
-  "n": 28,
+  "n": 30,
   "cy": "nerfus",
   "en": "nervous",
   "pos": "adjective",
@@ -21252,9 +21289,45 @@
   }
  },
  {
-  "id": "sp-dylai-fo",
+  "id": "sp-cymaint",
   "day": 44,
   "n": 13,
+  "cy": "cymaint",
+  "en": "so much",
+  "pos": "adverb",
+  "forms": [
+   "cymaint",
+   "gymaint",
+   "cymaint mwy",
+   "cymaint â hynny"
+  ],
+  "note": "cymaint mwy = so much more, that much more. cymaint â hynny = that much.",
+  "ex": {
+   "cy": "Dw i wedi dysgu cymaint yma.",
+   "en": "I’ve learned so much here."
+  }
+ },
+ {
+  "id": "sp-mwy-a-mwy",
+  "day": 44,
+  "n": 14,
+  "cy": "mwy a mwy",
+  "en": "more and more",
+  "pos": "phrase",
+  "forms": [
+   "mwy a mwy",
+   "gwell a gwell"
+  ],
+  "note": "Same pattern: gwell a gwell = better and better.",
+  "ex": {
+   "cy": "Dw i'n deall mwy a mwy bob dydd.",
+   "en": "I understand more and more every day."
+  }
+ },
+ {
+  "id": "sp-dylai-fo",
+  "day": 44,
+  "n": 15,
   "cy": "dylai fo",
   "en": "he should",
   "pos": "verb-form",
@@ -21276,7 +21349,7 @@
  {
   "id": "sp-sylweddoli",
   "day": 44,
-  "n": 14,
+  "n": 16,
   "cy": "sylweddoli",
   "en": "to realise",
   "pos": "verb",
@@ -21293,7 +21366,7 @@
  {
   "id": "sp-mwy-nag-un",
   "day": 44,
-  "n": 15,
+  "n": 17,
   "cy": "mwy nag un",
   "en": "more than one",
   "pos": "phrase",
@@ -21310,7 +21383,7 @@
  {
   "id": "sp-cymysgu",
   "day": 44,
-  "n": 16,
+  "n": 18,
   "cy": "cymysgu",
   "en": "to mix, to mix up",
   "pos": "verb",
@@ -21327,7 +21400,7 @@
  {
   "id": "sp-cymysgedd",
   "day": 44,
-  "n": 17,
+  "n": 19,
   "cy": "cymysgedd",
   "en": "mixture",
   "pos": "noun",
@@ -21344,7 +21417,7 @@
  {
   "id": "sp-llythrennau",
   "day": 44,
-  "n": 18,
+  "n": 20,
   "cy": "llythrennau",
   "en": "letters (of the alphabet)",
   "pos": "noun",
@@ -21363,7 +21436,7 @@
  {
   "id": "sp-diwylliant",
   "day": 44,
-  "n": 19,
+  "n": 21,
   "cy": "diwylliant",
   "en": "culture",
   "pos": "noun",
@@ -21383,7 +21456,7 @@
  {
   "id": "sp-anhygoel",
   "day": 44,
-  "n": 20,
+  "n": 22,
   "cy": "anhygoel",
   "en": "amazing, incredible",
   "pos": "adjective",
@@ -21398,7 +21471,7 @@
  {
   "id": "sp-bendigedig",
   "day": 44,
-  "n": 21,
+  "n": 23,
   "cy": "bendigedig",
   "en": "wonderful",
   "pos": "adjective",
@@ -21415,7 +21488,7 @@
  {
   "id": "sp-chwarae-teg",
   "day": 44,
-  "n": 22,
+  "n": 24,
   "cy": "chwarae teg",
   "en": "fair play, good for you",
   "pos": "phrase",
@@ -21433,7 +21506,7 @@
  {
   "id": "sp-siaradwch",
   "day": 44,
-  "n": 23,
+  "n": 25,
   "cy": "siaradwch",
   "en": "speak! (you, pl.)",
   "pos": "verb-form",
@@ -21450,7 +21523,7 @@
  {
   "id": "sp-cyngor",
   "day": 44,
-  "n": 24,
+  "n": 26,
   "cy": "cyngor",
   "en": "advice",
   "pos": "noun",
@@ -21466,7 +21539,7 @@
  {
   "id": "sp-ydyn",
   "day": 44,
-  "n": 25,
+  "n": 27,
   "cy": "ydyn",
   "en": "yes, they do / yes, we are",
   "pos": "verb-form",
@@ -21483,7 +21556,7 @@
  {
   "id": "sp-tydi",
   "day": 44,
-  "n": 26,
+  "n": 28,
   "cy": "tydi",
   "en": "isn't it",
   "pos": "phrase",
@@ -21500,7 +21573,7 @@
  {
   "id": "sp-gwaharddedig",
   "day": 44,
-  "n": 27,
+  "n": 29,
   "cy": "gwaharddedig",
   "en": "forbidden",
   "pos": "adjective",
@@ -21516,7 +21589,7 @@
  {
   "id": "sp-ar-wahardd",
   "day": 44,
-  "n": 28,
+  "n": 30,
   "cy": "ar wahardd",
   "en": "banned",
   "pos": "phrase",
@@ -21721,9 +21794,43 @@
   }
  },
  {
-  "id": "sp-rhestr-eirfa",
+  "id": "sp-yr-hyn",
   "day": 45,
   "n": 13,
+  "cy": "yr hyn",
+  "en": "what, that which",
+  "pos": "phrase",
+  "forms": [
+   "yr hyn",
+   "hyn"
+  ],
+  "note": "The careful or written form. In speech people say be: be ddwedaist ti.",
+  "ex": {
+   "cy": "Dw i'n deall yr hyn ddwedaist ti.",
+   "en": "I understand what you said."
+  }
+ },
+ {
+  "id": "sp-gorau-po-fwya",
+  "day": 45,
+  "n": 14,
+  "cy": "gorau po fwya",
+  "en": "the more the better",
+  "pos": "phrase",
+  "forms": [
+   "gorau po fwya",
+   "gorau po fwyaf"
+  ],
+  "note": "Written: gorau po fwyaf.",
+  "ex": {
+   "cy": "Gorau po fwya!",
+   "en": "The more the better!"
+  }
+ },
+ {
+  "id": "sp-rhestr-eirfa",
+  "day": 45,
+  "n": 15,
   "cy": "rhestr eirfa",
   "en": "vocabulary list",
   "pos": "noun",
@@ -21741,7 +21848,7 @@
  {
   "id": "sp-enghreifftiau",
   "day": 45,
-  "n": 14,
+  "n": 16,
   "cy": "enghreifftiau",
   "en": "examples",
   "pos": "noun",
@@ -21758,7 +21865,7 @@
  {
   "id": "sp-am-be",
   "day": 45,
-  "n": 15,
+  "n": 17,
   "cy": "am be",
   "en": "about what?",
   "pos": "phrase",
@@ -21775,7 +21882,7 @@
  {
   "id": "sp-adeilad",
   "day": 45,
-  "n": 16,
+  "n": 18,
   "cy": "adeilad",
   "en": "building",
   "pos": "noun",
@@ -21792,7 +21899,7 @@
  {
   "id": "sp-peiriant",
   "day": 45,
-  "n": 17,
+  "n": 19,
   "cy": "peiriant",
   "en": "machine",
   "pos": "noun",
@@ -21811,7 +21918,7 @@
  {
   "id": "sp-ymolchi",
   "day": 45,
-  "n": 18,
+  "n": 20,
   "cy": "ymolchi",
   "en": "to wash (yourself)",
   "pos": "verb",
@@ -21828,7 +21935,7 @@
  {
   "id": "sp-deffro",
   "day": 45,
-  "n": 19,
+  "n": 21,
   "cy": "deffro",
   "en": "to wake up",
   "pos": "verb",
@@ -21847,7 +21954,7 @@
  {
   "id": "sp-yr-amser-hyn",
   "day": 45,
-  "n": 20,
+  "n": 22,
   "cy": "yr amser hyn",
   "en": "this time",
   "pos": "phrase",
@@ -21865,7 +21972,7 @@
  {
   "id": "sp-sa-in-siwr",
   "day": 45,
-  "n": 21,
+  "n": 23,
   "cy": "sa i'n siŵr",
   "en": "I'm not sure (south)",
   "pos": "phrase",
@@ -21884,7 +21991,7 @@
  {
   "id": "sp-mas",
   "day": 45,
-  "n": 22,
+  "n": 24,
   "cy": "mas",
   "en": "out (south)",
   "pos": "adverb",
@@ -21901,7 +22008,7 @@
  {
   "id": "sp-disgrifio",
   "day": 45,
-  "n": 23,
+  "n": 25,
   "cy": "disgrifio",
   "en": "to describe",
   "pos": "verb",
@@ -21918,7 +22025,7 @@
  {
   "id": "sp-eisteddwch",
   "day": 45,
-  "n": 24,
+  "n": 26,
   "cy": "eisteddwch",
   "en": "sit down! (you, pl.)",
   "pos": "verb-form",
@@ -21934,7 +22041,7 @@
  {
   "id": "sp-pasiwch",
   "day": 45,
-  "n": 25,
+  "n": 27,
   "cy": "pasiwch",
   "en": "pass! (you, pl.)",
   "pos": "verb-form",
@@ -21950,7 +22057,7 @@
  {
   "id": "sp-trowch",
   "day": 45,
-  "n": 26,
+  "n": 28,
   "cy": "trowch",
   "en": "turn! (you, pl.)",
   "pos": "verb-form",
@@ -21966,7 +22073,7 @@
  {
   "id": "sp-sgwar",
   "day": 45,
-  "n": 27,
+  "n": 29,
   "cy": "sgwâr",
   "en": "square",
   "pos": "noun",
@@ -21982,7 +22089,7 @@
  {
   "id": "sp-gwyntog",
   "day": 45,
-  "n": 28,
+  "n": 30,
   "cy": "gwyntog",
   "en": "windy",
   "pos": "adjective",
@@ -21998,7 +22105,7 @@
  {
   "id": "sp-cryf",
   "day": 45,
-  "n": 29,
+  "n": 31,
   "cy": "cryf",
   "en": "strong",
   "pos": "adjective",

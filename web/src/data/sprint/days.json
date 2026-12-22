@@ -7105,6 +7105,14 @@
    {
     "cy": "Ti'n mynd yn barod?",
     "en": "Are you going already?"
+   },
+   {
+    "cy": "Dw i'n nabod pobl sy'n siarad Cymraeg.",
+    "en": "I know people who speak Welsh."
+   },
+   {
+    "cy": "Dyna'r bwyd dw i'n hoffi.",
+    "en": "That's the food I like."
    }
   ],
   "story": {
@@ -7341,6 +7349,14 @@
    {
     "cy": "Dw i'n meddwl bod hynny'n gyffredin.",
     "en": "I think that's common."
+   },
+   {
+    "cy": "Dyna pam dw i yma.",
+    "en": "That's why I'm here."
+   },
+   {
+    "cy": "Dyma'r tŷ lle dw i'n aros.",
+    "en": "This is the house where I'm staying."
    }
   ],
   "story": {
@@ -7432,18 +7448,18 @@
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Mae ei thŷ hi'n fawr.",
-    "en": "Her house is big."
+    "cy": "Mae ein tŷ ni'n fawr.",
+    "en": "Our house is big."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Mae gen i ddwy gath.",
-    "en": "I have two cats."
+    "cy": "Mae gen i dri chi.",
+    "en": "I have three dogs."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Ydy dy dei du di yn dy dŷ du di, neu ydy dy dad di yn dy dŷ du di?",
-    "en": "Is your black tie in your black house, or is your dad in your black house?"
+    "cy": "Dw i ddim yn siarad Portiwgaleg.",
+    "en": "I don't speak Portuguese."
    }
   ]
  },
@@ -7865,6 +7881,14 @@
    {
     "cy": "Ti erioed wedi dweud wrtha i hynny.",
     "en": "You've never told me that."
+   },
+   {
+    "cy": "Dyna be ddwedais i.",
+    "en": "That's what I said."
+   },
+   {
+    "cy": "Mirta ydy'r un sy'n siarad Cymraeg.",
+    "en": "Mirta is the one who speaks Welsh."
    }
   ],
   "story": {
@@ -8089,6 +8113,14 @@
    {
     "cy": "Dw i'n sylweddoli bod 'na lawer o eiriau newydd.",
     "en": "I realise there are lots of new words."
+   },
+   {
+    "cy": "Dw i wedi dysgu cymaint yma.",
+    "en": "I've learned so much here."
+   },
+   {
+    "cy": "Dw i'n deall be ddwedaist ti.",
+    "en": "I understand what you said."
    }
   ],
   "story": {
@@ -8313,6 +8345,14 @@
    {
     "cy": "Yr amser hyn yfory, bydda i yn yr Ariannin.",
     "en": "This time tomorrow, I'll be in Argentina."
+   },
+   {
+    "cy": "Dw i'n hoffi'r bobl sy'n byw yma.",
+    "en": "I like the people who live here."
+   },
+   {
+    "cy": "Dw i'n deall mwy a mwy bob dydd.",
+    "en": "I understand more and more every day."
    }
   ],
   "story": {

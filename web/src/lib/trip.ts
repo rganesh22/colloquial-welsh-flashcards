@@ -105,7 +105,7 @@ export interface TripState {
   sprint: SprintState
 }
 
-export type SprintBlock = 'words' | 'pattern' | 'story' | 'speak'
+export type SprintBlock = 'words' | 'grammar' | 'pattern' | 'story' | 'speak'
 
 export interface SprintState {
   /** The last day falls on this day, YYYY-MM-DD. */

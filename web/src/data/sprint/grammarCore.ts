@@ -55,7 +55,7 @@ const col = (head: string, cells: [string, string, ...string[]][]): GrammarColum
 export const GRAMMAR_TOPICS: GrammarTopic[] = [
   {
     id: 'present',
-    title: 'Now: I am, I do',
+    title: 'I am, I do (now)',
     need: 'Half of everything you say starts with one of these.',
     table: {
       rows: PEOPLE,
@@ -492,6 +492,89 @@ export const GRAMMAR_TOPICS: GrammarTopic[] = [
     questions: [
       { q: 'I think the food is good. = Dw i’n meddwl ___ y bwyd yn dda.', answer: 'bod', wrong: ['mae', 'bod mae', 'ydy'], why: 'mae turns into bod after “I think”.' },
       { q: 'I think I understand. = Dw i’n meddwl ___ i’n deall.', answer: '’mod', wrong: ['dw', 'bod dw', 'mae'], why: '’mod i = that I am.' },
+    ],
+  },
+  {
+    id: 'who-that',
+    title: 'The one who, what I said',
+    need: 'Relative clauses: how people add detail to a person or thing. You’ll hear one in almost every answer.',
+    table: {
+      rows: ['who speak', 'who don’t speak', 'who have learned', 'who used to live', 'who came', 'who will be here'],
+      core: [0, 1, 2, 3, 4],
+      columns: [
+        col('pobl … (people)', [
+          ['sy’n siarad', 'who speak'],
+          ['sy ddim yn siarad', 'who don’t speak'],
+          ['sy wedi dysgu', 'who have learned'],
+          ['oedd yn byw', 'who were living, used to live'],
+          ['ddaeth', 'who came', 'a ddaeth'],
+          ['fydd yma', 'who will be here'],
+        ]),
+      ],
+    },
+    notes: [
+      'Welsh doesn’t need a word for who, which or that. The verb goes straight after the person or thing.',
+      'If the person or thing is doing it now, use sy’n: pobl sy’n byw yma = people who live here.',
+      'If someone else is doing it, use the normal verb: y bwyd dw i’n hoffi = the food (that) I like. Not sy.',
+      'In the past the verb softens and stays singular, even for many people: y bobl ddaeth yma = the people who came here.',
+      'What I said, that which I said: be ddwedais i. In writing: yr hyn ddwedais i. Dyna be ddwedais i = that’s what I said.',
+      'The place where: lle. The reason why: pam. Dyna pam dw i yma = that’s why I’m here.',
+      'The one who: yr un sy’n … The ones who: y rhai sy’n …',
+    ],
+    examples: [
+      { cy: 'Dw i’n nabod pobl sy’n siarad Cymraeg.', en: 'I know people who speak Welsh.' },
+      { cy: 'Dyna be ddwedais i.', en: 'That’s what I said.' },
+      { cy: 'Dyna’r bwyd dw i’n hoffi.', en: 'That’s the food I like.' },
+      { cy: 'Dw i’n deall be ddwedaist ti.', en: 'I understand what you said.' },
+      { cy: 'Dyma’r tŷ lle dw i’n aros.', en: 'This is the house where I’m staying.' },
+    ],
+    questions: [
+      { q: 'the food that I like = y bwyd ___ hoffi', answer: 'dw i’n', wrong: ['sy’n', 'sy i’n', 'bod i’n'], why: 'I do the liking, not the food, so use the normal dw i’n.' },
+      { q: 'the woman who lives here = y ddynes ___ byw yma', answer: 'sy’n', wrong: ['mae’n', 'pwy’n', 'ydy’n'], why: 'She does the living, now, so sy’n. pwy only asks questions.' },
+      { q: 'the people who came here = y bobl ___ yma', answer: 'ddaeth', wrong: ['sy’n daeth', 'ddaethon', 'pwy daeth'], why: 'In the past: soft mutation, and the verb stays singular.' },
+      { q: 'That’s what I said. = Dyna ___ ddwedais i.', answer: 'be', wrong: ['bod', 'sy', 'pwy'], why: 'be = what, that which. In writing you’ll see yr hyn.' },
+      { q: 'That’s why I’m here. = Dyna ___ dw i yma.', answer: 'pam', wrong: ['be', 'sy', 'pan'], why: 'dyna pam = that’s why.' },
+      { q: '“y gair ddwedaist ti” means …', answer: 'the word you said', wrong: ['the word I said', 'you said a word', 'who said the word'], why: 'the word + (that) you said. Welsh leaves out “that”.' },
+      { q: '“Mae’r bobl oedd yn byw yma yn siarad Cymraeg.” Which people?', answer: 'the people who used to live here', wrong: ['the people who live here now', 'the people who will live here', 'the people who don’t live here'], why: 'oedd yn byw = who were living, who used to live.' },
+    ],
+  },
+  {
+    id: 'more',
+    title: 'More, so much, that much',
+    need: 'For comparing places, languages and how much you’ve learned.',
+    table: {
+      rows: ['more', 'more than', 'a lot more', 'so much', 'that much more', 'that much', 'more and more', 'so difficult'],
+      core: [0, 1, 2, 3, 4, 5, 6, 7],
+      columns: [
+        col('Welsh', [
+          ['mwy', 'more'],
+          ['mwy na', 'more than', 'mwy nag'],
+          ['llawer mwy', 'a lot more'],
+          ['cymaint', 'so much', 'gymaint'],
+          ['cymaint mwy', 'so much more, that much more', 'gymaint mwy'],
+          ['cymaint â hynny', 'that much', 'gymaint â hynny'],
+          ['mwy a mwy', 'more and more'],
+          ['mor anodd', 'so difficult'],
+        ]),
+      ],
+    },
+    notes: [
+      'Short words take -ach: anodd → anoddach (harder), hawdd → hawddach (easier). Then na = than.',
+      'Four to learn by heart: da → gwell (better), drwg → gwaeth (worse), mawr → mwy (bigger), bach → llai (smaller).',
+      'The most: gorau (best), gwaetha (worst), mwya (biggest), anodda (hardest).',
+      'mor = so. mor … â = as … as: mor fawr â Trelew = as big as Trelew.',
+      'The more the better: Gorau po fwya!',
+    ],
+    examples: [
+      { cy: 'Dw i’n deall mwy a mwy bob dydd.', en: 'I understand more and more every day.' },
+      { cy: 'Dw i wedi dysgu cymaint yma.', en: 'I’ve learned so much here.' },
+      { cy: 'Mae Cymraeg yn anoddach na Sbaeneg.', en: 'Welsh is harder than Spanish.' },
+    ],
+    questions: [
+      { q: 'Welsh is harder than Spanish. = Mae Cymraeg yn ___ Sbaeneg.', answer: 'anoddach na', wrong: ['anodd na', 'mor anodd na', 'anodda na'], why: '-ach + na = harder than.' },
+      { q: 'I’ve learned so much. = Dw i wedi dysgu ___.', answer: 'cymaint', wrong: ['mor', 'llai', 'gorau'], why: 'cymaint = so much. mor goes before a describing word: mor dda.' },
+      { q: 'better', answer: 'gwell', wrong: ['mwy da', 'daach', 'gorau'], why: 'da → gwell → gorau: good, better, best.' },
+      { q: '“Gorau po fwya!” means …', answer: 'The more the better!', wrong: ['The best is over!', 'Bigger than the best!', 'As good as ever!'], why: 'A set phrase. Say it when someone invites a crowd.' },
     ],
   },
   {
