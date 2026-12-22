@@ -1,0 +1,41 @@
+name: Weekly reminders
+
+on:
+  # Hourly on Sundays and Mondays (UTC); the script works out each device's local time.
+  schedule:
+    - cron: '17 * * * 0,1'
+  workflow_dispatch:
+    inputs:
+      send:
+        description: 'Send now: test, monday or sunday. Leave blank for the normal schedule.'
+        required: false
+        default: 'test'
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency: reminders
+
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: reminders/package-lock.json
+      - run: npm ci --prefix reminders
+      - run: node reminders/remind.mjs
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          FORCE: ${{ github.event.inputs.send }}
+      # GitHub pauses schedules after 60 days without repo activity.
+      - name: Keep the schedule alive
+        if: github.event_name == 'schedule'
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/reminders.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}
