@@ -142,7 +142,7 @@ export const KIT_ASKS: KitAsk[] = [
     ],
   },
   {
-    question: { cy: 'Pa mor hir dach chi’n byw yma?', en: 'How long have you lived here?' },
+    question: { cy: 'Ers pryd dach chi’n byw yma?', en: 'How long have you lived here?' },
     answers: [
       { cy: 'Dw i’n byw yma ers deg mlynedd.', en: 'I’ve lived here for ten years.' },
       { cy: 'Dw i’n byw yma ers erioed.', en: 'I’ve always lived here.' },

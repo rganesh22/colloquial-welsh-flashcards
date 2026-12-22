@@ -259,7 +259,9 @@ async function main() {
   for (const d of days) {
     const today = words.filter((w) => w.day === d.day)
     d.examples.forEach((e, i) => {
-      const w = today.find((x) => x.cy.toLowerCase() === e.word.toLowerCase()) ?? today[i]
+      const named = today.find((x) => x.cy.toLowerCase() === e.word.toLowerCase())
+      // By position only for a card with no example: the word may have left this day.
+      const w = named ?? (today[i]?.ex ? null : today[i])
       if (w) w.ex = { cy: e.cy, en: e.en }
     })
   }
