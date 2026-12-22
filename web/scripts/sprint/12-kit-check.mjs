@@ -1,6 +1,6 @@
 /**
- * Step 12 (check only): every Welsh line in the video kit
- * (src/data/sprint/kit.ts) must use only words the sprint teaches by day 45.
+ * Step 12 (check only): every Welsh line in the video kit (src/data/sprint/kit.ts)
+ * and the grammar tables (src/data/sprint/grammarCore.ts) must use only words the sprint teaches by day 45.
  * Prints the words that don't, so they can be added in practice-data.mjs.
  *
  *   node scripts/sprint/12-kit-check.mjs
@@ -21,8 +21,13 @@ const NAMES = new Set(['alex', 'elena', 'ifor', 'india', 'gaiman', 'trevelin', '
 const server = await createServer({ root, logLevel: 'error', appType: 'custom', server: { middlewareMode: true, hmr: false } })
 try {
   const kit = await server.ssrLoadModule('/src/data/sprint/kit.ts')
+  const grammar = await server.ssrLoadModule('/src/data/sprint/grammarCore.ts')
+  // The tables teach their own forms; their examples may use them.
+  for (const t of grammar.GRAMMAR_TOPICS)
+    for (const c of t.table?.columns ?? []) for (const x of c.cells) for (const f of knownTokens([{ cy: x.cy }])) known.add(f)
+  const lines = [...kit.kitWelsh(), ...grammar.grammarWelsh()]
   const bad = new Map()
-  for (const line of kit.kitWelsh()) {
+  for (const line of lines) {
     const quoted = line.replace(/“[^”]*”/g, '')
     for (const t of unknownIn(quoted, known)) {
       if (NAMES.has(t)) continue
@@ -30,7 +35,7 @@ try {
       bad.get(t).push(line)
     }
   }
-  if (!bad.size) console.log(`Kit OK: ${kit.kitWelsh().length} lines, every word is taught.`)
+  if (!bad.size) console.log(`Kit and grammar OK: ${lines.length} lines, every word is taught.`)
   for (const [w, ls] of bad) console.log(`${w}  ←  ${ls[0]}`)
 } finally {
   await server.close()

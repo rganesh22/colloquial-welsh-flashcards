@@ -25,6 +25,7 @@ import {
   type SprintState,
 } from '../lib/sprint'
 import { playWelshSequence, speakWelsh } from '../lib/tts'
+import { GrammarCram } from './GrammarCram'
 import { VideoKit } from './VideoKit'
 import type { IntroProfile } from '../lib/trip'
 import type { DirectionMode, ProgressMap } from '../lib/types'
@@ -58,7 +59,7 @@ export function SprintView(props: Props) {
   const { state, onState, progress, direction } = props
   const current = currentSprintDay(state, progress, direction)
   const [viewDay, setViewDay] = useState(current)
-  const [open, setOpen] = useState<SprintBlock | 'lists' | 'kit' | null>(null)
+  const [open, setOpen] = useState<SprintBlock | 'lists' | 'kit' | 'grammar' | null>(null)
   const content = sprintDay(viewDay)
   const apiKey = getApiKey(props.apiKeyStored)
 
@@ -92,6 +93,9 @@ export function SprintView(props: Props) {
         }}
       />
     )
+  }
+  if (open === 'grammar') {
+    return <GrammarCram apiKey={apiKey} daysLeft={left} onBack={() => setOpen(null)} />
   }
   if (open === 'kit') {
     return <VideoKit apiKeyStored={props.apiKeyStored} profile={props.profile} onBack={() => setOpen(null)} onStory={props.onStory} />
@@ -201,6 +205,10 @@ export function SprintView(props: Props) {
           )
         })}
       </ol>
+
+      <button type="button" className="secondary-btn sprint-lists-btn" onClick={() => setOpen('grammar')}>
+        Grammar you need: tables and quiz
+      </button>
 
       <details className="sprint-plan" open={viewDay > current}>
         <summary>What day {viewDay} teaches</summary>
