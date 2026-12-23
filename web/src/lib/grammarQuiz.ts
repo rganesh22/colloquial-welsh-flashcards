@@ -3,8 +3,8 @@ import { GRAMMAR_TOPICS, type Cell, type GrammarTopic } from '../data/sprint/gra
 /** Right answers in a row, per question. Kept in this browser only. */
 export type GrammarScores = Record<string, number>
 const KEY = 'cw-grammar-core-v1'
-/** This many right in a row counts as solid. */
-export const SOLID = 2
+/** Right answers in a row after which a question stops coming first. */
+const WARM = 3
 export const ROUND = 12
 
 export interface QuizItem {
@@ -63,20 +63,22 @@ function shuffled<T>(xs: T[]): T[] {
 const forms = (c: Cell) => [c.cy, ...(c.also ?? [])].map(plain)
 const cellId = (t: GrammarTopic, c: number, r: number) => `${t.id}:${c}:${r}`
 
-/** The questions that make a topic solid: the rows to say, and the hand-written ones. */
+/** A topic's key questions: the rows to say, and the hand-written ones. */
 export function coreIds(t: GrammarTopic): string[] {
   const cells = (t.table?.columns ?? []).flatMap((_, c) => t.table!.core.map((r) => cellId(t, c, r)))
   return [...cells, ...t.questions.map((_, i) => `${t.id}:q${i}`)]
 }
 
-export function topicProgress(t: GrammarTopic, scores: GrammarScores): { solid: number; total: number } {
+/** How many of the key questions you got right the last time you saw them. */
+export function topicProgress(t: GrammarTopic, scores: GrammarScores): { right: number; total: number } {
   const ids = coreIds(t)
-  return { solid: ids.filter((id) => (scores[id] ?? 0) >= SOLID).length, total: ids.length }
+  return { right: ids.filter((id) => (scores[id] ?? 0) > 0).length, total: ids.length }
 }
 
-export const topicSolid = (t: GrammarTopic, scores: GrammarScores): boolean => {
-  const p = topicProgress(t, scores)
-  return p.solid === p.total
+/** Done once you've been through one quiz on it, whatever you got right. The mixed quiz brings back the rest. */
+export function topicDone(t: GrammarTopic, scores: GrammarScores): boolean {
+  const seen = Object.keys(scores).filter((id) => id.startsWith(`${t.id}:`)).length
+  return seen >= Math.min(ROUND, coreIds(t).length)
 }
 
 /** Three wrong cells: the same tense for other people first, then the same person elsewhere. */
@@ -139,7 +141,7 @@ function itemsOf(t: GrammarTopic, everyone: boolean): (() => QuizItem)[] {
 /** A round of questions, weakest first. */
 export function buildRound(topics: GrammarTopic[], scores: GrammarScores, everyone: boolean): QuizItem[] {
   const items = shuffled(topics.flatMap((t) => itemsOf(t, everyone))).map((make) => make())
-  items.sort((a, b) => Math.min(SOLID, scores[a.id] ?? 0) - Math.min(SOLID, scores[b.id] ?? 0))
+  items.sort((a, b) => Math.min(WARM, scores[a.id] ?? 0) - Math.min(WARM, scores[b.id] ?? 0))
   return shuffled(items.slice(0, ROUND))
 }
 

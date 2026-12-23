@@ -1,7 +1,7 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { GRAMMAR_TOPICS } from '../data/sprint/grammarCore'
 import { getApiKey } from '../lib/gemini'
-import { loadGrammarScores, topicSolid } from '../lib/grammarQuiz'
+import { loadGrammarScores, topicDone } from '../lib/grammarQuiz'
 import {
   blockDone,
   calendarDay,
@@ -65,6 +65,17 @@ export function SprintView(props: Props) {
   const [open, setOpen] = useState<SprintBlock | 'lists' | 'kit' | null>(null)
   const content = sprintDay(viewDay)
   const apiKey = getApiKey(props.apiKeyStored)
+
+  // Quizzes finished before one quiz was enough never ticked a day: count them, once.
+  useEffect(() => {
+    if (Object.values(state.done).some((blocks) => blocks.includes('grammar'))) return
+    const scores = loadGrammarScores()
+    if (!GRAMMAR_TOPICS.some((t) => topicDone(t, scores))) return
+    const next = markBlock(state, current, 'grammar')
+    onState(next)
+    setViewDay(currentSprintDay(next, progress, direction))
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- only when the sprint opens
+  }, [])
 
   const cal = calendarDay(state)
   const gap = current - cal
@@ -130,7 +141,7 @@ export function SprintView(props: Props) {
 
   const catchUp = isCatchUpDay(viewDay)
   const grammarScores = loadGrammarScores()
-  const nextTopic = GRAMMAR_TOPICS.find((t) => !topicSolid(t, grammarScores))
+  const nextTopic = GRAMMAR_TOPICS.find((t) => !topicDone(t, grammarScores))
   const unseen = unseenWordIds(progress, viewDay, direction)
   const alreadyKnown = catchUp ? 0 : knownFromFlashcards(progress, viewDay, direction)
   const nextStep = STEPS.find((s) => !blockDone(state, viewDay, s.id, progress, direction))
@@ -191,7 +202,7 @@ export function SprintView(props: Props) {
               : s.id === 'grammar'
                 ? nextTopic
                   ? `Next: ${nextTopic.title}`
-                  : 'All solid. Keep it warm with a mixed quiz.'
+                  : 'All topics done. Mixed quiz, weakest first.'
               : s.id === 'pattern'
                 ? `${content.build.length} sentences to build`
                 : s.id === 'story'

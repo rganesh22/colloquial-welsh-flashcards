@@ -6,8 +6,8 @@ import {
   mixTopics,
   plain,
   saveGrammarScores,
+  topicDone,
   topicProgress,
-  topicSolid,
   type GrammarScores,
   type QuizItem,
 } from '../lib/grammarQuiz'
@@ -25,11 +25,15 @@ export function GrammarCram({
   apiKey: string | null
   daysLeft: number
   onBack: () => void
-  /** Ticks the day's grammar: a topic made solid, or a mixed quiz finished. */
+  /** Ticks the day's grammar: any quiz finished. */
   onDone: () => void
 }) {
-  const [screen, setScreen] = useState<Screen>({ name: 'list' })
   const [scores, setScores] = useState<GrammarScores>(loadGrammarScores)
+  // Straight to the next topic; once they're all done, straight to the mixed quiz.
+  const [screen, setScreen] = useState<Screen>(() => {
+    const topic = GRAMMAR_TOPICS.find((t) => !topicDone(t, scores))
+    return topic ? { name: 'topic', topic } : { name: 'quiz', topics: GRAMMAR_TOPICS }
+  })
   const say = (text: string) => void speakWelsh({ text, apiKey }).catch(() => {})
 
   const go = (s: Screen) => {
@@ -51,9 +55,8 @@ export function GrammarCram({
         scores={scores}
         say={say}
         onAnswer={record}
-        onFinish={() => {
-          if (!one || topicSolid(one, scores)) onDone()
-        }}
+        onFinish={onDone}
+        onToday={onBack}
         onBack={() => go(one ? { name: 'topic', topic: one } : { name: 'list' })}
         onList={() => go({ name: 'list' })}
       />
@@ -71,9 +74,9 @@ export function GrammarCram({
     )
   }
 
-  const solid = GRAMMAR_TOPICS.filter((t) => topicSolid(t, scores)).length
-  const next = GRAMMAR_TOPICS.find((t) => !topicSolid(t, scores))
-  const todo = GRAMMAR_TOPICS.length - solid
+  const finished = GRAMMAR_TOPICS.filter((t) => topicDone(t, scores)).length
+  const next = GRAMMAR_TOPICS.find((t) => !topicDone(t, scores))
+  const todo = GRAMMAR_TOPICS.length - finished
   // Keep the last two days for mixed practice.
   const perDay = Math.max(1, Math.ceil(todo / Math.max(1, daysLeft - 2)))
   return (
@@ -84,11 +87,11 @@ export function GrammarCram({
         </button>
         <h2>Gramadeg · The grammar you need</h2>
         <p className="muted-line">
-          {GRAMMAR_TOPICS.length} short topics, the most useful first. Read the table, then take the quiz. A topic is solid when you’ve answered each
-          key question right twice in a row. Make one solid, or finish a mixed quiz, to tick off today’s grammar.
+          {GRAMMAR_TOPICS.length} short topics, the most useful first. Read the table, then take the quiz. Finish any quiz to
+          tick off today’s grammar. The mixed quiz brings back what you missed.
         </p>
         <p className="muted-line">
-          {solid} of {GRAMMAR_TOPICS.length} solid
+          {finished} of {GRAMMAR_TOPICS.length} done
           {next ? ` · aim for ${perDay} a day, then mix` : ' · keep them warm with the mix'}
         </p>
       </header>
@@ -109,7 +112,7 @@ export function GrammarCram({
       <ol className="gram-list">
         {GRAMMAR_TOPICS.map((t, i) => {
           const p = topicProgress(t, scores)
-          const done = p.solid === p.total
+          const done = topicDone(t, scores)
           return (
             <li key={t.id}>
               <button type="button" className={`sprint-step ${done ? 'done' : ''}`} onClick={() => go({ name: 'topic', topic: t })}>
@@ -121,7 +124,7 @@ export function GrammarCram({
                   <span className="sprint-step-detail">{t.need}</span>
                 </span>
                 <span className="sprint-step-min">
-                  {p.solid}/{p.total}
+                  {p.right}/{p.total}
                 </span>
               </button>
             </li>
@@ -209,7 +212,7 @@ function Topic({
         ))}
       </div>
       <button type="button" className="primary-btn" onClick={onQuiz}>
-        Quiz me on this ({p.solid}/{p.total} solid)
+        Quiz me on this{p.right > 0 && ` (${p.right}/${p.total} right so far)`}
       </button>
     </section>
   )
@@ -221,6 +224,7 @@ function Quiz({
   say,
   onAnswer,
   onFinish,
+  onToday,
   onBack,
   onList,
 }: {
@@ -228,7 +232,9 @@ function Quiz({
   scores: GrammarScores
   say: (t: string) => void
   onAnswer: (id: string, right: boolean) => void
+  /** Every question of the round has been answered once. */
   onFinish: () => void
+  onToday: () => void
   onBack: () => void
   onList: () => void
 }) {
@@ -254,8 +260,6 @@ function Quiz({
   const item = items[i]
   if (!item) {
     const first = items.length - again.length
-    const p = topics.length === 1 ? topicProgress(topics[0]!, scores) : null
-    const ticked = !p || p.solid === p.total
     return (
       <section className="sprint sprint-panel">
         <header className="sprint-panel-head">
@@ -263,11 +267,7 @@ function Quiz({
           <p className="muted-line">
             {first - missed.length} of {first} right first time
           </p>
-          <p className="muted-line">
-            {ticked
-              ? 'That’s your grammar ticked off for today.'
-              : `${p!.solid} of ${p!.total} solid. Do another round to finish this topic.`}
-          </p>
+          <p className="muted-line">That’s your grammar ticked off for today.</p>
         </header>
         {missed.length > 0 && (
           <div className="kit-block">
@@ -283,7 +283,10 @@ function Quiz({
           </div>
         )}
         <div className="mock-actions">
-          <button type="button" className="primary-btn" onClick={() => restart(everyone)}>
+          <button type="button" className="primary-btn" onClick={onToday}>
+            Back to today
+          </button>
+          <button type="button" className="secondary-btn" onClick={() => restart(everyone)}>
             Another round
           </button>
           <button type="button" className="secondary-btn" onClick={onBack}>
@@ -306,6 +309,8 @@ function Quiz({
     setGiven(text)
     onAnswer(item.id, ok)
     if (item.sound) say(item.sound)
+    // Only repeats left: the round counts, even if you leave now.
+    if (items.slice(i + 1).every((x) => again.includes(x.id))) onFinish()
     if (!ok && !again.includes(item.id)) {
       setMissed((m) => [...m, item])
       setAgain((a) => [...a, item.id])
@@ -315,7 +320,6 @@ function Quiz({
   const forward = () => {
     setGiven(null)
     setDraft('')
-    if (i + 1 >= items.length) onFinish()
     setI((n) => n + 1)
   }
 
