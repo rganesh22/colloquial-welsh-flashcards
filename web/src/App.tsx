@@ -77,7 +77,7 @@ import { NumberField } from './components/NumberField'
 import { GrammarBlock } from './components/GrammarBlock'
 import { grammarLabel } from './lib/grammar'
 import { speakWelsh } from './lib/tts'
-import { useKeydown } from './lib/keys'
+import { keyTaken, overlayOpen, useKeydown } from './lib/keys'
 import { formatElapsed } from './lib/format'
 import {
   accountSyncEnabled,
@@ -127,6 +127,9 @@ import './App.css'
 import './trip.css'
 import './sprint.css'
 import { SprintView } from './components/SprintView'
+import { Key } from './components/Key'
+import { KeyHelp } from './components/KeyHelp'
+import { useKeyboardNav } from './lib/keyboard'
 import {
   markBlock,
   SPRINT_NEW_PER_DAY,
@@ -168,6 +171,7 @@ export default function App() {
   const [accountDetail, setAccountDetail] = useState(
     syncOn ? 'Checking your account…' : 'Saved in this browser',
   )
+  const [helpOpen, setHelpOpen] = useState(false)
   const [accountUser, setAccountUser] = useState<AccountUser | null>(null)
 
   useEffect(() => {
@@ -385,13 +389,18 @@ export default function App() {
   }
 
   const locked = syncOn && !accountUser
+  useKeyboardNav()
+  // On a new page the header button that opened it lets go, so Enter means the page's green button.
+  useEffect(() => {
+    if (document.activeElement instanceof HTMLElement && document.activeElement.closest('.topbar')) document.activeElement.blur()
+  }, [view.name])
 
   useKeydown(
     (e) => {
       if (locked) return
       if (e.key === 'Escape') {
-        // Study view owns Escape (activity skip / exit).
-        if (view.name === 'study') return
+        // Study view owns Escape (activity skip / exit); the sprint's own back links have it too.
+        if ((view.name === 'study' || view.name === 'sprint') && !overlayOpen()) return
         e.preventDefault()
         goBackFromView()
         return
@@ -482,6 +491,8 @@ export default function App() {
           <button
             type="button"
             className={`ghost-btn ${view.name === 'sprint' ? 'is-on' : ''}`}
+            // Not while studying: a slip of the finger would end the session.
+            aria-keyshortcuts={view.name === 'study' ? undefined : 's'}
             onClick={() => setView({ name: 'sprint' })}
           >
             Sprint
@@ -494,7 +505,7 @@ export default function App() {
               if ((e.target as HTMLElement).closest('.nav-more-menu button')) moreRef.current?.removeAttribute('open')
             }}
           >
-            <summary className={`ghost-btn ${['home', 'trip', 'trip-block', 'mutations'].includes(view.name) ? 'is-on' : ''}`}>
+            <summary aria-keyshortcuts="m" className={`ghost-btn ${['home', 'trip', 'trip-block', 'mutations'].includes(view.name) ? 'is-on' : ''}`}>
               Other ▾
             </summary>
             <div className="nav-more-menu">
@@ -524,9 +535,19 @@ export default function App() {
               className="ghost-btn"
               onClick={() => setView(backTarget(view))}
             >
-              Back
+              Back <Key k="Esc" />
             </button>
           )}
+          <button
+            type="button"
+            className="ghost-btn key-help-btn"
+            aria-label="Keyboard shortcuts"
+            aria-keyshortcuts="?"
+            title="Keyboard shortcuts (?)"
+            onClick={() => setHelpOpen(true)}
+          >
+            ?
+          </button>
         </div>
       </header>
 
@@ -772,6 +793,7 @@ export default function App() {
         temperature={settings.askTemperature}
         onSettings={updateSettings}
       />
+      <KeyHelp open={helpOpen} onClose={() => setHelpOpen(false)} />
       <ProgressPanel
         open={progressOpen}
         onClose={() => setProgressOpen(false)}
@@ -1405,6 +1427,7 @@ function HomeView({
                   key={seg.index}
                   type="button"
                   className={`learn-segment-btn ${isCurrent ? 'primary-btn' : 'secondary-btn'} ${seg.status}`}
+                  data-nav-start={isCurrent ? '' : undefined}
                   onClick={() => onLearnSegment(seg)}
                   disabled={disabled}
                 >
@@ -2233,15 +2256,18 @@ function StudyView({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [waitUntil, current, progress])
 
+  // A new card starts clean: Space flips it, rather than pressing the button used on the last one.
+  const shownId = current?.progressId
+  useEffect(() => {
+    if (document.activeElement instanceof HTMLElement && document.activeElement.closest('.study')) document.activeElement.blur()
+  }, [shownId])
+
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
-      if (
-        e.target instanceof HTMLInputElement ||
-        e.target instanceof HTMLTextAreaElement
-      )
-        return
+      if (keyTaken(e)) return
 
       if (e.key === 'Escape') {
+        if (overlayOpen()) return
         e.preventDefault()
         onExit()
         return
@@ -2458,8 +2484,8 @@ function StudyView({
               Learn more new
             </button>
           )}
-          <button type="button" className="ghost-btn" onClick={onExit}>
-            {filter.kind === 'all' ? 'Back home' : 'Back to lesson'}
+          <button type="button" className="ghost-btn" aria-keyshortcuts={canLearnMore ? undefined : 'Enter'} onClick={onExit}>
+            {filter.kind === 'all' ? 'Back home' : 'Back to lesson'} <Key k={canLearnMore ? 'Esc' : 'Enter'} />
           </button>
         </div>
       </div>
@@ -2526,8 +2552,8 @@ function StudyView({
               ← Back
             </button>
           )}
-          <button type="button" className="ghost-btn" onClick={onExit}>
-            {filter.kind === 'all' ? 'Back home' : 'Back to lesson'}
+          <button type="button" className="ghost-btn" aria-keyshortcuts={canLearnMore ? undefined : 'Enter'} onClick={onExit}>
+            {filter.kind === 'all' ? 'Back home' : 'Back to lesson'} <Key k={canLearnMore ? 'Esc' : 'Enter'} />
           </button>
         </div>
       </div>
@@ -2863,10 +2889,16 @@ function StudyView({
         <button
           type="button"
           className="text-link"
+          aria-keyshortcuts="a"
           onClick={() => onAsk(context)}
         >
           Ask
         </button>
+        <Key k="A" />
+        <span className="key-hint-group">
+          <span className="link-sep">·</span>
+          <Key k="Esc" /> <span className="muted-inline">exit</span>
+        </span>
       </div>
 
       {flipped ? (

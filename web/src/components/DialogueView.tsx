@@ -5,6 +5,7 @@ import { micSupported, startMic, type MicSession } from '../lib/recorder'
 import { playWelshSequence, speakWelsh } from '../lib/tts'
 import { lineVoice } from '../lib/courseAudio'
 
+import { Key } from './Key'
 import { SpeakButton } from './SpeakButton'
 
 /**
@@ -80,8 +81,8 @@ export function DialogueView({
   return (
     <div className="dialogue-page">
       <div className="talk-head">
-        <button type="button" className="ghost-btn" onClick={onClose}>
-          Back
+        <button type="button" className="ghost-btn" aria-keyshortcuts="Escape" onClick={onClose}>
+          Back <Key k="Esc" />
         </button>
         <div className="talk-titles">
           <p className="book-kicker">{mode === 'listen' ? 'Listen' : 'Shadow'}</p>
@@ -105,28 +106,33 @@ export function DialogueView({
             <button
               type="button"
               className="primary-btn"
+              aria-keyshortcuts="Enter r"
               onClick={() => void playAll()}
               disabled={playing}
             >
-              {playing ? 'Playing…' : plays === 0 ? 'Play' : 'Play again'}
+              {playing ? 'Playing…' : plays === 0 ? 'Play' : 'Play again'} <Key k="R" />
             </button>
             <label className="settings-check">
               <input
                 type="checkbox"
                 checked={showText}
+                aria-keyshortcuts="t"
                 onChange={(e) => setShowText(e.target.checked)}
               />
-              <span>Show text</span>
+              <span>
+                Show text <Key k="T" />
+              </span>
             </label>
           </div>
           {showText && <Script dialogue={dialogue} apiKey={apiKey} />}
           <button
             type="button"
             className="secondary-btn"
+            aria-keyshortcuts="n"
             onClick={onDone}
             disabled={plays < 1}
           >
-            Done listening
+            Done listening <Key k="N" />
           </button>
         </section>
       )}
@@ -159,26 +165,29 @@ export function DialogueView({
               <button
                 type="button"
                 className="primary-btn"
+                aria-keyshortcuts="r"
                 onClick={() => void speakWelsh({ ...lineVoice(current), apiKey: key })}
               >
-                Play model
+                Play model <Key k="R" />
               </button>
               {micSupported() && (
                 <button
                   type="button"
                   className={`secondary-btn ${mic ? 'recording' : ''}`}
+                  aria-keyshortcuts="Space"
                   onClick={() => void recordToggle(current.i)}
                 >
-                  {mic ? 'Stop' : 'Record me'}
+                  {mic ? 'Stop' : 'Record me'} <Key k="Space" />
                 </button>
               )}
               {mine[current.i] && (
                 <button
                   type="button"
                   className="secondary-btn"
+                  aria-keyshortcuts="h"
                   onClick={() => playMine(current.i)}
                 >
-                  Play me
+                  Play me <Key k="H" />
                 </button>
               )}
             </div>
@@ -187,22 +196,24 @@ export function DialogueView({
             <button
               type="button"
               className="ghost-btn"
+              aria-keyshortcuts="ArrowLeft"
               onClick={() => setLineIdx((i) => Math.max(0, i - 1))}
               disabled={lineIdx === 0}
             >
-              Previous
+              Previous <Key k="←" />
             </button>
             {lineIdx < shadowLines.length - 1 ? (
               <button
                 type="button"
                 className="secondary-btn"
+                aria-keyshortcuts="Enter ArrowRight"
                 onClick={() => setLineIdx((i) => i + 1)}
               >
-                Next line
+                Next line <Key k="Enter" />
               </button>
             ) : (
-              <button type="button" className="primary-btn" onClick={onDone}>
-                Done shadowing
+              <button type="button" className="primary-btn" aria-keyshortcuts="Enter" onClick={onDone}>
+                Done shadowing <Key k="Enter" />
               </button>
             )}
           </div>

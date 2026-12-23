@@ -12,6 +12,7 @@ import { getApiKey } from '../lib/gemini'
 import { speakWelsh } from '../lib/tts'
 import type { IntroProfile } from '../lib/trip'
 import { DialogueView } from './DialogueView'
+import { Key } from './Key'
 import { MockInterview } from './MockInterview'
 
 /** Ready-made conversations from the Patagonia course that fit the sprint's words. */
@@ -60,8 +61,8 @@ export function VideoKit({
   return (
     <section className="sprint sprint-panel kit">
       <header className="sprint-panel-head">
-        <button type="button" className="talk-link" onClick={onBack}>
-          ← Today
+        <button type="button" className="talk-link" aria-keyshortcuts="Escape" onClick={onBack}>
+          ← Today <Key k="Esc" />
         </button>
         <h2>Fideo · Video kit</h2>
         <p className="muted-line">
@@ -69,8 +70,8 @@ export function VideoKit({
           hide the English.
         </p>
         <label className="kit-quiz">
-          <input type="checkbox" checked={quiz} onChange={(e) => setQuiz(e.target.checked)} />
-          <span>Say it first: show the English, say the Welsh out loud, then tap to check</span>
+          <input type="checkbox" checked={quiz} aria-keyshortcuts="t" onChange={(e) => setQuiz(e.target.checked)} />
+          <span>Say it first: show the English, say the Welsh out loud, then tap to check <Key k="T" /></span>
         </label>
       </header>
 
@@ -80,8 +81,8 @@ export function VideoKit({
           Your name, where you’re from, why Welsh. Every conversation starts here, so make it automatic. It also has the 16 questions
           locals will ask you, with answers to rehearse.
         </p>
-        <button type="button" className="secondary-btn" onClick={onStory}>
-          Open your story and the 16 questions
+        <button type="button" className="secondary-btn" aria-keyshortcuts="o" onClick={onStory}>
+          Open your story and the 16 questions <Key k="O" />
         </button>
       </div>
 
@@ -91,8 +92,8 @@ export function VideoKit({
           The real test: a pretend local asks you questions out loud, you answer, ask your own, and rescue yourself when it gets too
           fast. Record yourself and compare with a model answer.
         </p>
-        <button type="button" className="primary-btn" onClick={() => setMock(true)}>
-          Start a mock interview
+        <button type="button" className="primary-btn" aria-keyshortcuts="Enter" onClick={() => setMock(true)}>
+          Start a mock interview <Key k="Enter" />
         </button>
       </div>
 

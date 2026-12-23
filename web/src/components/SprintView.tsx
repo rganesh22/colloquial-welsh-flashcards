@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { GRAMMAR_TOPICS } from '../data/sprint/grammarCore'
 import { getApiKey } from '../lib/gemini'
 import { loadGrammarScores, topicDone } from '../lib/grammarQuiz'
@@ -27,7 +27,9 @@ import {
   type SprintState,
 } from '../lib/sprint'
 import { playWelshSequence, speakWelsh } from '../lib/tts'
+import { EasyWelshPlayer } from './EasyWelshPlayer'
 import { GrammarCram } from './GrammarCram'
+import { Key } from './Key'
 import { VideoKit } from './VideoKit'
 import type { IntroProfile } from '../lib/trip'
 import type { DirectionMode, ProgressMap } from '../lib/types'
@@ -76,6 +78,11 @@ export function SprintView(props: Props) {
     setViewDay(currentSprintDay(next, progress, direction))
     // eslint-disable-next-line react-hooks/exhaustive-deps -- only when the sprint opens
   }, [])
+
+  // Every step opens, and closes, at the top.
+  useEffect(() => {
+    window.scrollTo({ top: 0 })
+  }, [open])
 
   const cal = calendarDay(state)
   const gap = current - cal
@@ -159,10 +166,30 @@ export function SprintView(props: Props) {
     <section className="sprint">
       <header className="sprint-head">
         <p className="sprint-kicker">
-          Diwrnod {viewDay} / {SPRINT_DAYS}
+          <span className="sprint-day-nav">
+            <button
+              type="button"
+              aria-label="Previous day"
+              aria-keyshortcuts="ArrowLeft"
+              disabled={viewDay <= 1}
+              onClick={() => setViewDay(viewDay - 1)}
+            >
+              ‹
+            </button>
+            Diwrnod {viewDay} / {SPRINT_DAYS}
+            <button
+              type="button"
+              aria-label="Next day"
+              aria-keyshortcuts="ArrowRight"
+              disabled={viewDay >= SPRINT_DAYS}
+              onClick={() => setViewDay(viewDay + 1)}
+            >
+              ›
+            </button>
+          </span>
           {viewDay !== current && (
-            <button type="button" className="talk-link" onClick={() => setViewDay(current)}>
-              back to today
+            <button type="button" className="talk-link" aria-keyshortcuts="Escape" onClick={() => setViewDay(current)}>
+              back to today <Key k="Esc" />
             </button>
           )}
         </p>
@@ -215,6 +242,8 @@ export function SprintView(props: Props) {
               <button
                 type="button"
                 className={`sprint-step ${done ? 'done' : ''} ${isNext ? 'next' : ''}`}
+                aria-keyshortcuts={isNext ? `${i + 1} Enter` : String(i + 1)}
+                data-nav-start={isNext ? '' : undefined}
                 onClick={() => start(s.id)}
               >
                 <span className="sprint-step-n" aria-hidden>
@@ -226,7 +255,9 @@ export function SprintView(props: Props) {
                   </span>
                   <span className="sprint-step-detail">{detail}</span>
                 </span>
-                <span className="sprint-step-min">{s.minutes}′</span>
+                <span className="sprint-step-min">
+                  {s.minutes}′ <Key k={String(i + 1)} />
+                </span>
               </button>
             </li>
           )
@@ -234,7 +265,9 @@ export function SprintView(props: Props) {
       </ol>
 
       <details className="sprint-plan" open={viewDay > current}>
-        <summary>What day {viewDay} teaches</summary>
+        <summary aria-keyshortcuts="d">
+          What day {viewDay} teaches <Key k="D" />
+        </summary>
         <DayPlan day={content} apiKey={apiKey} />
       </details>
 
@@ -248,11 +281,11 @@ export function SprintView(props: Props) {
         isDone={(d) => dayDone(state, d, progress, direction)}
         onPick={setViewDay}
       />
-      <button type="button" className="secondary-btn sprint-lists-btn" onClick={() => setOpen('kit')}>
-        Video kit: what to say, ask and do on camera
+      <button type="button" className="secondary-btn sprint-lists-btn" aria-keyshortcuts="v" onClick={() => setOpen('kit')}>
+        Video kit: what to say, ask and do on camera <Key k="V" />
       </button>
-      <button type="button" className="secondary-btn sprint-lists-btn" onClick={() => setOpen('lists')}>
-        All words, grammar and videos
+      <button type="button" className="secondary-btn sprint-lists-btn" aria-keyshortcuts="w" onClick={() => setOpen('lists')}>
+        All words, grammar and videos <Key k="W" />
       </button>
     </section>
   )
@@ -389,16 +422,17 @@ function ListsPanel({
         onBack={onBack}
       />
       <div className="sprint-tabs" role="tablist">
-        {(['words', 'grammar', 'videos'] as ListTab[]).map((t) => (
+        {(['words', 'grammar', 'videos'] as ListTab[]).map((t, i) => (
           <button
             key={t}
             type="button"
             role="tab"
             aria-selected={tab === t}
+            aria-keyshortcuts={String(i + 1)}
             className={tab === t ? 'on' : ''}
             onClick={() => setTab(t)}
           >
-            {t === 'words' ? 'Words' : t === 'grammar' ? 'Grammar' : 'Videos'}
+            {t === 'words' ? 'Words' : t === 'grammar' ? 'Grammar' : 'Videos'} <Key k={String(i + 1)} />
           </button>
         ))}
       </div>
@@ -409,6 +443,7 @@ function ListsPanel({
             className="sprint-search"
             type="search"
             placeholder="Search Welsh or English"
+            aria-keyshortcuts="/"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
           />
@@ -491,8 +526,8 @@ function ListsPanel({
 function PanelHead({ title, sub, onBack }: { title: string; sub?: string; onBack: () => void }) {
   return (
     <header className="sprint-panel-head">
-      <button type="button" className="talk-link" onClick={onBack}>
-        ← Today
+      <button type="button" className="talk-link" aria-keyshortcuts="Escape" onClick={onBack}>
+        ← Today <Key k="Esc" />
       </button>
       <h2>{title}</h2>
       {sub && <p className="muted-line">{sub}</p>}
@@ -500,7 +535,17 @@ function PanelHead({ title, sub, onBack }: { title: string; sub?: string; onBack
   )
 }
 
-function Line({ line, apiKey, showEn = true }: { line: CyEn; apiKey: string | null; showEn?: boolean }) {
+function Line({
+  line,
+  apiKey,
+  showEn = true,
+  playKey,
+}: {
+  line: CyEn
+  apiKey: string | null
+  showEn?: boolean
+  playKey?: string
+}) {
   const [en, setEn] = useState(showEn)
   return (
     <div className="sprint-line">
@@ -508,6 +553,7 @@ function Line({ line, apiKey, showEn = true }: { line: CyEn; apiKey: string | nu
         type="button"
         className="sprint-play"
         aria-label="Play"
+        aria-keyshortcuts={playKey}
         onClick={() => void speakWelsh({ text: line.cy, apiKey }).catch(() => {})}
       >
         ▶
@@ -563,8 +609,8 @@ function PatternPanel({
             <Line key={e.cy} line={e} apiKey={apiKey} />
           ))}
         </div>
-        <button type="button" className="primary-btn" onClick={() => setI(0)}>
-          Build {day.build.length} sentences
+        <button type="button" className="primary-btn" aria-keyshortcuts="Enter" onClick={() => setI(0)}>
+          Build {day.build.length} sentences <Key k="Enter" />
         </button>
       </section>
     )
@@ -580,8 +626,8 @@ function PatternPanel({
             <Line key={b.cy} line={b} apiKey={apiKey} />
           ))}
         </div>
-        <button type="button" className="primary-btn" onClick={onDone}>
-          Done
+        <button type="button" className="primary-btn" aria-keyshortcuts="Enter" onClick={onDone}>
+          Done <Key k="Enter" />
         </button>
       </section>
     )
@@ -593,6 +639,9 @@ function PatternPanel({
     </section>
   )
 }
+
+/** One key per tile, for sentences up to 20 words. Leaves out A (answer) and R (hear it). */
+const TILE_KEYS = '1234567890qwetyuiopfg'
 
 function BuildItem({
   item,
@@ -613,6 +662,7 @@ function BuildItem({
   const complete = picked.length === words.length
   const right = complete && clean(built) === clean(item.cy)
 
+  const undo = () => setPicked(picked.slice(0, -1))
   const reveal = () => {
     setShown(true)
     void speakWelsh({ text: item.cy, apiKey }).catch(() => {})
@@ -624,11 +674,12 @@ function BuildItem({
       <p className="muted-line">Say it out loud first. Then tap the words in order.</p>
       <p className={`sprint-build-answer ${complete ? (right ? 'right' : 'wrong') : ''}`}>{built || '…'}</p>
       <div className="sprint-tiles">
-        {tiles.map((t) => (
+        {tiles.map((t, n) => (
           <button
             key={t.k}
             type="button"
             className="sprint-tile"
+            aria-keyshortcuts={TILE_KEYS[n]}
             disabled={picked.includes(t.k) || shown}
             onClick={() => {
               const next = [...picked, t.k]
@@ -637,24 +688,25 @@ function BuildItem({
             }}
           >
             {t.w}
+            {TILE_KEYS[n] && <Key k={TILE_KEYS[n].toUpperCase()} />}
           </button>
         ))}
       </div>
       {shown ? (
         <>
-          <Line line={item} apiKey={apiKey} />
+          <Line line={item} apiKey={apiKey} playKey="r" />
           <p className="muted-line">{right ? 'Cywir! ' : complete ? 'Close: compare with the answer. ' : ''}</p>
-          <button type="button" className="primary-btn" onClick={onNext}>
-            Next
+          <button type="button" className="primary-btn" aria-keyshortcuts="Enter" onClick={onNext}>
+            Next <Key k="Enter" />
           </button>
         </>
       ) : (
         <div className="sprint-row">
-          <button type="button" className="ghost-btn small" disabled={!picked.length} onClick={() => setPicked(picked.slice(0, -1))}>
-            Undo
+          <button type="button" className="ghost-btn small" aria-keyshortcuts="Backspace" disabled={!picked.length} onClick={undo}>
+            Undo <Key k="⌫" />
           </button>
-          <button type="button" className="ghost-btn small" onClick={reveal}>
-            Show answer
+          <button type="button" className="ghost-btn small" aria-keyshortcuts="a" onClick={reveal}>
+            Show answer <Key k="A" />
           </button>
         </div>
       )}
@@ -679,6 +731,12 @@ function StoryPanel({
   const [showEn, setShowEn] = useState(false)
   const qs = day.story.questions
   const answered = Object.keys(answers).length
+  /** The number keys answer this one. */
+  const asking = qs.findIndex((_, k) => answers[k] == null)
+  const askingRef = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    if (answered) askingRef.current?.scrollIntoView({ block: 'nearest' })
+  }, [answered])
   return (
     <section className="sprint sprint-panel">
       <PanelHead
@@ -690,12 +748,13 @@ function StoryPanel({
         <button
           type="button"
           className="primary-btn"
+          aria-keyshortcuts="r"
           onClick={() => void playWelshSequence(day.story.lines.map((l) => l.cy), apiKey)}
         >
-          ▶ Play the episode
+          ▶ Play the episode <Key k="R" />
         </button>
-        <button type="button" className="ghost-btn small" onClick={() => setShowEn((v) => !v)}>
-          {showEn ? 'Hide English' : 'Show all English'}
+        <button type="button" className="ghost-btn small" aria-keyshortcuts="e" onClick={() => setShowEn((v) => !v)}>
+          {showEn ? 'Hide English' : 'Show all English'} <Key k="E" />
         </button>
       </div>
       <div className="sprint-lines sprint-story" key={String(showEn)}>
@@ -705,7 +764,7 @@ function StoryPanel({
       </div>
       <h3 className="sprint-sub">Cwestiynau</h3>
       {qs.map((q, k) => (
-        <div key={k} className="sprint-q">
+        <div key={k} className="sprint-q" ref={k === asking ? askingRef : undefined}>
           <p>
             <span className="cy">{q.q}</span> <span className="sprint-en">{q.en}</span>
           </p>
@@ -718,18 +777,20 @@ function StoryPanel({
                   key={j}
                   type="button"
                   className={`sprint-option ${state}`}
+                  aria-keyshortcuts={k === asking ? String(j + 1) : undefined}
                   disabled={answers[k] != null}
                   onClick={() => setAnswers({ ...answers, [k]: j })}
                 >
                   {o}
+                  {k === asking && <Key k={String(j + 1)} />}
                 </button>
               )
             })}
           </div>
         </div>
       ))}
-      <button type="button" className="primary-btn" disabled={answered < qs.length} onClick={onDone}>
-        {answered < qs.length ? `Answer the questions (${answered}/${qs.length})` : 'Done'}
+      <button type="button" className="primary-btn" aria-keyshortcuts="Enter" disabled={answered < qs.length} onClick={onDone}>
+        {answered < qs.length ? `Answer the questions (${answered}/${qs.length})` : 'Done'} {answered >= qs.length && <Key k="Enter" />}
       </button>
     </section>
   )
@@ -763,16 +824,7 @@ function SpeakPanel({
             After today you'll know {known(now)}% of its words. Watch it with the Welsh subtitles; pause and repeat lines you nearly
             got. Rewatching is the point.
           </p>
-          <div className="sprint-embed">
-            <iframe
-              src={`https://www.youtube-nocookie.com/embed/${now.id}?rel=0`}
-              title={now.title}
-              loading="lazy"
-              allow="encrypted-media; picture-in-picture; fullscreen"
-              referrerPolicy="strict-origin-when-cross-origin"
-              allowFullScreen
-            />
-          </div>
+          <EasyWelshPlayer key={now.id} id={now.id} title={now.title} />
           <a className="sprint-yt" href={`https://www.youtube.com/watch?v=${now.id}`} target="_blank" rel="noreferrer">
             Open on YouTube ↗
           </a>
@@ -812,8 +864,8 @@ function SpeakPanel({
           {next.readyDay ? `, ready around day ${next.readyDay}` : ''}.
         </p>
       )}
-      <button type="button" className="primary-btn" onClick={onDone}>
-        Done
+      <button type="button" className="primary-btn" aria-keyshortcuts="Enter" onClick={onDone}>
+        Done <Key k="Enter" />
       </button>
     </section>
   )

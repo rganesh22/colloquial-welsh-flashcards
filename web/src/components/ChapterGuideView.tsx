@@ -49,7 +49,7 @@ export function ChapterGuideView({
   return (
     <div className="guide-page chapter-reader">
       <div className="guide-top">
-        <button type="button" className="ghost-btn" onClick={onClose}>
+        <button type="button" className="ghost-btn" aria-keyshortcuts="Escape" onClick={onClose}>
           Back
         </button>
       </div>

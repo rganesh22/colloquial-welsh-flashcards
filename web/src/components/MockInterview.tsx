@@ -6,6 +6,7 @@ import { getApiKey } from '../lib/gemini'
 import { liveTranscriptSupported, micSupported, startMic, type MicSession } from '../lib/recorder'
 import { speakWelsh } from '../lib/tts'
 import type { IntroProfile } from '../lib/trip'
+import { Key } from './Key'
 
 interface Say {
   cy: string
@@ -154,8 +155,8 @@ export function MockInterview({
     return (
       <section className="sprint sprint-panel kit">
         <header className="sprint-panel-head">
-          <button type="button" className="talk-link" onClick={onBack}>
-            ← Video kit
+          <button type="button" className="talk-link" aria-keyshortcuts="Escape" onClick={onBack}>
+            ← Video kit <Key k="Esc" />
           </button>
           <h2>Cyfweliad ffug · Mock interview</h2>
           <p className="muted-line">
@@ -166,15 +167,16 @@ export function MockInterview({
         <div className="kit-block">
           <p className="muted-line">How many turns?</p>
           <div className="mock-lengths">
-            {LENGTHS.map((n) => (
+            {LENGTHS.map((n, k) => (
               <button
                 key={n}
                 type="button"
                 className={`session-pill ${length === n ? 'on' : ''}`}
                 aria-pressed={length === n}
+                aria-keyshortcuts={String(k + 1)}
                 onClick={() => setLength(n)}
               >
-                {n} turns · about {Math.round(n * 0.7)} min
+                {n} turns · about {Math.round(n * 0.7)} min <Key k={String(k + 1)} />
               </button>
             ))}
           </div>
@@ -187,8 +189,8 @@ export function MockInterview({
           {!micSupported() && (
             <p className="muted-line">This browser can’t record, so you’ll say each answer aloud and check it against the model.</p>
           )}
-          <button type="button" className="primary-btn" onClick={start}>
-            Start the interview
+          <button type="button" className="primary-btn" aria-keyshortcuts="Enter" onClick={start}>
+            Start the interview <Key k="Enter" />
           </button>
         </div>
       </section>
@@ -226,11 +228,11 @@ export function MockInterview({
           </div>
         )}
         <div className="mock-actions">
-          <button type="button" className="primary-btn" onClick={start}>
-            Another round
+          <button type="button" className="primary-btn" aria-keyshortcuts="Enter" onClick={start}>
+            Another round <Key k="Enter" />
           </button>
-          <button type="button" className="secondary-btn" onClick={onBack}>
-            Back to the kit
+          <button type="button" className="secondary-btn" aria-keyshortcuts="Escape" onClick={onBack}>
+            Back to the kit <Key k="Esc" />
           </button>
         </div>
       </section>
@@ -242,8 +244,8 @@ export function MockInterview({
   return (
     <section className="sprint sprint-panel kit">
       <header className="sprint-panel-head">
-        <button type="button" className="talk-link" onClick={onBack}>
-          ← Video kit
+        <button type="button" className="talk-link" aria-keyshortcuts="Escape" onClick={onBack}>
+          ← Video kit <Key k="Esc" />
         </button>
         <h2>
           Cyfweliad ffug · {i + 1} / {turns.length}
@@ -255,11 +257,11 @@ export function MockInterview({
           <>
             <p className="mock-label">{who.current} asks you…</p>
             <div className="mock-row">
-              <button type="button" className="secondary-btn" onClick={() => say(turn.heard!.cy, who.current)}>
-                ▶ Hear it again
+              <button type="button" className="secondary-btn" aria-keyshortcuts={reviewed ? 'q' : 'q r'} onClick={() => say(turn.heard!.cy, who.current)}>
+                ▶ Hear it again <Key k={reviewed ? 'Q' : 'R'} />
               </button>
-              <button type="button" className="talk-link" onClick={() => setShowHeard((v) => !v)}>
-                {showHeard ? 'Hide the question' : 'Show the question'}
+              <button type="button" className="talk-link" aria-keyshortcuts="w" onClick={() => setShowHeard((v) => !v)}>
+                {showHeard ? 'Hide the question' : 'Show the question'} <Key k="W" />
               </button>
             </div>
             {showHeard && (
@@ -281,17 +283,17 @@ export function MockInterview({
         {!reviewed && (
           <div className="mock-row">
             {micSupported() && !micDenied ? (
-              <button type="button" className={`primary-btn ${recording ? 'recording' : ''}`} onClick={() => void toggleRecord()}>
-                {recording ? 'Stop' : 'Record my answer'}
+              <button type="button" className={`primary-btn ${recording ? 'recording' : ''}`} aria-keyshortcuts="Space Enter" onClick={() => void toggleRecord()}>
+                {recording ? 'Stop' : 'Record my answer'} <Key k="Space" />
               </button>
             ) : (
-              <button type="button" className="primary-btn" onClick={() => setReviewed(true)}>
-                I’ve said it: show the answer
+              <button type="button" className="primary-btn" aria-keyshortcuts="Enter a" onClick={() => setReviewed(true)}>
+                I’ve said it: show the answer <Key k="Enter" />
               </button>
             )}
             {!recording && micSupported() && !micDenied && (
-              <button type="button" className="talk-link" onClick={() => setReviewed(true)}>
-                Skip recording, show the answer
+              <button type="button" className="talk-link" aria-keyshortcuts="a" onClick={() => setReviewed(true)}>
+                Skip recording, show the answer <Key k="A" />
               </button>
             )}
           </div>
@@ -302,8 +304,8 @@ export function MockInterview({
           <div className="mock-review">
             {mine && (
               <div className="mock-row">
-                <button type="button" className="secondary-btn" onClick={playMine}>
-                  ▶ Hear me
+                <button type="button" className="secondary-btn" aria-keyshortcuts="h" onClick={playMine}>
+                  ▶ Hear me <Key k="H" />
                 </button>
               </div>
             )}
@@ -318,9 +320,11 @@ export function MockInterview({
                 <span className="sprint-en">{turn.heard.en}</span>
               </p>
             )}
-            <p className="mock-label">What to say</p>
+            <p className="mock-label">
+              What to say <Key k="R" />
+            </p>
             <div className="sprint-line">
-              <button type="button" className="sprint-play" aria-label="Play" onClick={() => say(turn.model.cy, 'you')}>
+              <button type="button" className="sprint-play" aria-label="Play" aria-keyshortcuts="r" onClick={() => say(turn.model.cy, 'you')}>
                 ▶
               </button>
               <span className="sprint-line-text">
@@ -333,11 +337,11 @@ export function MockInterview({
               <>
                 <p className="mock-label">{who.current} might answer…</p>
                 <div className="mock-row">
-                  <button type="button" className="secondary-btn" onClick={() => say(turn.reply!.cy, who.current)}>
-                    ▶ Hear their answer
+                  <button type="button" className="secondary-btn" aria-keyshortcuts="t" onClick={() => say(turn.reply!.cy, who.current)}>
+                    ▶ Hear their answer <Key k="T" />
                   </button>
-                  <button type="button" className="talk-link" onClick={() => setShowReply((v) => !v)}>
-                    {showReply ? 'Hide the text' : 'Show the text'}
+                  <button type="button" className="talk-link" aria-keyshortcuts="y" onClick={() => setShowReply((v) => !v)}>
+                    {showReply ? 'Hide the text' : 'Show the text'} <Key k="Y" />
                   </button>
                 </div>
                 {showReply && (
@@ -351,14 +355,14 @@ export function MockInterview({
             )}
             <p className="mock-label">How did that feel?</p>
             <div className="mock-row">
-              <button type="button" className="secondary-btn" onClick={() => rate('easy')}>
-                Easy
+              <button type="button" className="secondary-btn" aria-keyshortcuts="1" onClick={() => rate('easy')}>
+                Easy <Key k="1" />
               </button>
-              <button type="button" className="secondary-btn" onClick={() => rate('effort')}>
-                With effort
+              <button type="button" className="secondary-btn" aria-keyshortcuts="2" onClick={() => rate('effort')}>
+                With effort <Key k="2" />
               </button>
-              <button type="button" className="secondary-btn" onClick={() => rate('not-yet')}>
-                Not yet
+              <button type="button" className="secondary-btn" aria-keyshortcuts="3" onClick={() => rate('not-yet')}>
+                Not yet <Key k="3" />
               </button>
             </div>
           </div>

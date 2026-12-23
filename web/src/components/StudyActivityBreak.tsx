@@ -15,7 +15,7 @@ import { MatchGame } from './MatchGame'
 import { ListenChoose } from './ListenChoose'
 import { PluralQuiz } from './PluralQuiz'
 import { ActivityTimer } from './ActivityTimer'
-import { useKeydown } from '../lib/keys'
+import { overlayOpen, useKeydown } from '../lib/keys'
 
 const TITLES: Record<ActivityKind, string> = {
   gender: 'Gender check',
@@ -128,6 +128,7 @@ export function StudyActivityBreak({
 
   useKeydown((e) => {
     if (e.key === 'Escape') {
+      if (overlayOpen()) return
       e.preventDefault()
       onSkip()
       return

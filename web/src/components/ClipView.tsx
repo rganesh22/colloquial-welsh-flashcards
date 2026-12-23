@@ -26,7 +26,7 @@ export function ClipView({
   return (
     <div className="talk-page">
       <div className="talk-head">
-        <button type="button" className="ghost-btn" onClick={onClose}>
+        <button type="button" className="ghost-btn" aria-keyshortcuts="Escape" onClick={onClose}>
           Back
         </button>
         <div className="talk-titles">

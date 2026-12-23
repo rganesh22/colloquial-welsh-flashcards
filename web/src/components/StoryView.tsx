@@ -9,6 +9,7 @@ import {
 import { getApiKey } from '../lib/gemini'
 import { playWelshSequence, speakWelsh } from '../lib/tts'
 import type { IntroProfile } from '../lib/trip'
+import { Key } from './Key'
 import { SpeakButton } from './SpeakButton'
 
 /** Your introduction script and the questions locals will ask you. */
@@ -151,9 +152,10 @@ export function StoryView({
           <button
             type="button"
             className="secondary-btn"
+            aria-keyshortcuts={drill ? undefined : 'r'}
             onClick={() => void playWelshSequence(intro.map((l) => l.welsh), key)}
           >
-            Play it all
+            Play it all {!drill && <Key k="R" />}
           </button>
         </div>
         <ol className="dialogue-script">
@@ -178,8 +180,8 @@ export function StoryView({
         <div className="talk-plan-head">
           <h2>Questions you’ll be asked</h2>
           {!drill && (
-            <button type="button" className="primary-btn" onClick={startDrill}>
-              Quick-fire drill
+            <button type="button" className="primary-btn" aria-keyshortcuts="Enter" onClick={startDrill}>
+              Quick-fire drill <Key k="Enter" />
             </button>
           )}
         </div>
@@ -194,9 +196,10 @@ export function StoryView({
               <button
                 type="button"
                 className="secondary-btn"
+                aria-keyshortcuts="r"
                 onClick={() => void speakWelsh({ text: q.welsh, apiKey: key })}
               >
-                Hear the question again
+                Hear the question again <Key k="R" />
               </button>
             </div>
             {showAnswer ? (
@@ -208,17 +211,18 @@ export function StoryView({
                 {q.answer(draft).note && (
                   <p className="dialogue-note">{q.answer(draft).note}</p>
                 )}
-                <button type="button" className="primary-btn" onClick={nextQuestion}>
-                  {drillIdx + 1 < drill.length ? 'Next question' : 'Finish'}
+                <button type="button" className="primary-btn" aria-keyshortcuts="Enter" onClick={nextQuestion}>
+                  {drillIdx + 1 < drill.length ? 'Next question' : 'Finish'} <Key k="Enter" />
                 </button>
               </>
             ) : (
               <button
                 type="button"
                 className="primary-btn"
+                aria-keyshortcuts="Enter a"
                 onClick={() => setShowAnswer(true)}
               >
-                Show question & model answer
+                Show question & model answer <Key k="Enter" />
               </button>
             )}
           </div>
@@ -251,7 +255,7 @@ export function StoryView({
       </section>
       {onDone && (
         <button type="button" className="primary-btn" onClick={onDone}>
-          Done — back to today
+          Done — back to today <Key k="Esc" />
         </button>
       )}
     </div>

@@ -12,6 +12,7 @@ import {
   type QuizItem,
 } from '../lib/grammarQuiz'
 import { speakWelsh } from '../lib/tts'
+import { Key } from './Key'
 
 type Screen = { name: 'list' } | { name: 'topic'; topic: GrammarTopic } | { name: 'quiz'; topics: GrammarTopic[] }
 
@@ -82,8 +83,8 @@ export function GrammarCram({
   return (
     <section className="sprint sprint-panel">
       <header className="sprint-panel-head">
-        <button type="button" className="talk-link" onClick={onBack}>
-          ← Today
+        <button type="button" className="talk-link" aria-keyshortcuts="Escape" onClick={onBack}>
+          ← Today <Key k="Esc" />
         </button>
         <h2>Gramadeg · The grammar you need</h2>
         <p className="muted-line">
@@ -97,16 +98,17 @@ export function GrammarCram({
       </header>
       <div className="mock-actions">
         {next && (
-          <button type="button" className="primary-btn" onClick={() => go({ name: 'topic', topic: next })}>
-            Next: {next.title}
+          <button type="button" className="primary-btn" aria-keyshortcuts="Enter" onClick={() => go({ name: 'topic', topic: next })}>
+            Next: {next.title} <Key k="Enter" />
           </button>
         )}
         <button
           type="button"
           className={next ? 'secondary-btn' : 'primary-btn'}
+          aria-keyshortcuts={next ? 'x' : 'x Enter'}
           onClick={() => go({ name: 'quiz', topics: mixTopics(scores) })}
         >
-          Mixed quiz, weakest first
+          Mixed quiz, weakest first <Key k={next ? 'X' : 'Enter'} />
         </button>
       </div>
       <ol className="gram-list">
@@ -154,8 +156,8 @@ function Topic({
   return (
     <section className="sprint sprint-panel">
       <header className="sprint-panel-head">
-        <button type="button" className="talk-link" onClick={onBack}>
-          ← All grammar
+        <button type="button" className="talk-link" aria-keyshortcuts="Escape" onClick={onBack}>
+          ← All grammar <Key k="Esc" />
         </button>
         <h2>{topic.title}</h2>
         <p className="muted-line">{topic.need}</p>
@@ -211,8 +213,8 @@ function Topic({
           </div>
         ))}
       </div>
-      <button type="button" className="primary-btn" onClick={onQuiz}>
-        Quiz me on this{p.right > 0 && ` (${p.right}/${p.total} right so far)`}
+      <button type="button" className="primary-btn" aria-keyshortcuts="Enter" onClick={onQuiz}>
+        Quiz me on this{p.right > 0 && ` (${p.right}/${p.total} right so far)`} <Key k="Enter" />
       </button>
     </section>
   )
@@ -283,11 +285,11 @@ function Quiz({
           </div>
         )}
         <div className="mock-actions">
-          <button type="button" className="primary-btn" onClick={onToday}>
-            Back to today
+          <button type="button" className="primary-btn" aria-keyshortcuts="Enter Escape" onClick={onToday}>
+            Back to today <Key k="Enter" />
           </button>
-          <button type="button" className="secondary-btn" onClick={() => restart(everyone)}>
-            Another round
+          <button type="button" className="secondary-btn" aria-keyshortcuts="n" onClick={() => restart(everyone)}>
+            Another round <Key k="N" />
           </button>
           <button type="button" className="secondary-btn" onClick={onBack}>
             {topics.length === 1 ? 'Back to the table' : 'All grammar'}
@@ -326,26 +328,28 @@ function Quiz({
   return (
     <section className="sprint sprint-panel">
       <header className="sprint-panel-head">
-        <button type="button" className="talk-link" onClick={onBack}>
-          {topics.length === 1 ? '← Back to the table' : '← All grammar'}
+        <button type="button" className="talk-link" aria-keyshortcuts="Escape" onClick={onBack}>
+          {topics.length === 1 ? '← Back to the table' : '← All grammar'} <Key k="Esc" />
         </button>
         <h2>
           Cwis · {i + 1} / {items.length}
         </h2>
         <div className="gram-options">
           <label>
-            <input type="checkbox" checked={typing} onChange={(e) => setTyping(e.target.checked)} /> Type the Welsh
+            <input type="checkbox" checked={typing} aria-keyshortcuts="t" onChange={(e) => setTyping(e.target.checked)} /> Type the Welsh{' '}
+            <Key k="T" />
           </label>
           <label>
             <input
               type="checkbox"
               checked={everyone}
+              aria-keyshortcuts="e"
               onChange={(e) => {
                 setEveryone(e.target.checked)
                 restart(e.target.checked)
               }}
             />{' '}
-            Every person, not just I and you
+            Every person, not just I and you <Key k="E" />
           </label>
         </div>
       </header>
@@ -371,6 +375,7 @@ function Quiz({
               spellCheck={false}
               lang="cy"
               aria-label="Your answer in Welsh"
+              aria-keyshortcuts="/"
               disabled={given !== null}
               onChange={(e) => setDraft(e.target.value)}
             />
@@ -382,15 +387,16 @@ function Quiz({
           </form>
         ) : (
           <div className="gram-choices">
-            {item.options.map((o) => (
+            {item.options.map((o, n) => (
               <button
                 key={o}
                 type="button"
                 className={`gram-choice ${given !== null && o === item.answer ? 'right' : ''} ${given === o && !right ? 'wrong' : ''}`}
+                aria-keyshortcuts={String(n + 1)}
                 disabled={given !== null}
                 onClick={() => answer(o)}
               >
-                {o}
+                {o} <Key k={String(n + 1)} />
               </button>
             ))}
           </div>
@@ -401,9 +407,16 @@ function Quiz({
               <strong>{right ? 'Cywir! Right.' : `Not quite: ${item.answer}`}</strong>
               {item.why && <span className="sprint-en">{item.why}</span>}
             </p>
-            <button type="button" className="primary-btn" autoFocus onClick={forward}>
-              Next
-            </button>
+            <div className="mock-row">
+              <button type="button" className="primary-btn" autoFocus aria-keyshortcuts="Enter" onClick={forward}>
+                Next <Key k="Enter" />
+              </button>
+              {item.sound && (
+                <button type="button" className="secondary-btn" aria-keyshortcuts="r" onClick={() => say(item.sound!)}>
+                  ▶ Hear it <Key k="R" />
+                </button>
+              )}
+            </div>
           </div>
         )}
       </div>
