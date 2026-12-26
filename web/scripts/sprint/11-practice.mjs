@@ -15,7 +15,7 @@ import { here, privateDir } from './claude.mjs'
 import { knownTokens, tokens, unknownIn } from './3-days.mjs'
 import { DAYS, isCatchUp } from './syllabus.mjs'
 import { norm, slug } from './6-twins.mjs'
-import { ADD, CATCH_UP, KEEP, PRACTICE } from './practice-data.mjs'
+import { ADD, CATCH_UP, FIX, KEEP, PRACTICE } from './practice-data.mjs'
 
 const dataDir = join(here, '..', '..', 'src', 'data', 'sprint')
 const dayDir = join(privateDir, 'days')
@@ -148,6 +148,7 @@ async function main() {
     words.push(w)
     needEx.push(w)
   }
+  for (const [id, fix] of Object.entries(FIX)) Object.assign(words.find((w) => w.id === id), fix)
   words.sort((a, b) => a.day - b.day || (a.n ?? 999) - (b.n ?? 999))
   for (let d = 1; d <= DAYS; d++) words.filter((w) => w.day === d).forEach((w, i) => (w.n = i + 1))
 

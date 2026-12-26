@@ -263,6 +263,8 @@ export const ADD = [
   [43, 'dad', 'dad', 'noun', 'Spoken for tad: fy nhad i, dy dad di.', ['nhad', 'dy dad'], "Dydy dy dad di ddim yn siarad Saesneg.", "Your dad doesn\'t speak English."],
   [44, 'am y ddinas', 'about the city', 'phrase', 'dinas is feminine, so soft mutation after y: y ddinas.', ['y ddinas', 'ddinas'], "Dw i\'n meddwl bod y ddinas yn dda.", 'I think the city is good.'],
   [45, 'gwas', 'lad, farm hand', 'noun', 'bachgen is the usual word for boy; gwas is the old word for a farm hand.', ['gweision'], "Mae\'r gwas yn gweithio yn y capel.", 'The lad works in the chapel.'],
+  // ---- The fourth direction (north, south, west are on days 11 and 27) ----
+  [41, 'dwyrain', 'east', 'noun', "yn y dwyrain = in the east. The four: gogledd (north), de (south), dwyrain (east), gorllewin (west). In between: gogledd-ddwyrain (north-east), de-orllewin (south-west).", ['ddwyrain', 'nwyrain', 'gogledd-ddwyrain', 'de-ddwyrain', 'gogledd-orllewin', 'de-orllewin'], "Mae Trelew yn y dwyrain.", 'Trelew is in the east.'],
   // ---- Relative clauses and “so much” ----
   [43, "dyna be ddwedais i", "that's what I said", "phrase", "be = what, that which. dyna be wnes i = that’s what I did. dyna pam = that’s why.", ["dyna be", "dyna be wnes i"], "Dyna be ddwedais i!", "That’s what I said!"],
   [43, "yr un sy'n", "the one who", "phrase", "y rhai sy’n = the ones who. If someone else does it, no sy: yr un dw i’n hoffi = the one I like.", ["yr un", "y rhai", "y rhai sy'n"], "Mirta ydy'r un sy'n siarad Cymraeg.", "Mirta is the one who speaks Welsh."],
@@ -385,6 +387,11 @@ export const ADD = [
   [44, "gwaharddedig", "forbidden", "adjective", "", ["waharddedig"], "Mae tân gwyllt yn waharddedig yma.", "Fireworks are forbidden here."],
   [44, "ar wahardd", "banned", "phrase", "", ["wahardd"], "Mae tân gwyllt ar wahardd yma.", "Fireworks are banned here."],
 ]
+
+/** Corrections to words from the earlier steps, by id. */
+export const FIX = {
+  'sp-de': { cy: 'de', en: 'south', note: "i'r de = to the south. De Cymru = South Wales. Not the same word as dde (right)." },
+}
 
 /** Words already in the plan that move earlier (day ≥ 32 → fits the essentials). */
 export const PULL = [
@@ -820,6 +827,7 @@ export const PRACTICE = {
       ["I think that's common.", "Dw i'n meddwl bod hynny'n gyffredin."],
       ["That's why I'm here.", "Dyna pam dw i yma."],
       ["This is the house where I'm staying.", "Dyma'r tŷ lle dw i'n aros."],
+      ["Trelew is in the east and Trevelin is in the west.", "Mae Trelew yn y dwyrain ac mae Trevelin yn y gorllewin."],
     ],
     story: 9,
   },

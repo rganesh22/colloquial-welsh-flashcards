@@ -5052,8 +5052,8 @@
   "id": "sp-de",
   "day": 11,
   "n": 8,
-  "cy": "De",
-  "en": "the South",
+  "cy": "de",
+  "en": "south",
   "pos": "noun",
   "gender": "m",
   "videos": [
@@ -5065,7 +5065,8 @@
   "ex": {
    "cy": "Mae'r Wladfa yn y De.",
    "en": "Y Wladfa is in the South."
-  }
+  },
+  "note": "i'r de = to the south. De Cymru = South Wales. Not the same word as dde (right)."
  },
  {
   "id": "sp-tu-ol-i",
@@ -20415,9 +20416,31 @@
   }
  },
  {
-  "id": "sp-unrhyw-wlad-arall",
+  "id": "sp-dwyrain",
   "day": 41,
   "n": 20,
+  "cy": "dwyrain",
+  "en": "east",
+  "pos": "noun",
+  "forms": [
+   "dwyrain",
+   "ddwyrain",
+   "nwyrain",
+   "gogledd-ddwyrain",
+   "de-ddwyrain",
+   "gogledd-orllewin",
+   "de-orllewin"
+  ],
+  "note": "yn y dwyrain = in the east. The four: gogledd (north), de (south), dwyrain (east), gorllewin (west). In between: gogledd-ddwyrain (north-east), de-orllewin (south-west).",
+  "ex": {
+   "cy": "Mae Trelew yn y dwyrain.",
+   "en": "Trelew is in the east."
+  }
+ },
+ {
+  "id": "sp-unrhyw-wlad-arall",
+  "day": 41,
+  "n": 21,
   "cy": "unrhyw wlad arall",
   "en": "any other country",
   "pos": "phrase",
@@ -20433,7 +20456,7 @@
  {
   "id": "sp-ar-y-we",
   "day": 41,
-  "n": 21,
+  "n": 22,
   "cy": "ar y we",
   "en": "on the web",
   "pos": "phrase",
@@ -20451,7 +20474,7 @@
  {
   "id": "sp-ar-lein",
   "day": 41,
-  "n": 22,
+  "n": 23,
   "cy": "ar-lein",
   "en": "online",
   "pos": "adverb",
@@ -20467,7 +20490,7 @@
  {
   "id": "sp-marchnad",
   "day": 41,
-  "n": 23,
+  "n": 24,
   "cy": "marchnad",
   "en": "market",
   "pos": "noun",
@@ -20484,7 +20507,7 @@
  {
   "id": "sp-archfarchnad",
   "day": 41,
-  "n": 24,
+  "n": 25,
   "cy": "archfarchnad",
   "en": "supermarket",
   "pos": "noun",
@@ -20501,7 +20524,7 @@
  {
   "id": "sp-chwaraeon",
   "day": 41,
-  "n": 25,
+  "n": 26,
   "cy": "chwaraeon",
   "en": "sports",
   "pos": "noun",
@@ -20517,7 +20540,7 @@
  {
   "id": "sp-cymwynas",
   "day": 41,
-  "n": 26,
+  "n": 27,
   "cy": "cymwynas",
   "en": "a favour",
   "pos": "noun",
@@ -20535,7 +20558,7 @@
  {
   "id": "sp-cyfle",
   "day": 41,
-  "n": 27,
+  "n": 28,
   "cy": "cyfle",
   "en": "chance, opportunity",
   "pos": "noun",
@@ -20552,7 +20575,7 @@
  {
   "id": "sp-gwlad-lle-mae-pawb-yn-gallu",
   "day": 41,
-  "n": 28,
+  "n": 29,
   "cy": "gwlad lle mae pawb yn gallu",
   "en": "a country where everyone can",
   "pos": "phrase",
@@ -20570,7 +20593,7 @@
  {
   "id": "sp-dinasoedd",
   "day": 41,
-  "n": 29,
+  "n": 30,
   "cy": "dinasoedd",
   "en": "cities",
   "pos": "noun",
