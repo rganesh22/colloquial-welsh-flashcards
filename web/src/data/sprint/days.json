@@ -8361,6 +8361,10 @@
    {
     "cy": "Dw i'n deall mwy a mwy bob dydd.",
     "en": "I understand more and more every day."
+   },
+   {
+    "cy": "Dechreuwr dw i.",
+    "en": "I'm a beginner."
    }
   ],
   "story": {
@@ -8444,18 +8448,18 @@
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Des i i Batagonia wythnos diwethaf.",
-    "en": "I came to Patagonia last week."
+    "cy": "Dw i wedi bod yn Gaiman ac yn Nhrelew.",
+    "en": "I've been to Gaiman and Trelew."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Wna i fynd i Drevelin wythnos nesa.",
-    "en": "Next week I'll go to Trevelin."
+    "cy": "Dydy fy Nghymraeg i ddim yn dda eto.",
+    "en": "My Welsh isn't good yet."
    },
    {
     "prompt": "Say it out loud in Welsh, then change the person.",
-    "cy": "Ga i ffilmio?",
-    "en": "Can I film?"
+    "cy": "Am be oedd y fideo?",
+    "en": "What was the video about?"
    }
   ]
  }

@@ -90,7 +90,8 @@ async function main() {
   for (const w of words) {
     const base = strip(w.note)
     const parts = [base && base.replace(/([^.!?)])$/, '$1.'), ...notes.get(w)].filter(Boolean)
-    const note = parts.join(' ') || undefined
+    // Extras repeat what an earlier run already added: say each sentence once.
+    const note = [...new Set(parts.join(' ').split(/(?<=\.)\s+/))].join(' ') || undefined
     if (note !== w.note) changed++
     if (note) w.note = note
     else delete w.note

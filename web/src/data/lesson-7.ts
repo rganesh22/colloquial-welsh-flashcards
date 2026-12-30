@@ -1382,7 +1382,7 @@ export const lesson7Cards: Omit<VocabCard, 'bookId' | 'number' | 'sense'>[] = [
     welsh: 'haf',
     english: 'summer',
     pos: 'noun',
-    gender: 'f',
+    gender: 'm',
     notes: 'Also written Ha. dros yr haf — over the summer.',
     tags: ['time'],
   },

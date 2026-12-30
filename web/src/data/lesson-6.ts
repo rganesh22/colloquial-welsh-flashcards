@@ -329,7 +329,7 @@ export const lesson6Cards: Omit<VocabCard, 'bookId' | 'number' | 'sense'>[] = [
     welsh: 'tatws',
     english: 'potatoes',
     pos: 'noun',
-    gender: 'm',
+    gender: 'f',
     notes: 'Plural of taten. o° datws after a quantity.',
     tags: ['geirfa', 'food'],
   },

@@ -15,7 +15,7 @@ import { here, privateDir } from './claude.mjs'
 import { knownTokens, tokens, unknownIn } from './3-days.mjs'
 import { DAYS, isCatchUp } from './syllabus.mjs'
 import { norm, slug } from './6-twins.mjs'
-import { ADD, CATCH_UP, FIX, KEEP, PRACTICE } from './practice-data.mjs'
+import { ADD, CATCH_UP, FIX, GENDER, KEEP, NO_GENDER, PRACTICE } from './practice-data.mjs'
 
 const dataDir = join(here, '..', '..', 'src', 'data', 'sprint')
 const dayDir = join(privateDir, 'days')
@@ -149,11 +149,19 @@ async function main() {
     needEx.push(w)
   }
   for (const [id, fix] of Object.entries(FIX)) Object.assign(words.find((w) => w.id === id), fix)
+  const problems = []
+  for (const [g, list] of Object.entries(GENDER)) {
+    for (const id of list) {
+      const w = words.find((x) => x.id === id)
+      if (w) w.gender = g
+      else problems.push(`gender: no word ${id}`)
+    }
+  }
+  for (const w of words) if (w.pos === 'noun' && !w.gender && !NO_GENDER.includes(w.id)) problems.push(`noun without a gender: ${w.id} (${w.en})`)
   words.sort((a, b) => a.day - b.day || (a.n ?? 999) - (b.n ?? 999))
   for (let d = 1; d <= DAYS; d++) words.filter((w) => w.day === d).forEach((w, i) => (w.n = i + 1))
 
   // ---- 3. examples must use only words known by then ----
-  const problems = []
   const known = (day) => {
     const k = knownTokens(words.filter((x) => x.day <= day))
     for (const n of NAMES) k.add(n)

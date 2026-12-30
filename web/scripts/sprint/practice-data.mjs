@@ -136,7 +136,7 @@ export const ADD = [
   // ---- Day 44: family, colours ----
   [44, 'ewythr', 'uncle', 'noun', '', [], "Mae fy ewythr i\'n byw yn Gaiman.", 'My uncle lives in Gaiman.'],
   [44, 'modryb', 'aunt', 'noun', '', [], "Mae fy modryb i\'n gweithio yn yr ysgol.", 'My aunt works in the school.'],
-  [44, 'wyr', 'grandson', 'noun', '', [], "Mae fy wyr i\'n dysgu Cymraeg.", 'My grandson is learning Welsh.'],
+  [44, 'ŵyr', 'grandson', 'noun', 'Plural: wyrion (grandchildren too).', ['wyrion'], "Mae fy ŵyr i\'n dysgu Cymraeg.", 'My grandson is learning Welsh.'],
   [44, 'wyres', 'granddaughter', 'noun', '', [], "Mae fy wyres i\'n hapus.", 'My granddaughter is happy.'],
   [44, 'melyn', 'yellow', 'adjective', '', ['felyn'], "Mae\'r tŷ yn felyn.", 'The house is yellow.'],
   [44, 'oren', 'orange', 'adjective', '', [], "Mae\'r afal yn oren.", 'The apple is orange.'],
@@ -265,6 +265,9 @@ export const ADD = [
   [45, 'gwas', 'lad, farm hand', 'noun', 'bachgen is the usual word for boy; gwas is the old word for a farm hand.', ['gweision'], "Mae\'r gwas yn gweithio yn y capel.", 'The lad works in the chapel.'],
   // ---- The fourth direction (north, south, west are on days 11 and 27) ----
   [41, 'dwyrain', 'east', 'noun', "yn y dwyrain = in the east. The four: gogledd (north), de (south), dwyrain (east), gorllewin (west). In between: gogledd-ddwyrain (north-east), de-orllewin (south-west).", ['ddwyrain', 'nwyrain', 'gogledd-ddwyrain', 'de-ddwyrain', 'gogledd-orllewin', 'de-orllewin'], "Mae Trelew yn y dwyrain.", 'Trelew is in the east.'],
+  // ---- Your level ----
+  [45, 'dechreuwr', 'beginner', 'noun', "From dechrau (to start). Plural: dechreuwyr. A woman can also say dechreuwraig.", ['ddechreuwr', 'dechreuwyr', 'ddechreuwyr', 'dechreuwraig'], "Dechreuwr dw i, ond dw i'n dysgu bob dydd.", "I’m a beginner, but I learn every day."],
+  [45, 'uwch', 'advanced (level), higher', 'adjective', "The levels: dechreuwr (beginner), canolradd (intermediate), uwch (advanced).", [], "Dw i eisiau mynd i'r dosbarth uwch.", 'I want to go to the advanced class.'],
   // ---- Relative clauses and “so much” ----
   [43, "dyna be ddwedais i", "that's what I said", "phrase", "be = what, that which. dyna be wnes i = that’s what I did. dyna pam = that’s why.", ["dyna be", "dyna be wnes i"], "Dyna be ddwedais i!", "That’s what I said!"],
   [43, "yr un sy'n", "the one who", "phrase", "y rhai sy’n = the ones who. If someone else does it, no sy: yr un dw i’n hoffi = the one I like.", ["yr un", "y rhai", "y rhai sy'n"], "Mirta ydy'r un sy'n siarad Cymraeg.", "Mirta is the one who speaks Welsh."],
@@ -391,7 +394,36 @@ export const ADD = [
 /** Corrections to words from the earlier steps, by id. */
 export const FIX = {
   'sp-de': { cy: 'de', en: 'south', note: "i'r de = to the south. De Cymru = South Wales. Not the same word as dde (right)." },
+  'sp-gwyliau': { note: 'One: gŵyl.' },
+  'sp-anrhegion': { note: 'One: anrheg.' },
+  'sp-pysgod': { note: 'One: pysgodyn.' },
+  'sp-tatws': { note: 'One: taten.' },
+  'sp-gwledydd': { note: 'One: gwlad.' },
+  'sp-troed': { note: 'Plural: traed. You will also hear it as feminine: y droed.' },
+  'sp-poen': { note: 'Some people use it as masculine.' },
 }
+
+/**
+ * Genders for nouns the earlier steps left without one, by id. Checked against
+ * Wiktionary and the Colloquial Welsh cards. A plural has the gender of its
+ * singular; towns and countries are feminine.
+ */
+const ids = (s) => s.trim().split(/\s+/).map((x) => `sp-${x}`)
+export const GENDER = {
+  m: ids(`llawer lot plant ty-bach cyfrif borefwyd gwydryn ychydig ynganiad hyder amser bwyd ty chwarter hanner-dydd banc
+    penwythnos misoedd pris cerdyn oed nadolig sion-corn oedran cynnig cymorth lleoedd swper pysgod wy cyfrifiadur
+    ffon-symudol corrach afal jam pwdin ffrwyth salad dosbarth byd tan-gwyllt bachgen diwedd atebion map bwyty tacsi
+    traeth mynydd tei dwyrain chwaraeon cyfle pen meddyg ysbyty troed llygad trwyn cefn cilomedr dad deufis ystyr ewythr
+    wyr wncwl cefnder cymysgedd diwylliant cyngor gwas adeilad peiriant sgwar dechreuwr
+    hanner-awr treiglad-trwynol treiglad-llaes`),
+  f: ids(`patagonia caerdydd gaiman trelew porth-madryn trevelin esquel dolavon tsiwbut buenos-aires caernarfon rawson
+    prydain unol-daleithiau de-america talaith gwyliau nos amgueddfa straeon anrheg anrhegion blaenoriaeth tatws caer
+    ieithoedd sgon sgons ffurflen nos-galan barn eglwys gorsaf gwlad gwledydd geirfa stryd pont afon portiwgaleg
+    marchnad archfarchnad cymwynas dinasoedd llaw coes stumog poen clust ceg modryb wyres llythrennau rhestr-eirfa
+    enghreifftiau`),
+}
+/** Only ever a plural name, so it has none. */
+export const NO_GENDER = ['sp-yr-andes']
 
 /** Words already in the plan that move earlier (day ≥ 32 → fits the essentials). */
 export const PULL = [
@@ -941,6 +973,7 @@ export const PRACTICE = {
       ["This time tomorrow, I'll be in Argentina.", "Yr amser hyn yfory, bydda i yn yr Ariannin."],
       ["I like the people who live here.", "Dw i'n hoffi'r bobl sy'n byw yma."],
       ["I understand more and more every day.", "Dw i'n deall mwy a mwy bob dydd."],
+      ["I'm a beginner.", "Dechreuwr dw i."],
     ],
     story: 1,
   },

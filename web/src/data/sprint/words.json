@@ -3422,7 +3422,8 @@
    "cy": "Dw i'n yfed llawer o de.",
    "en": "I drink a lot of tea."
   },
-  "note": "Also heard: lot (from English)."
+  "note": "Also heard: lot (from English).",
+  "gender": "m"
  },
  {
   "id": "sp-lot",
@@ -3449,7 +3450,8 @@
   "ex": {
    "cy": "Dw i'n hoffi coffi a dw i'n yfed lot.",
    "en": "I like coffee and I drink a lot."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-fy",
@@ -3790,7 +3792,8 @@
   "ex": {
    "cy": "Oes gynnoch chi blant?",
    "en": "Have you got children?"
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-dau",
@@ -4617,7 +4620,7 @@
    "cy": "Dan ni'n aros mewn gwesty bach.",
    "en": "We're staying in a small hotel."
   },
-  "note": "For ceasing an activity: 'peidio'. For ceasing an activity: 'peidio'. For ceasing an activity: 'peidio'. For ceasing an activity: 'peidio'. For ceasing an activity: 'peidio'. For ceasing an activity: 'peidio'. Also heard: weitio (from English). Also heard: stopio (from English). For ceasing an activity: 'peidio'."
+  "note": "For ceasing an activity: 'peidio'. Also heard: weitio (from English). Also heard: stopio (from English)."
  },
  {
   "id": "sp-ymweld",
@@ -4900,7 +4903,8 @@
   "ex": {
    "cy": "Mae pobl ym Mhatagonia yn siarad Cymraeg.",
    "en": "People in Patagonia speak Welsh."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-y-wladfa",
@@ -5165,7 +5169,8 @@
   "ex": {
    "cy": "Dw i'n gweithio yng Nghaerdydd.",
    "en": "I work in Cardiff."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-cymro",
@@ -5308,7 +5313,8 @@
   "ex": {
    "cy": "Dw i isio mynd i'r Gaiman.",
    "en": "I want to go to Gaiman."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-trelew",
@@ -5325,7 +5331,8 @@
   "ex": {
    "cy": "Mae'r bws yn mynd i Drelew.",
    "en": "The bus goes to Trelew."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-porth-madryn",
@@ -5342,7 +5349,8 @@
   "ex": {
    "cy": "Mae Porth Madryn yn agos.",
    "en": "Puerto Madryn is near."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-trevelin",
@@ -5359,7 +5367,8 @@
   "ex": {
    "cy": "Dw i'n mynd i Drevelin fory.",
    "en": "I'm going to Trevelin tomorrow."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-dyffryn-camwy",
@@ -5392,7 +5401,8 @@
   "ex": {
    "cy": "Mae Esquel yn bell.",
    "en": "Esquel is far."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-blino",
@@ -7114,7 +7124,8 @@
   "ex": {
    "cy": "Esgusodwch fi, lle mae'r tŷ bach?",
    "en": "Excuse me, where's the toilet?"
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-cyfrif",
@@ -7130,7 +7141,8 @@
   "ex": {
    "cy": "Ga i'r cyfrif, os gwelwch yn dda?",
    "en": "Can I have the bill, please?"
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-borefwyd",
@@ -7146,7 +7158,8 @@
   "ex": {
    "cy": "Dw i'n bwyta bara a chaws i forefwyd.",
    "en": "I eat bread and cheese for breakfast."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-gwydryn",
@@ -7157,12 +7170,13 @@
   "forms": [
    "gwydryn"
   ],
-  "note": "Gwydr is the material. Gwydr is the material. Gwydr is the material. Gwydr is the material. Gwydr is the material. Gwydr is the material. Also heard: glas (from English). Avoids confusion with glas 'blue'. Gwydr is the material.",
+  "note": "Gwydr is the material. Also heard: glas (from English). Avoids confusion with glas 'blue'.",
   "n": 32,
   "ex": {
    "cy": "Ga i wydryn o lefrith, plis?",
    "en": "Can I have a glass of milk, please?"
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-plentyn",
@@ -9089,7 +9103,7 @@
   "cy": "sgons",
   "en": "scones",
   "pos": "noun",
-  "gender": "m",
+  "gender": "f",
   "note": "plural; served at te Cymreig.",
   "patagonia": true,
   "forms": [
@@ -9508,7 +9522,8 @@
   "ex": {
    "cy": "Dw i'n siarad ychydig o Gymraeg.",
    "en": "I speak a little Welsh."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-llawn",
@@ -10267,7 +10282,7 @@
   "forms": [
    "wrth reswm"
   ],
-  "note": "Wrth reswm is natural in speech. Wrth reswm is natural in speech. Wrth reswm is natural in speech. Wrth reswm is natural in speech. Wrth reswm is natural in speech. Wrth reswm is natural in speech. Also heard: wrth gwrs (from English). Cwrs is from English 'course'. Wrth reswm is natural in speech.",
+  "note": "Wrth reswm is natural in speech. Also heard: wrth gwrs (from English). Cwrs is from English 'course'.",
   "n": 30,
   "ex": {
    "cy": "Wrth reswm, dw i'n siarad Cymraeg efo fy nain.",
@@ -10976,7 +10991,8 @@
   "ex": {
    "cy": "Dw i'n dod o Brydain.",
    "en": "I come from Britain."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-credu",
@@ -11615,7 +11631,8 @@
   "ex": {
    "cy": "Mae o'n byw yn yr Unol Daleithiau.",
    "en": "He lives in the United States."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-talaith",
@@ -11634,7 +11651,8 @@
   "ex": {
    "cy": "Mae Chubut yn dalaith fawr.",
    "en": "Chubut is a big province."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-sut-i-ddweud",
@@ -11667,7 +11685,8 @@
   "ex": {
    "cy": "Mae dy ynganiad di yn dda iawn.",
    "en": "Your pronunciation is very good."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-rhaid-i-fi",
@@ -12514,7 +12533,8 @@
   "ex": {
    "cy": "Dw i isio gweld Dolavon.",
    "en": "I want to see Dolavon."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-afon-camwy",
@@ -12991,7 +13011,8 @@
   "ex": {
    "cy": "Mae mwy o hyder gen i rŵan.",
    "en": "I have more confidence now."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-tsiwbut",
@@ -13007,7 +13028,8 @@
   "ex": {
    "cy": "Mae Gaiman yn Tsiwbut.",
    "en": "Gaiman is in Chubut."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-buenos-aires",
@@ -13023,7 +13045,8 @@
   "ex": {
    "cy": "Mae Buenos Aires yn bell iawn.",
    "en": "Buenos Aires is very far."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-yr-andes",
@@ -13271,7 +13294,9 @@
   "ex": {
    "cy": "Dw i ar fy ngwyliau yn y Wladfa.",
    "en": "I'm on holiday in Welsh Patagonia."
-  }
+  },
+  "note": "One: gŵyl.",
+  "gender": "f"
  },
  {
   "id": "sp-defnyddiol",
@@ -15360,7 +15385,7 @@
    "cy": "Mae nain yn gwneud teisen bob dydd Sul.",
    "en": "Grandma makes a cake every Sunday."
   },
-  "note": "Keep 'cacen ddu' as the set name. Keep 'cacen ddu' as the set name. Keep 'cacen ddu' as the set name. Keep 'cacen ddu' as the set name. Keep 'cacen ddu' as the set name. Keep 'cacen ddu' as the set name. Also heard: cacen (from English). Already in the course. Keep 'cacen ddu' as the set name. North Wales: cacen."
+  "note": "Keep 'cacen ddu' as the set name. Also heard: cacen (from English). Already in the course. North Wales: cacen."
  },
  {
   "id": "sp-cymuned",
@@ -15601,7 +15626,8 @@
   "ex": {
    "cy": "Mae gen i amser heddiw.",
    "en": "I have time today."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-bwyd",
@@ -15617,7 +15643,8 @@
   "ex": {
    "cy": "Mae'r bwyd yn dda iawn.",
    "en": "The food is very good."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-ty",
@@ -15636,7 +15663,8 @@
   "ex": {
    "cy": "Mae'r tŷ yn fawr.",
    "en": "The house is big."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-ble",
@@ -16216,7 +16244,8 @@
   "ex": {
    "cy": "Mae'r bws yn dod mewn hanner awr.",
    "en": "The bus comes in half an hour."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-chwarter",
@@ -16234,7 +16263,8 @@
   "ex": {
    "cy": "Mae hi'n chwarter i chwech.",
    "en": "It's quarter to six."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-hanner-dydd",
@@ -16251,7 +16281,8 @@
   "ex": {
    "cy": "Dan ni'n bwyta am hanner dydd.",
    "en": "We eat at noon."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-blwyddyn-newydd-dda",
@@ -16298,7 +16329,8 @@
   "ex": {
    "cy": "Mae'r banc yn y dref.",
    "en": "The bank is in the town."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-ail",
@@ -16331,7 +16363,8 @@
   "ex": {
    "cy": "Mae hi'n oer yn y nos.",
    "en": "It's cold at night."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-brown",
@@ -16413,7 +16446,8 @@
   "ex": {
    "cy": "Dw i'n mynd i'r capel ar y penwythnos.",
    "en": "I go to the chapel at the weekend."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-ac-yna",
@@ -16544,7 +16578,8 @@
   "ex": {
    "cy": "Dan ni'n mynd i'r amgueddfa.",
    "en": "We're going to the museum."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-un-ar-hugain",
@@ -17033,7 +17068,8 @@
   "ex": {
    "cy": "Dw i wedi bod yma ers misoedd.",
    "en": "I have been here for months."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-seithfed",
@@ -17318,7 +17354,8 @@
   "ex": {
    "cy": "Be ydy pris y te?",
    "en": "What is the price of the tea?"
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-cerdyn",
@@ -17333,7 +17370,8 @@
   "ex": {
    "cy": "Ga i dalu efo cerdyn?",
    "en": "Can I pay by card?"
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-unrhyw",
@@ -17400,7 +17438,8 @@
   "ex": {
    "cy": "Dw i'n meddwl bod ei straeon o'n dda.",
    "en": "I think his stories are good."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-dw-i-erioed-wedi-bod",
@@ -17480,7 +17519,8 @@
   "ex": {
    "cy": "Mae'r plentyn yn chwech oed.",
    "en": "The child is six years old."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-chwech-oed",
@@ -17551,7 +17591,8 @@
   "ex": {
    "cy": "Mae'r Nadolig yn dod.",
    "en": "Christmas is coming."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-sion-corn",
@@ -17568,7 +17609,8 @@
   "ex": {
    "cy": "Mae Siôn Corn yn dod heno.",
    "en": "Father Christmas is coming tonight."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-anrheg",
@@ -17585,7 +17627,8 @@
   "ex": {
    "cy": "Mae gen i anrheg i ti.",
    "en": "I have a present for you."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-anrhegion",
@@ -17601,7 +17644,9 @@
   "ex": {
    "cy": "Mae llawer o anrhegion yma.",
    "en": "There are lots of presents here."
-  }
+  },
+  "note": "One: anrheg.",
+  "gender": "f"
  },
  {
   "id": "sp-byddi-di",
@@ -17931,7 +17976,8 @@
   "ex": {
    "cy": "Be ydy dy oedran di?",
    "en": "What is your age?"
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-cynnig",
@@ -17950,7 +17996,8 @@
   "ex": {
    "cy": "Diolch am y cynnig.",
    "en": "Thanks for the offer."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-cymorth",
@@ -17969,7 +18016,8 @@
   "ex": {
    "cy": "Diolch am eich cymorth.",
    "en": "Thank you for your help."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-cadw",
@@ -18021,7 +18069,8 @@
   "ex": {
    "cy": "Mae llawer o leoedd yn y Wladfa.",
    "en": "There are many places in Y Wladfa."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-llawer-o-le",
@@ -18055,7 +18104,8 @@
   "ex": {
    "cy": "Cymraeg ydy fy mlaenoriaeth i.",
    "en": "Welsh is my priority."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-fy-mlaenoriaeth",
@@ -18241,7 +18291,8 @@
   "ex": {
    "cy": "Dan ni'n cael swper am chwech.",
    "en": "We have supper at six."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-pysgod",
@@ -18257,7 +18308,9 @@
   "ex": {
    "cy": "Dw i'n hoffi pysgod.",
    "en": "I like fish."
-  }
+  },
+  "note": "One: pysgodyn.",
+  "gender": "m"
  },
  {
   "id": "sp-wy",
@@ -18273,7 +18326,8 @@
   "ex": {
    "cy": "Ges i wy i frecwast.",
    "en": "I had an egg for breakfast."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-tatws",
@@ -18288,7 +18342,9 @@
   "ex": {
    "cy": "Dw i'n bwyta tatws a chig.",
    "en": "I eat potatoes and meat."
-  }
+  },
+  "note": "One: taten.",
+  "gender": "f"
  },
  {
   "id": "sp-cyfrifiadur",
@@ -18307,7 +18363,8 @@
   "ex": {
    "cy": "Mae gen i gyfrifiadur newydd.",
    "en": "I have a new computer."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-ffon-symudol",
@@ -18323,7 +18380,8 @@
   "ex": {
    "cy": "Lle mae fy ffôn symudol i?",
    "en": "Where is my mobile phone?"
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-corrach",
@@ -18341,7 +18399,8 @@
   "ex": {
    "cy": "Mae'r corrach yn byw yma.",
    "en": "The dwarf lives here."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-caer",
@@ -18359,7 +18418,8 @@
   "ex": {
    "cy": "Mae hen gaer yn y dref.",
    "en": "There is an old fort in the town."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-anoddach",
@@ -18517,7 +18577,8 @@
   "ex": {
    "cy": "Mae llawer o ieithoedd yn yr Ariannin.",
    "en": "There are many languages in Argentina."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-faint-o-ieithoedd",
@@ -18668,7 +18729,8 @@
   "ex": {
    "cy": "Dw i'n bwyta afal.",
    "en": "I'm eating an apple."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-jam",
@@ -18683,7 +18745,8 @@
   "ex": {
    "cy": "Dw i'n hoffi bara efo jam.",
    "en": "I like bread with jam."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-sgon",
@@ -18699,7 +18762,8 @@
   "ex": {
    "cy": "Ges i sgon efo jam.",
    "en": "I had a scone with jam."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-pwdin",
@@ -18714,7 +18778,8 @@
   "ex": {
    "cy": "Dach chi isio pwdin?",
    "en": "Do you want dessert?"
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-ffrwyth",
@@ -18730,7 +18795,8 @@
   "ex": {
    "cy": "Dw i'n hoffi ffrwythau.",
    "en": "I like fruit."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-salad",
@@ -18745,7 +18811,8 @@
   "ex": {
    "cy": "Dw i'n bwyta salad a chig.",
    "en": "I eat salad and meat."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-rhan-wrth-ran",
@@ -18941,7 +19008,8 @@
   "ex": {
    "cy": "Mae gen i ddosbarth Cymraeg heno.",
    "en": "I have a Welsh class tonight."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-byddai-hin-dda",
@@ -18981,7 +19049,8 @@
   "ex": {
    "cy": "Mae llawer o ieithoedd yn y byd.",
    "en": "There are many languages in the world."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-ffurflen",
@@ -18998,7 +19067,8 @@
   "ex": {
    "cy": "Mae'r ffurflen yn fawr.",
    "en": "The form is big."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-ysgrifennol",
@@ -19064,7 +19134,8 @@
   "ex": {
    "cy": "Dan ni'n bwyta am naw ar Nos Galan.",
    "en": "We eat at nine on New Year's Eve."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-tan-gwyllt",
@@ -19081,7 +19152,8 @@
   "ex": {
    "cy": "Dan ni'n gweld tân gwyllt heno.",
    "en": "We're seeing fireworks tonight."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-maen-arferol",
@@ -19335,7 +19407,8 @@
   "ex": {
    "cy": "Mae'r bachgen yn chwech oed.",
    "en": "The boy is six years old."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-diwedd",
@@ -19353,7 +19426,8 @@
   "ex": {
    "cy": "Dw i'n gorffen ar ddiwedd y mis.",
    "en": "I finish at the end of the month."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-dan",
@@ -19427,7 +19501,8 @@
   "ex": {
    "cy": "Be ydy dy farn di?",
    "en": "What’s your opinion?"
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-yn-eich-barn-chi",
@@ -19589,7 +19664,8 @@
   "ex": {
    "cy": "Dw i'n gwybod yr atebion.",
    "en": "I know the answers."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-dweud-wrth",
@@ -19655,7 +19731,8 @@
   "ex": {
    "cy": "Dw i isio map o'r dref.",
    "en": "I want a map of the town."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-ymhell",
@@ -19718,7 +19795,8 @@
   "ex": {
    "cy": "Mae'r eglwys yn hen.",
    "en": "The church is old."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-bwyty",
@@ -19733,7 +19811,8 @@
   "ex": {
    "cy": "Mae bwyty bach yn y dref.",
    "en": "There is a small restaurant in the town."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-gorsaf",
@@ -19748,7 +19827,8 @@
   "ex": {
    "cy": "Mae'r orsaf yn agos.",
    "en": "The station is near."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-ym-mrasil",
@@ -19975,7 +20055,8 @@
   "ex": {
    "cy": "Mae Cymru'n wlad fach.",
    "en": "Wales is a small country."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-gwledydd",
@@ -19991,7 +20072,9 @@
   "ex": {
    "cy": "Dw i wedi bod mewn llawer o wledydd.",
    "en": "I've been in many countries."
-  }
+  },
+  "note": "One: gwlad.",
+  "gender": "f"
  },
  {
   "id": "sp-geirfa",
@@ -20007,7 +20090,8 @@
   "ex": {
    "cy": "Mae fy ngeirfa i'n fach.",
    "en": "My vocabulary is small."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-fy-ngeirfa",
@@ -20096,7 +20180,8 @@
   "ex": {
    "cy": "Dw i eisiau mynd i Dde America.",
    "en": "I want to go to South America."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-codi",
@@ -20132,7 +20217,8 @@
   "ex": {
    "cy": "Dw i isio tacsi i'r gwesty.",
    "en": "I want a taxi to the hotel."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-stryd",
@@ -20148,7 +20234,8 @@
   "ex": {
    "cy": "Mae'r siop ar y stryd.",
    "en": "The shop is on the street."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-pont",
@@ -20163,7 +20250,8 @@
   "ex": {
    "cy": "Mae pont dros yr afon.",
    "en": "There is a bridge over the river."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-afon",
@@ -20179,7 +20267,8 @@
   "ex": {
    "cy": "Mae'r afon yn fawr.",
    "en": "The river is big."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-traeth",
@@ -20194,7 +20283,8 @@
   "ex": {
    "cy": "Dan ni'n mynd i'r traeth.",
    "en": "We're going to the beach."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-cynnes",
@@ -20256,7 +20346,8 @@
   "ex": {
    "cy": "Mae'r mynydd yn fawr.",
    "en": "The mountain is big."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-fy-nhy",
@@ -20305,7 +20396,8 @@
   "ex": {
    "cy": "Mae gen i dei du.",
    "en": "I have a black tie."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-cymylog",
@@ -20337,7 +20429,8 @@
   "ex": {
    "cy": "Mae treiglad trwynol yn anodd.",
    "en": "The nasal mutation is hard."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-treiglad-llaes",
@@ -20355,7 +20448,8 @@
   "ex": {
    "cy": "Mae treiglad llaes yn anodd hefyd.",
    "en": "The aspirate mutation is hard too."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-caernarfon",
@@ -20373,7 +20467,8 @@
   "ex": {
    "cy": "Mae fy ffrind i'n dod o Gaernarfon.",
    "en": "My friend comes from Caernarfon."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-portiwgaleg",
@@ -20394,7 +20489,8 @@
   "ex": {
    "cy": "Dw i ddim yn siarad Portiwgaleg.",
    "en": "I don't speak Portuguese."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-dy-gwestiwn-di",
@@ -20435,7 +20531,8 @@
   "ex": {
    "cy": "Mae Trelew yn y dwyrain.",
    "en": "Trelew is in the east."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-unrhyw-wlad-arall",
@@ -20502,7 +20599,8 @@
   "ex": {
    "cy": "Dw i'n mynd i'r farchnad yfory.",
    "en": "I’m going to the market tomorrow."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-archfarchnad",
@@ -20519,7 +20617,8 @@
   "ex": {
    "cy": "Mae'r archfarchnad yn agos.",
    "en": "The supermarket is near."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-chwaraeon",
@@ -20535,7 +20634,8 @@
   "ex": {
    "cy": "Wnes i stopio chwarae chwaraeon.",
    "en": "I stopped playing sports."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-cymwynas",
@@ -20553,7 +20653,8 @@
   "ex": {
    "cy": "Gaf i ofyn cymwynas?",
    "en": "May I ask a favour?"
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-cyfle",
@@ -20570,7 +20671,8 @@
   "ex": {
    "cy": "Mi ges i'r cyfle i deithio i Dde America.",
    "en": "I got the chance to travel to South America."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-gwlad-lle-mae-pawb-yn-gallu",
@@ -20605,7 +20707,8 @@
   "ex": {
    "cy": "Mae llawer o ddinasoedd mawr yn yr Ariannin.",
    "en": "There are many big cities in Argentina."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-trefnu",
@@ -20639,7 +20742,8 @@
   "ex": {
    "cy": "Mae pen tost gen i.",
    "en": "I have a headache."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-llaw",
@@ -20655,7 +20759,8 @@
   "ex": {
    "cy": "Mae fy llaw i'n oer.",
    "en": "My hand is cold."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-coes",
@@ -20671,7 +20776,8 @@
   "ex": {
    "cy": "Mae fy nghoes i'n brifo.",
    "en": "My leg hurts."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-stumog",
@@ -20686,7 +20792,8 @@
   "ex": {
    "cy": "Mae stumog tost gen i.",
    "en": "I have a stomach ache."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-tost",
@@ -20734,7 +20841,9 @@
   "ex": {
    "cy": "Mae poen gen i.",
    "en": "I am in pain."
-  }
+  },
+  "note": "Some people use it as masculine.",
+  "gender": "f"
  },
  {
   "id": "sp-meddyg",
@@ -20750,7 +20859,8 @@
   "ex": {
    "cy": "Dw i isio gweld meddyg.",
    "en": "I want to see a doctor."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-ysbyty",
@@ -20765,7 +20875,8 @@
   "ex": {
    "cy": "Mae'r ysbyty yn y dref.",
    "en": "The hospital is in the town."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-blinedig",
@@ -20813,7 +20924,9 @@
   "ex": {
    "cy": "Mae fy nhroed i'n brifo.",
    "en": "My foot hurts."
-  }
+  },
+  "note": "Plural: traed. You will also hear it as feminine: y droed.",
+  "gender": "m"
  },
  {
   "id": "sp-llygad",
@@ -20829,7 +20942,8 @@
   "ex": {
    "cy": "Mae gen i lygaid glas.",
    "en": "I have blue eyes."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-clust",
@@ -20845,7 +20959,8 @@
   "ex": {
    "cy": "Mae fy nghlust i'n brifo.",
    "en": "My ear hurts."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-trwyn",
@@ -20861,7 +20976,8 @@
   "ex": {
    "cy": "Mae gen i drwyn mawr.",
    "en": "I have a big nose."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-ceg",
@@ -20877,7 +20993,8 @@
   "ex": {
    "cy": "Mae fy ngheg i'n sych.",
    "en": "My mouth is dry."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-cefn",
@@ -20893,7 +21010,8 @@
   "ex": {
    "cy": "Mae fy nghefn i'n brifo.",
    "en": "My back hurts."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-rawson",
@@ -20909,7 +21027,8 @@
   "ex": {
    "cy": "Dw i'n mynd i Rawson yfory.",
    "en": "I'm going to Rawson tomorrow."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-cilomedr",
@@ -20928,7 +21047,8 @@
   "ex": {
    "cy": "Mae Rawson ugain cilomedr o Drelew.",
    "en": "Rawson is twenty kilometres from Trelew."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-dweud-wrtha-i",
@@ -20988,7 +21108,8 @@
   "ex": {
    "cy": "Dydy dy dad di ddim yn siarad Saesneg.",
    "en": "Your dad doesn't speak English."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-dyna-be-ddwedais-i",
@@ -21065,7 +21186,8 @@
   "ex": {
    "cy": "Dw i'n dysgu Cymraeg ers deufis.",
    "en": "I've been learning Welsh for two months."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-wel",
@@ -21098,7 +21220,8 @@
   "ex": {
    "cy": "Be ydy ystyr y gair yma?",
    "en": "What is the meaning of this word?"
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-nerfus",
@@ -21148,7 +21271,8 @@
   "ex": {
    "cy": "Mae fy ewythr i'n byw yn Gaiman.",
    "en": "My uncle lives in Gaiman."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-modryb",
@@ -21163,22 +21287,26 @@
   "ex": {
    "cy": "Mae fy modryb i'n gweithio yn yr ysgol.",
    "en": "My aunt works in the school."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-wyr",
   "day": 44,
   "n": 4,
-  "cy": "wyr",
+  "cy": "ŵyr",
   "en": "grandson",
   "pos": "noun",
   "forms": [
-   "wyr"
+   "ŵyr",
+   "wyrion"
   ],
+  "note": "Plural: wyrion (grandchildren too).",
   "ex": {
-   "cy": "Mae fy wyr i'n dysgu Cymraeg.",
+   "cy": "Mae fy ŵyr i'n dysgu Cymraeg.",
    "en": "My grandson is learning Welsh."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-wyres",
@@ -21193,7 +21321,8 @@
   "ex": {
    "cy": "Mae fy wyres i'n hapus.",
    "en": "My granddaughter is happy."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-melyn",
@@ -21272,7 +21401,8 @@
   "ex": {
    "cy": "Mae fy wncwl i'n byw yn Nhrelew.",
    "en": "My uncle lives in Trelew."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-cefnder",
@@ -21291,7 +21421,8 @@
   "ex": {
    "cy": "Mae fy nghefnder i'n gweithio yn y siop.",
    "en": "My cousin works in the shop."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-am-y-ddinas",
@@ -21435,7 +21566,8 @@
   "ex": {
    "cy": "Dan ni'n siarad cymysgedd o ieithoedd.",
    "en": "We speak a mixture of languages."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-llythrennau",
@@ -21454,7 +21586,8 @@
   "ex": {
    "cy": "Dw i'n arfer cymysgu'r llythrennau.",
    "en": "I usually mix up the letters."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-diwylliant",
@@ -21474,7 +21607,8 @@
   "ex": {
    "cy": "Dw i'n hoffi diwylliant Cymru.",
    "en": "I like the culture of Wales."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-anhygoel",
@@ -21557,7 +21691,8 @@
   "ex": {
    "cy": "Oes gynnoch chi gyngor i fi?",
    "en": "Do you have any advice for me?"
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-ydyn",
@@ -21814,12 +21949,50 @@
   "ex": {
    "cy": "Mae'r gwas yn gweithio yn y capel.",
    "en": "The lad works in the chapel."
+  },
+  "gender": "m"
+ },
+ {
+  "id": "sp-dechreuwr",
+  "day": 45,
+  "n": 13,
+  "cy": "dechreuwr",
+  "en": "beginner",
+  "pos": "noun",
+  "forms": [
+   "dechreuwr",
+   "ddechreuwr",
+   "dechreuwyr",
+   "ddechreuwyr",
+   "dechreuwraig"
+  ],
+  "note": "From dechrau (to start). Plural: dechreuwyr. A woman can also say dechreuwraig.",
+  "ex": {
+   "cy": "Dechreuwr dw i, ond dw i'n dysgu bob dydd.",
+   "en": "I’m a beginner, but I learn every day."
+  },
+  "gender": "m"
+ },
+ {
+  "id": "sp-uwch",
+  "day": 45,
+  "n": 14,
+  "cy": "uwch",
+  "en": "advanced (level), higher",
+  "pos": "adjective",
+  "forms": [
+   "uwch"
+  ],
+  "note": "The levels: dechreuwr (beginner), canolradd (intermediate), uwch (advanced).",
+  "ex": {
+   "cy": "Dw i eisiau mynd i'r dosbarth uwch.",
+   "en": "I want to go to the advanced class."
   }
  },
  {
   "id": "sp-yr-hyn",
   "day": 45,
-  "n": 13,
+  "n": 15,
   "cy": "yr hyn",
   "en": "what, that which",
   "pos": "phrase",
@@ -21836,7 +22009,7 @@
  {
   "id": "sp-gorau-po-fwya",
   "day": 45,
-  "n": 14,
+  "n": 16,
   "cy": "gorau po fwya",
   "en": "the more the better",
   "pos": "phrase",
@@ -21853,7 +22026,7 @@
  {
   "id": "sp-rhestr-eirfa",
   "day": 45,
-  "n": 15,
+  "n": 17,
   "cy": "rhestr eirfa",
   "en": "vocabulary list",
   "pos": "noun",
@@ -21866,12 +22039,13 @@
   "ex": {
    "cy": "Mae gen i restr eirfa newydd.",
    "en": "I have a new vocabulary list."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-enghreifftiau",
   "day": 45,
-  "n": 16,
+  "n": 18,
   "cy": "enghreifftiau",
   "en": "examples",
   "pos": "noun",
@@ -21883,12 +22057,13 @@
   "ex": {
    "cy": "Roedd enghreifftiau yn y fideo.",
    "en": "There were examples in the video."
-  }
+  },
+  "gender": "f"
  },
  {
   "id": "sp-am-be",
   "day": 45,
-  "n": 17,
+  "n": 19,
   "cy": "am be",
   "en": "about what?",
   "pos": "phrase",
@@ -21905,7 +22080,7 @@
  {
   "id": "sp-adeilad",
   "day": 45,
-  "n": 18,
+  "n": 20,
   "cy": "adeilad",
   "en": "building",
   "pos": "noun",
@@ -21917,12 +22092,13 @@
   "ex": {
    "cy": "Mae'r adeilad yma'n hen iawn.",
    "en": "This building is very old."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-peiriant",
   "day": 45,
-  "n": 19,
+  "n": 21,
   "cy": "peiriant",
   "en": "machine",
   "pos": "noun",
@@ -21936,12 +22112,13 @@
   "ex": {
    "cy": "Mae'r peiriant golchi yn y tŷ.",
    "en": "The washing machine is in the house."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-ymolchi",
   "day": 45,
-  "n": 20,
+  "n": 22,
   "cy": "ymolchi",
   "en": "to wash (yourself)",
   "pos": "verb",
@@ -21958,7 +22135,7 @@
  {
   "id": "sp-deffro",
   "day": 45,
-  "n": 21,
+  "n": 23,
   "cy": "deffro",
   "en": "to wake up",
   "pos": "verb",
@@ -21977,7 +22154,7 @@
  {
   "id": "sp-yr-amser-hyn",
   "day": 45,
-  "n": 22,
+  "n": 24,
   "cy": "yr amser hyn",
   "en": "this time",
   "pos": "phrase",
@@ -21995,7 +22172,7 @@
  {
   "id": "sp-sa-in-siwr",
   "day": 45,
-  "n": 23,
+  "n": 25,
   "cy": "sa i'n siŵr",
   "en": "I'm not sure (south)",
   "pos": "phrase",
@@ -22014,7 +22191,7 @@
  {
   "id": "sp-mas",
   "day": 45,
-  "n": 24,
+  "n": 26,
   "cy": "mas",
   "en": "out (south)",
   "pos": "adverb",
@@ -22031,7 +22208,7 @@
  {
   "id": "sp-disgrifio",
   "day": 45,
-  "n": 25,
+  "n": 27,
   "cy": "disgrifio",
   "en": "to describe",
   "pos": "verb",
@@ -22048,7 +22225,7 @@
  {
   "id": "sp-eisteddwch",
   "day": 45,
-  "n": 26,
+  "n": 28,
   "cy": "eisteddwch",
   "en": "sit down! (you, pl.)",
   "pos": "verb-form",
@@ -22064,7 +22241,7 @@
  {
   "id": "sp-pasiwch",
   "day": 45,
-  "n": 27,
+  "n": 29,
   "cy": "pasiwch",
   "en": "pass! (you, pl.)",
   "pos": "verb-form",
@@ -22080,7 +22257,7 @@
  {
   "id": "sp-trowch",
   "day": 45,
-  "n": 28,
+  "n": 30,
   "cy": "trowch",
   "en": "turn! (you, pl.)",
   "pos": "verb-form",
@@ -22096,7 +22273,7 @@
  {
   "id": "sp-sgwar",
   "day": 45,
-  "n": 29,
+  "n": 31,
   "cy": "sgwâr",
   "en": "square",
   "pos": "noun",
@@ -22107,12 +22284,13 @@
   "ex": {
    "cy": "Mae'r capel wrth y sgwâr.",
    "en": "The chapel is by the square."
-  }
+  },
+  "gender": "m"
  },
  {
   "id": "sp-gwyntog",
   "day": 45,
-  "n": 30,
+  "n": 32,
   "cy": "gwyntog",
   "en": "windy",
   "pos": "adjective",
@@ -22128,7 +22306,7 @@
  {
   "id": "sp-cryf",
   "day": 45,
-  "n": 31,
+  "n": 33,
   "cy": "cryf",
   "en": "strong",
   "pos": "adjective",
